@@ -78,49 +78,13 @@
             "order": 7
         },
         {
-            "id": "duas-meninas-garden-166f",
-            "title": "Duas Meninas Garden",
-            "category": "landing",
-            "image": "",
-            "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
-            "active": true,
-            "order": 8
-        },
-        {
-            "id": "latic-nio-la-serrana-4e8e",
-            "title": "Laticínio La Serrana",
-            "category": "landing",
-            "image": "",
-            "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
-            "active": true,
-            "order": 9
-        },
-        {
-            "id": "marcenaria-maioli-c719",
-            "title": "Marcenaria Maioli",
-            "category": "landing",
-            "image": "",
-            "link": "https://marcenariamaioli.netlify.app/",
-            "active": true,
-            "order": 10
-        },
-        {
-            "id": "kinder-haus-eda8",
-            "title": "Kinder Haus",
-            "category": "landing",
-            "image": "",
-            "link": "https://kinderhaus.aeronsolutions.com.br",
-            "active": true,
-            "order": 11
-        },
-        {
             "id": "ok-odonto-e-sa-de-128f",
             "title": "OK Odonto e Saúde",
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
             "active": true,
-            "order": 12
+            "order": 8
         },
         {
             "id": "eos-cl-nica-integrada-c5be",
@@ -129,7 +93,7 @@
             "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
             "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
             "active": true,
-            "order": 13
+            "order": 9
         },
         {
             "id": "eletroclima-6ea8",
@@ -137,6 +101,42 @@
             "category": "landing",
             "image": "",
             "link": "https://eletroclima.aeronsolutions.com.br/",
+            "active": true,
+            "order": 10
+        },
+        {
+            "id": "duas-meninas-garden-166f",
+            "title": "Duas Meninas Garden",
+            "category": "landing",
+            "image": "",
+            "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
+            "active": true,
+            "order": 11
+        },
+        {
+            "id": "latic-nio-la-serrana-4e8e",
+            "title": "Laticínio La Serrana",
+            "category": "landing",
+            "image": "",
+            "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
+            "active": true,
+            "order": 12
+        },
+        {
+            "id": "kinder-haus-eda8",
+            "title": "Kinder Haus",
+            "category": "landing",
+            "image": "",
+            "link": "https://kinderhaus.aeronsolutions.com.br",
+            "active": true,
+            "order": 13
+        },
+        {
+            "id": "marcenaria-maioli-c719",
+            "title": "Marcenaria Maioli",
+            "category": "landing",
+            "image": "",
+            "link": "https://marcenariamaioli.netlify.app/",
             "active": true,
             "order": 14
         },
