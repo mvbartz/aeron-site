@@ -69,13 +69,22 @@
             "order": 6
         },
         {
+            "id": "eletroclima-6ea8",
+            "title": "EletroClima",
+            "category": "landing",
+            "image": "",
+            "link": "https://eletroclima.aeronsolutions.com.br/",
+            "active": true,
+            "order": 7
+        },
+        {
             "id": "ok-odonto-e-sa-de-128f",
             "title": "OK Odonto e Saúde",
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 8
         },
         {
             "id": "camile-baierle-advogada-350a",
@@ -83,15 +92,6 @@
             "category": "landing",
             "image": "",
             "link": "https://camilebaierle.adv.br/",
-            "active": true,
-            "order": 8
-        },
-        {
-            "id": "eletroclima-6ea8",
-            "title": "EletroClima",
-            "category": "landing",
-            "image": "",
-            "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
             "order": 9
         },
