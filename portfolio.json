@@ -15,22 +15,13 @@
             "order": 0
         },
         {
-            "id": "eos-cl-nica-integrada-c5be",
-            "title": "EOS Clínica Integrada",
-            "category": "google",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
-            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
-            "active": true,
-            "order": 1
-        },
-        {
             "id": "c8-im-veis-c-d-100433-5cea",
             "title": "C8 Imóveis - cód. 100433",
             "category": "tour",
             "image": "",
             "link": "https://c8imoveis.aeronsolutions.com.br/100433/",
             "active": true,
-            "order": 2
+            "order": 1
         },
         {
             "id": "ok-odonto-e-sa-de-91ee",
@@ -39,7 +30,7 @@
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
             "active": true,
-            "order": 3
+            "order": 2
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -48,7 +39,7 @@
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
             "active": true,
-            "order": 4
+            "order": 3
         },
         {
             "id": "hotel-manancial-e099",
@@ -57,7 +48,7 @@
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 5
+            "order": 4
         },
         {
             "id": "infinite-view-4571",
@@ -66,7 +57,7 @@
             "image": "",
             "link": "https://infiniteview360.com.br/",
             "active": true,
-            "order": 6
+            "order": 5
         },
         {
             "id": "air-clean-5d99",
@@ -75,7 +66,7 @@
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 6
         },
         {
             "id": "exata-engenharia-e-per-cias-bd48",
@@ -83,6 +74,15 @@
             "category": "landing",
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
+            "active": true,
+            "order": 7
+        },
+        {
+            "id": "eos-cl-nica-integrada-c5be",
+            "title": "EOS Clínica Integrada",
+            "category": "google",
+            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
+            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
             "active": true,
             "order": 8
         },
