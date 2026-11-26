@@ -64,7 +64,7 @@
             "title": "StopCar Centro Automotivo",
             "category": "landing",
             "image": "",
-            "link": "https://www.stopcarrs.com.br",
+            "link": "https://stopcar.aeronsolutions.com.br/",
             "active": true,
             "order": 6
         },
@@ -87,22 +87,13 @@
             "order": 8
         },
         {
-            "id": "eos-cl-nica-integrada-c5be",
-            "title": "EOS Clínica Integrada",
-            "category": "google",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
-            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
-            "active": true,
-            "order": 9
-        },
-        {
             "id": "eletroclima-6ea8",
             "title": "EletroClima",
             "category": "landing",
             "image": "",
             "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
-            "order": 10
+            "order": 9
         },
         {
             "id": "duas-meninas-garden-166f",
@@ -111,7 +102,7 @@
             "image": "",
             "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
             "active": true,
-            "order": 11
+            "order": 10
         },
         {
             "id": "latic-nio-la-serrana-4e8e",
@@ -120,7 +111,7 @@
             "image": "",
             "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
             "active": true,
-            "order": 12
+            "order": 11
         },
         {
             "id": "kinder-haus-eda8",
@@ -129,7 +120,7 @@
             "image": "",
             "link": "https://kinderhaus.aeronsolutions.com.br",
             "active": true,
-            "order": 13
+            "order": 12
         },
         {
             "id": "marcenaria-maioli-c719",
@@ -138,7 +129,7 @@
             "image": "",
             "link": "https://marcenariamaioli.netlify.app/",
             "active": true,
-            "order": 14
+            "order": 13
         },
         {
             "id": "s-o-chico-veterin-ria-pet-shop-6828",
@@ -146,6 +137,15 @@
             "category": "landing",
             "image": "",
             "link": "https://saochicovetpet.netlify.app/",
+            "active": true,
+            "order": 14
+        },
+        {
+            "id": "eos-cl-nica-integrada-c5be",
+            "title": "EOS Clínica Integrada",
+            "category": "google",
+            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
+            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
             "active": true,
             "order": 15
         },
