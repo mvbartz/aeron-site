@@ -42,22 +42,13 @@
             "order": 3
         },
         {
-            "id": "camile-baierle-advogada-350a",
-            "title": "Camile Baierle Advogada",
-            "category": "landing",
-            "image": "",
-            "link": "https://camilebaierle.adv.br/",
-            "active": true,
-            "order": 4
-        },
-        {
             "id": "c8-im-veis-c-d-100433-5cea",
             "title": "C8 Imóveis - cód. 100433",
             "category": "tour",
             "image": "",
             "link": "https://c8imoveis.aeronsolutions.com.br/100433/",
             "active": true,
-            "order": 5
+            "order": 4
         },
         {
             "id": "ok-odonto-e-sa-de-91ee",
@@ -66,7 +57,7 @@
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
             "active": true,
-            "order": 6
+            "order": 5
         },
         {
             "id": "hotel-manancial-e099",
@@ -75,7 +66,7 @@
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 7
+            "order": 6
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -83,6 +74,15 @@
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
+            "active": true,
+            "order": 7
+        },
+        {
+            "id": "camile-baierle-advogada-350a",
+            "title": "Camile Baierle Advogada",
+            "category": "landing",
+            "image": "",
+            "link": "https://camilebaierle.adv.br/",
             "active": true,
             "order": 8
         },
