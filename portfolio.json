@@ -141,22 +141,13 @@
             "order": 14
         },
         {
-            "id": "eos-cl-nica-integrada-c5be",
-            "title": "EOS Clínica Integrada",
-            "category": "google",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
-            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
-            "active": true,
-            "order": 15
-        },
-        {
             "id": "vanessa-eisermann-943d",
             "title": "Vanessa Eisermann",
             "category": "landing",
             "image": "",
             "link": "https://vanessaeisermann.aeronsolutions.com.br/",
             "active": true,
-            "order": 16
+            "order": 15
         },
         {
             "id": "avelar-barbearia-c14c",
@@ -165,7 +156,7 @@
             "image": "",
             "link": "https://avelarbarbearia.netlify.app/",
             "active": true,
-            "order": 17
+            "order": 16
         },
         {
             "id": "emp-rio-vida-fit-747b",
@@ -173,6 +164,15 @@
             "category": "landing",
             "image": "",
             "link": "https://emporiovidafit.netlify.app/",
+            "active": true,
+            "order": 17
+        },
+        {
+            "id": "eos-cl-nica-integrada-c5be",
+            "title": "EOS Clínica Integrada",
+            "category": "google",
+            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
+            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
             "active": true,
             "order": 18
         },
