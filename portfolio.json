@@ -69,20 +69,20 @@
             "order": 6
         },
         {
-            "id": "ok-odonto-e-sa-de-128f",
-            "title": "OK Odonto e Saúde",
-            "category": "landing",
-            "image": "",
-            "link": "https://okodontoesaude.aeronsolutions.com.br/",
-            "active": true,
-            "order": 7
-        },
-        {
             "id": "hotel-manancial-e099",
             "title": "Hotel Manancial",
             "category": "tour",
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
+            "active": true,
+            "order": 7
+        },
+        {
+            "id": "ok-odonto-e-sa-de-128f",
+            "title": "OK Odonto e Saúde",
+            "category": "landing",
+            "image": "",
+            "link": "https://okodontoesaude.aeronsolutions.com.br/",
             "active": true,
             "order": 8
         },
