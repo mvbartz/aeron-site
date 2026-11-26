@@ -15,31 +15,13 @@
             "order": 0
         },
         {
-            "id": "infinite-view-4571",
-            "title": "Infinite View",
-            "category": "landing",
-            "image": "",
-            "link": "https://infiniteview360.com.br/",
-            "active": true,
-            "order": 1
-        },
-        {
-            "id": "air-clean-5d99",
-            "title": "Air Clean",
-            "category": "landing",
-            "image": "",
-            "link": "https://airclean.aeronsolutions.com.br/",
-            "active": true,
-            "order": 2
-        },
-        {
             "id": "camile-baierle-advogada-350a",
             "title": "Camile Baierle Advogada",
             "category": "landing",
             "image": "",
             "link": "https://camilebaierle.adv.br/",
             "active": true,
-            "order": 3
+            "order": 1
         },
         {
             "id": "c8-im-veis-c-d-100433-5cea",
@@ -48,7 +30,7 @@
             "image": "",
             "link": "https://c8imoveis.aeronsolutions.com.br/100433/",
             "active": true,
-            "order": 4
+            "order": 2
         },
         {
             "id": "ok-odonto-e-sa-de-91ee",
@@ -57,25 +39,7 @@
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
             "active": true,
-            "order": 5
-        },
-        {
-            "id": "stopcar-centro-automotivo-3d94",
-            "title": "StopCar Centro Automotivo",
-            "category": "landing",
-            "image": "",
-            "link": "https://www.stopcarrs.com.br",
-            "active": true,
-            "order": 6
-        },
-        {
-            "id": "hotel-manancial-e099",
-            "title": "Hotel Manancial",
-            "category": "tour",
-            "image": "",
-            "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
-            "active": true,
-            "order": 7
+            "order": 3
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -84,7 +48,34 @@
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
             "active": true,
-            "order": 8
+            "order": 4
+        },
+        {
+            "id": "hotel-manancial-e099",
+            "title": "Hotel Manancial",
+            "category": "tour",
+            "image": "",
+            "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
+            "active": true,
+            "order": 5
+        },
+        {
+            "id": "infinite-view-4571",
+            "title": "Infinite View",
+            "category": "landing",
+            "image": "",
+            "link": "https://infiniteview360.com.br/",
+            "active": true,
+            "order": 6
+        },
+        {
+            "id": "air-clean-5d99",
+            "title": "Air Clean",
+            "category": "landing",
+            "image": "",
+            "link": "https://airclean.aeronsolutions.com.br/",
+            "active": true,
+            "order": 7
         },
         {
             "id": "eos-cl-nica-integrada-c5be",
@@ -92,6 +83,15 @@
             "category": "google",
             "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
             "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
+            "active": true,
+            "order": 8
+        },
+        {
+            "id": "stopcar-centro-automotivo-3d94",
+            "title": "StopCar Centro Automotivo",
+            "category": "landing",
+            "image": "",
+            "link": "https://stopcar.aeronsolutions.com.br/",
             "active": true,
             "order": 9
         },
