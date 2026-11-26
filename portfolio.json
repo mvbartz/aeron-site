@@ -15,58 +15,13 @@
             "order": 0
         },
         {
-            "id": "camile-baierle-advogada-350a",
-            "title": "Camile Baierle Advogada",
-            "category": "landing",
-            "image": "",
-            "link": "https://camilebaierle.adv.br/",
-            "active": true,
-            "order": 1
-        },
-        {
-            "id": "c8-im-veis-c-d-100433-5cea",
-            "title": "C8 Imóveis - cód. 100433",
-            "category": "tour",
-            "image": "",
-            "link": "https://c8imoveis.aeronsolutions.com.br/100433/",
-            "active": true,
-            "order": 2
-        },
-        {
-            "id": "ok-odonto-e-sa-de-91ee",
-            "title": "OK Odonto e Saúde",
-            "category": "tour",
-            "image": "",
-            "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
-            "active": true,
-            "order": 3
-        },
-        {
-            "id": "ok-odonto-e-sa-de-128f",
-            "title": "OK Odonto e Saúde",
-            "category": "landing",
-            "image": "",
-            "link": "https://okodontoesaude.aeronsolutions.com.br/",
-            "active": true,
-            "order": 4
-        },
-        {
-            "id": "hotel-manancial-e099",
-            "title": "Hotel Manancial",
-            "category": "tour",
-            "image": "",
-            "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
-            "active": true,
-            "order": 5
-        },
-        {
             "id": "infinite-view-4571",
             "title": "Infinite View",
             "category": "landing",
             "image": "",
             "link": "https://infiniteview360.com.br/",
             "active": true,
-            "order": 6
+            "order": 1
         },
         {
             "id": "air-clean-5d99",
@@ -75,16 +30,34 @@
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 2
         },
         {
-            "id": "eos-cl-nica-integrada-c5be",
-            "title": "EOS Clínica Integrada",
-            "category": "google",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
-            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
+            "id": "camile-baierle-advogada-350a",
+            "title": "Camile Baierle Advogada",
+            "category": "landing",
+            "image": "",
+            "link": "https://camilebaierle.adv.br/",
             "active": true,
-            "order": 8
+            "order": 3
+        },
+        {
+            "id": "c8-im-veis-c-d-100433-5cea",
+            "title": "C8 Imóveis - cód. 100433",
+            "category": "tour",
+            "image": "",
+            "link": "https://c8imoveis.aeronsolutions.com.br/100433/",
+            "active": true,
+            "order": 4
+        },
+        {
+            "id": "ok-odonto-e-sa-de-91ee",
+            "title": "OK Odonto e Saúde",
+            "category": "tour",
+            "image": "",
+            "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
+            "active": true,
+            "order": 5
         },
         {
             "id": "stopcar-centro-automotivo-3d94",
@@ -93,16 +66,16 @@
             "image": "",
             "link": "https://stopcar.aeronsolutions.com.br/",
             "active": true,
-            "order": 9
+            "order": 6
         },
         {
-            "id": "eletroclima-6ea8",
-            "title": "EletroClima",
-            "category": "landing",
+            "id": "hotel-manancial-e099",
+            "title": "Hotel Manancial",
+            "category": "tour",
             "image": "",
-            "link": "https://eletroclima.aeronsolutions.com.br/",
+            "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 10
+            "order": 7
         },
         {
             "id": "duas-meninas-garden-166f",
@@ -111,7 +84,7 @@
             "image": "",
             "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
             "active": true,
-            "order": 11
+            "order": 8
         },
         {
             "id": "latic-nio-la-serrana-4e8e",
@@ -119,6 +92,33 @@
             "category": "landing",
             "image": "",
             "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
+            "active": true,
+            "order": 9
+        },
+        {
+            "id": "ok-odonto-e-sa-de-128f",
+            "title": "OK Odonto e Saúde",
+            "category": "landing",
+            "image": "",
+            "link": "https://okodontoesaude.aeronsolutions.com.br/",
+            "active": true,
+            "order": 10
+        },
+        {
+            "id": "eos-cl-nica-integrada-c5be",
+            "title": "EOS Clínica Integrada",
+            "category": "google",
+            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
+            "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
+            "active": true,
+            "order": 11
+        },
+        {
+            "id": "eletroclima-6ea8",
+            "title": "EletroClima",
+            "category": "landing",
+            "image": "",
+            "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
             "order": 12
         },
