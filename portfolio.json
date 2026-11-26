@@ -123,13 +123,22 @@
             "order": 12
         },
         {
+            "id": "kinder-haus-6845",
+            "title": "Kinder Haus",
+            "category": "tour",
+            "image": "",
+            "link": "https://kinderhaus.aeronsolutions.com.br/tourvirtual/",
+            "active": true,
+            "order": 13
+        },
+        {
             "id": "marcenaria-maioli-c719",
             "title": "Marcenaria Maioli",
             "category": "landing",
             "image": "",
             "link": "https://marcenariamaioli.netlify.app/",
             "active": true,
-            "order": 13
+            "order": 14
         },
         {
             "id": "s-o-chico-veterin-ria-pet-shop-6828",
@@ -138,7 +147,7 @@
             "image": "",
             "link": "https://saochicovetpet.netlify.app/",
             "active": true,
-            "order": 14
+            "order": 15
         },
         {
             "id": "vanessa-eisermann-943d",
@@ -147,7 +156,7 @@
             "image": "",
             "link": "https://vanessaeisermann.aeronsolutions.com.br/",
             "active": true,
-            "order": 15
+            "order": 16
         },
         {
             "id": "avelar-barbearia-c14c",
@@ -156,7 +165,7 @@
             "image": "",
             "link": "https://avelarbarbearia.netlify.app/",
             "active": true,
-            "order": 16
+            "order": 17
         },
         {
             "id": "emp-rio-vida-fit-747b",
@@ -165,7 +174,7 @@
             "image": "",
             "link": "https://emporiovidafit.netlify.app/",
             "active": true,
-            "order": 17
+            "order": 18
         },
         {
             "id": "eos-cl-nica-integrada-c5be",
@@ -173,15 +182,6 @@
             "category": "google",
             "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1794676200/LogoEOS_WEBP_rhwiyz.png",
             "link": "https://maps.app.goo.gl/k7zjfDC26DFHeUJ7A",
-            "active": true,
-            "order": 18
-        },
-        {
-            "id": "kinder-haus-6845",
-            "title": "Kinder Haus",
-            "category": "tour",
-            "image": "",
-            "link": "https://kinderhaus.aeronsolutions.com.br/tourvirtual/",
             "active": true,
             "order": 19
         },
