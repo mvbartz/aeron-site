@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laticiniolaserrana.aeronsolutions.com.br/sitemap.xml

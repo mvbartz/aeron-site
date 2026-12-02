@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nosso Pace — Assessoria de vida para mulheres que se perderam de si mesmas e querem se encontrar de volta. Por Vanessa Eisermann.">
+<title>Nosso Pace | Vanessa Eisermann</title>
+
+<link rel="icon" type="image/jpg" href="Logo GaragemFit.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Oswald:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+/* ── ROOT ── */
+:root {
+  --primary:      #FF4500;
+  --primary-dark: #CC3700;
+  --bg-dark:      #0a0a0a;
+  --bg-light:     #ffffff;
+  --bg-warm:      #faf8f5;
+  --accent:       #c8a97e;
+  --radius:       4px;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; overflow-x:hidden; }
+body { font-family:'DM Sans', sans-serif; background:var(--bg-light); color:#1a1a1a; overflow-x:hidden; }
+
+/* ── NAV ── */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 5%;
+  background:rgba(0,0,0,0.97);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,69,0,0.15);
+  min-height:58px;
+}
+.nav-brand { display:flex; align-items:center; gap:10px; text-decoration:none; min-width:0; }
+.nav-logo { width:32px; height:32px; object-fit:contain; flex-shrink:0; }
+.nav-name { font-family:'Oswald', sans-serif; font-size:15px; color:white; text-transform:uppercase; letter-spacing:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.nav-name span { color:var(--primary); }
+.nav-right { display:flex; align-items:center; gap:10px; flex-shrink:0; }
+.nav-back {
+  color:rgba(255,255,255,0.45); text-decoration:none; font-size:11px;
+  letter-spacing:1px; text-transform:uppercase; transition:color 0.3s;
+  display:flex; align-items:center; gap:4px; white-space:nowrap;
+}
+.nav-back:hover { color:white; }
+.nav-back span { display:none; }
+.nav-cta {
+  background:transparent; color:var(--primary); text-decoration:none;
+  border-radius:var(--radius); border:2px solid var(--primary);
+  padding:6px 12px; font-size:11px; font-weight:700; transition:0.3s ease; white-space:nowrap;
+}
+.nav-cta:hover { background:var(--primary); color:white; }
+
+/* ── HERO ── */
+.hero {
+  min-height:100svh;
+  display:flex; align-items:center; justify-content:center;
+  padding:80px 5% 50px;
+  position:relative; overflow:hidden; color:white; text-align:center;
+}
+.hero-bg {
+  position:absolute; inset:0; z-index:0;
+  background:linear-gradient(rgba(10,10,10,0.82), rgba(10,10,10,0.82)),
+             url('pace_vanessa_celebrando.jpeg') center 20%/cover no-repeat;
+}
+.hero-content { max-width:640px; width:100%; z-index:2; position:relative; }
+
+.hero-tag {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  color:var(--accent); font-weight:700; text-transform:uppercase;
+  font-size:10px; letter-spacing:4px; margin-bottom:18px;
+}
+.hero-tag::before { content:''; display:block; width:20px; height:1px; background:var(--accent); }
+
+.hero h1 {
+  font-family:'Playfair Display', serif;
+  font-size:clamp(28px, 8vw, 70px); line-height:1.08;
+  margin-bottom:10px; color:white; font-style:italic;
+}
+.hero h1 em { color:var(--accent); }
+
+.hero-sub {
+  font-family:'Oswald', sans-serif; font-size:clamp(10px, 2.8vw, 14px);
+  text-transform:uppercase; letter-spacing:3px; color:rgba(255,255,255,0.28);
+  margin-bottom:20px;
+}
+
+.hero-scarcity {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap;
+  background:rgba(255,69,0,0.12); border:1px solid rgba(255,69,0,0.4);
+  border-radius:var(--radius); padding:9px 14px; margin-bottom:20px;
+  font-size:13px; color:rgba(255,255,255,0.82);
+}
+.hero-scarcity i { color:var(--primary); flex-shrink:0; }
+.hero-scarcity strong { color:white; }
+
+.hero-desc {
+  font-size:15px; line-height:1.85; margin-bottom:26px;
+  color:rgba(255,255,255,0.68);
+  border-top:2px solid rgba(200,169,126,0.4); padding-top:16px;
+}
+.hero-btns { display:flex; flex-direction:column; align-items:center; gap:12px; }
+
+/* ── BUTTONS ── */
+.btn {
+  padding:14px 22px; border-radius:var(--radius); text-decoration:none;
+  font-weight:700; display:inline-flex; align-items:center; justify-content:center;
+  gap:8px; transition:all 0.35s ease; font-size:13px;
+  text-transform:uppercase; letter-spacing:1.5px; width:100%; max-width:300px;
+}
+.btn-primary       { background:var(--primary); color:white; border:2px solid var(--primary); }
+.btn-primary:hover { background:transparent; color:var(--primary); }
+.btn-white         { background:white; color:var(--primary); border:2px solid white; }
+.btn-white:hover   { background:transparent; color:white; }
+.btn-outline-white { background:transparent; color:white; border:2px solid rgba(255,255,255,0.45); }
+.btn-outline-white:hover { border-color:white; }
+
+.scroll-hint {
+  display:flex; flex-direction:column; align-items:center; gap:5px;
+  color:rgba(255,255,255,0.28); font-size:10px; letter-spacing:2px;
+  text-transform:uppercase; text-decoration:none;
+}
+.scroll-hint i { color:var(--accent); animation:sbounce 2s infinite; }
+@keyframes sbounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(5px)} }
+
+/* ── SECTIONS ── */
+section { padding:55px 5%; overflow:hidden; }
+.container { max-width:1100px; margin:0 auto; }
+
+.section-label {
+  font-family:'Oswald', sans-serif; font-size:10px; letter-spacing:4px;
+  text-transform:uppercase; color:var(--accent); margin-bottom:12px;
+  display:flex; align-items:center; gap:10px;
+}
+.section-label::after { content:''; display:block; width:20px; height:1px; background:var(--accent); }
+
+/* ── GALERIA ── */
+.galeria { background:var(--bg-dark); padding:0; }
+
+.galeria-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-auto-flow:dense;
+  gap:3px;
+}
+.galeria-item {
+  overflow:hidden; position:relative; background:#111;
+  aspect-ratio:2/3;
+}
+.galeria-item.land {
+  grid-column:span 2;
+  aspect-ratio:3/2;
+}
+.galeria-item.hero-foto {
+  grid-column:span 2;
+  aspect-ratio:2/3;
+}
+.galeria-item img {
+  width:100%; height:100%; object-fit:cover; display:block;
+  filter:brightness(0.88);
+  transition:transform 0.5s ease, filter 0.4s ease;
+}
+.galeria-item:hover img,
+.galeria-item:active img { transform:scale(1.04); filter:brightness(1); }
+.galeria-caption {
+  position:absolute; bottom:0; left:0; right:0;
+  background:linear-gradient(transparent, rgba(0,0,0,0.7));
+  color:white; padding:20px 12px 10px;
+  font-size:9px; letter-spacing:1.5px; text-transform:uppercase;
+  opacity:0; transition:opacity 0.3s;
+}
+.galeria-item:hover .galeria-caption { opacity:1; }
+
+/* ── ESPELHO ── */
+.espelho { background:var(--bg-warm); }
+.espelho-text { margin-bottom:28px; }
+.espelho-text h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(22px, 6vw, 42px);
+  line-height:1.2; margin-bottom:14px; font-style:italic;
+}
+.espelho-text h2 em { color:var(--primary); }
+.espelho-text p { font-size:15px; line-height:1.85; color:#555; }
+
+.espelho-cards { display:flex; flex-direction:column; gap:10px; }
+.espelho-card {
+  background:white; border-left:3px solid var(--accent);
+  padding:14px 16px; border-radius:0 var(--radius) var(--radius) 0;
+  font-size:14px; line-height:1.65; color:#555;
+  box-shadow:0 2px 14px rgba(0,0,0,0.04);
+  transition:transform 0.25s;
+}
+.espelho-card:active { transform:translateX(4px); }
+.espelho-card strong { display:block; font-size:11px; text-transform:uppercase; letter-spacing:1px; color:#1a1a1a; margin-bottom:4px; }
+
+/* ── HISTÓRIA ── */
+.historia { background:var(--bg-dark); color:white; }
+.historia-photo-wrap { position:relative; margin-bottom:40px; }
+.historia-photo { width:100%; border-radius:var(--radius); display:block; object-fit:cover; max-height:380px; }
+.historia-photo-badge {
+  position:absolute; bottom:-16px; right:0;
+  background:var(--primary); color:white;
+  padding:12px 14px; border-radius:var(--radius);
+  font-family:'Oswald', sans-serif; font-size:10px; text-align:center;
+  line-height:1.3; text-transform:uppercase; letter-spacing:1px;
+}
+.historia-photo-badge strong { display:block; font-size:20px; }
+.historia-text h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(22px, 6vw, 40px);
+  line-height:1.2; margin-bottom:18px; font-style:italic;
+}
+.historia-text h2 em { color:var(--accent); }
+.historia-text p { font-size:15px; line-height:1.85; color:rgba(255,255,255,0.68); margin-bottom:14px; }
+.historia-text p strong { color:white; }
+.historia-quote {
+  border-left:3px solid var(--primary); padding:14px 16px;
+  margin:20px 0; font-family:'Playfair Display', serif;
+  font-style:italic; font-size:16px; color:rgba(255,255,255,0.88); line-height:1.65;
+}
+.historia-creds { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; }
+.cred-chip {
+  background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);
+  padding:5px 12px; border-radius:20px; font-size:11px;
+  color:rgba(255,255,255,0.55); letter-spacing:0.5px;
+}
+
+/* ── O QUE É ── */
+.oque { background:white; }
+.oque h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(22px, 6vw, 44px);
+  font-style:italic; margin-bottom:12px; line-height:1.2; text-align:center;
+}
+.oque h2 em { color:var(--primary); }
+.oque > .container > p { font-size:15px; line-height:1.85; color:#555; text-align:center; margin-bottom:32px; }
+
+.nao-e-grid { display:grid; grid-template-columns:1fr; gap:22px; margin-bottom:30px; }
+.nao-e-col h3 {
+  font-family:'Oswald', sans-serif; font-size:11px; letter-spacing:3px;
+  text-transform:uppercase; margin-bottom:14px; padding-bottom:9px;
+  border-bottom:1px solid #eee;
+}
+.nao-e-col.nao h3 { color:#bbb; }
+.nao-e-col.e   h3 { color:var(--primary); }
+.nao-e-item {
+  display:flex; align-items:flex-start; gap:9px;
+  font-size:14px; line-height:1.6; color:#555; margin-bottom:9px;
+}
+.nao-e-item i { margin-top:3px; flex-shrink:0; }
+.nao-e-col.nao .nao-e-item i { color:#ddd; }
+.nao-e-col.e   .nao-e-item i { color:var(--primary); }
+
+.oque-destaque {
+  background:var(--bg-dark); color:white; padding:24px 20px; border-radius:var(--radius);
+  font-family:'Playfair Display', serif; font-style:italic;
+  font-size:clamp(15px, 4vw, 20px); line-height:1.7;
+}
+.oque-destaque em { color:var(--accent); }
+
+/* ── COMO FUNCIONA ── */
+.como { background:var(--bg-warm); }
+.como h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(22px, 6vw, 42px);
+  font-style:italic; margin-bottom:12px; text-align:center;
+}
+.como h2 em { color:var(--primary); }
+.como > .container > p { text-align:center; font-size:15px; color:#666; margin-bottom:32px; line-height:1.8; }
+
+.pilares-grid { display:grid; grid-template-columns:1fr; gap:12px; }
+.pilar {
+  background:white; padding:22px 20px; border-radius:var(--radius);
+  border-left:3px solid transparent;
+  transition:border-color 0.3s;
+  box-shadow:0 2px 14px rgba(0,0,0,0.05);
+  display:flex; gap:16px; align-items:flex-start;
+}
+.pilar:hover, .pilar:active { border-left-color:var(--primary); }
+.pilar-icon { font-size:20px; color:var(--accent); flex-shrink:0; margin-top:2px; }
+.pilar-body h3 { font-family:'Oswald', sans-serif; font-size:14px; text-transform:uppercase; letter-spacing:1px; margin-bottom:6px; }
+.pilar-body p  { font-size:13px; line-height:1.7; color:#666; }
+
+/* ── PARA QUEM É ── */
+.paraquem { background:var(--bg-dark); color:white; }
+.paraquem h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(22px, 6vw, 42px);
+  font-style:italic; text-align:center; margin-bottom:12px;
+}
+.paraquem h2 em { color:var(--accent); }
+.paraquem > .container > p { text-align:center; font-size:15px; color:rgba(255,255,255,0.4); margin-bottom:32px; line-height:1.8; }
+
+.perfis-grid { display:grid; grid-template-columns:1fr; gap:10px; }
+.perfil {
+  background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.07);
+  padding:22px 18px; border-radius:var(--radius);
+  border-left:3px solid transparent; transition:border-color 0.3s;
+}
+.perfil:hover, .perfil:active { border-left-color:var(--primary); }
+.perfil-num { font-family:'Oswald', sans-serif; font-size:32px; font-weight:700; color:rgba(255,255,255,0.05); line-height:1; margin-bottom:8px; }
+.perfil p { font-size:15px; line-height:1.8; color:rgba(255,255,255,0.68); }
+.perfil p strong { color:white; }
+
+/* ── ESCASSEZ ── */
+.escassez { background:var(--bg-warm); padding:55px 5%; }
+.escassez-inner { max-width:680px; margin:0 auto; text-align:center; }
+.escassez-badge {
+  display:inline-flex; align-items:center; gap:7px;
+  background:var(--primary); color:white;
+  padding:6px 15px; border-radius:20px;
+  font-family:'Oswald', sans-serif; font-size:11px; letter-spacing:2px;
+  text-transform:uppercase; margin-bottom:18px;
+}
+.escassez-inner h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(20px, 5vw, 34px);
+  font-style:italic; margin-bottom:12px; line-height:1.3;
+}
+.escassez-inner > p { font-size:15px; line-height:1.8; color:#555; margin-bottom:24px; }
+.escassez-aviso {
+  display:flex; align-items:flex-start; gap:12px;
+  background:white; border-left:4px solid var(--primary);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:14px 16px; margin-bottom:28px; text-align:left;
+  box-shadow:0 2px 14px rgba(0,0,0,0.06);
+}
+.escassez-aviso i { color:var(--primary); font-size:17px; flex-shrink:0; margin-top:2px; }
+.escassez-aviso span { font-size:14px; line-height:1.7; color:#333; }
+.escassez-cta { display:flex; flex-direction:column; align-items:center; gap:12px; }
+.escassez-cta .btn { max-width:320px; width:100%; font-size:13px; padding:15px; }
+
+/* ── CTA FINAL ── */
+.cta-final { background:var(--primary); color:white; text-align:center; padding:60px 5%; }
+.cta-final h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(24px, 7vw, 52px);
+  font-style:italic; line-height:1.2; margin-bottom:16px;
+}
+.cta-final p { font-size:15px; line-height:1.8; margin-bottom:32px; opacity:0.9; }
+.cta-final-btns { display:flex; flex-direction:column; align-items:center; gap:12px; }
+.cta-final-btns .btn { max-width:300px; width:100%; }
+.cta-rodape { margin-top:32px; font-size:13px; opacity:0.65; font-style:italic; }
+
+/* ── FOOTER ── */
+footer { padding:36px 5%; background:black; color:#444; text-align:center; border-top:1px solid #111; }
+.footer-logo { width:55px; margin-bottom:10px; }
+.footer-pace { font-family:'Playfair Display', serif; font-style:italic; font-size:15px; color:rgba(255,255,255,0.1); margin-bottom:6px; }
+
+/* ════════════════════════════════
+   TABLET  ≥ 640px
+════════════════════════════════ */
+@media (min-width:640px) {
+  nav { padding:14px 5%; min-height:64px; }
+  .nav-logo { width:36px; height:36px; }
+  .nav-name { font-size:16px; }
+  .nav-back span { display:inline; }
+  .nav-cta { padding:7px 15px; font-size:12px; }
+
+  section { padding:75px 5%; }
+  .escassez { padding:75px 5%; }
+
+  .hero { padding:100px 5% 60px; }
+  .hero-btns { flex-direction:row; justify-content:center; }
+  .btn { width:auto; max-width:none; }
+
+  /* Galeria tablet: 3 colunas, landscapes ocupam 2 */
+  .galeria-grid { grid-template-columns:1fr 1fr 1fr; grid-auto-flow:dense; }
+  .galeria-item           { aspect-ratio:2/3; }
+  .galeria-item.land      { grid-column:span 2; aspect-ratio:3/2; }
+  .galeria-item.hero-foto { grid-column:span 1; aspect-ratio:2/3; }
+
+  .nao-e-grid { grid-template-columns:1fr 1fr; }
+
+  .pilares-grid { grid-template-columns:1fr 1fr; }
+  .pilar { flex-direction:column; gap:10px; }
+  .pilar-icon { font-size:24px; }
+
+  .perfis-grid { grid-template-columns:1fr 1fr; }
+
+  .escassez-cta { flex-direction:row; justify-content:center; }
+  .escassez-cta .btn { width:auto; }
+
+  .cta-final { padding:90px 5%; }
+  .cta-final-btns { flex-direction:row; justify-content:center; }
+  .cta-final-btns .btn { width:auto; }
+}
+
+/* ════════════════════════════════
+   DESKTOP  ≥ 1024px
+════════════════════════════════ */
+@media (min-width:1024px) {
+  nav { padding:15px 5%; min-height:71px; }
+  .nav-logo { width:40px; height:40px; }
+  .nav-name { font-size:18px; }
+  .nav-cta { padding:7px 18px; font-size:13px; }
+
+  section { padding:100px 5%; }
+  .escassez { padding:80px 5%; }
+
+  .hero {
+    padding:160px 5% 100px;
+    text-align:left; justify-content:flex-start;
+  }
+  .hero-bg {
+    background:linear-gradient(rgba(10,10,10,0.78), rgba(10,10,10,0.78)),
+               url('pace_vanessa_celebrando.jpeg') center 20%/cover no-repeat;
+  }
+  .hero-tag  { justify-content:flex-start; }
+  .hero-desc { border-top:none; border-left:2px solid rgba(200,169,126,0.4); padding-top:0; padding-left:18px; }
+  .hero-btns { justify-content:flex-start; }
+
+  /* Galeria desktop: 3 colunas densas, sem buracos */
+  .galeria-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-flow: dense;
+    gap: 4px;
+  }
+  .galeria-item           { aspect-ratio:2/3; height:auto; }
+  .galeria-item.land      { grid-column:span 2; aspect-ratio:3/2; height:auto; }
+  .galeria-item.hero-foto {
+    grid-column:span 1;
+    grid-row:span 2;
+    aspect-ratio:unset;
+    height:100%;
+  }
+
+  .galeria-caption { opacity:0; }
+  .galeria-item:hover .galeria-caption { opacity:1; }
+
+  /* Two-column layouts */
+  .espelho-inner  { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:start; }
+  .espelho-text   { margin-bottom:0; }
+  .historia-inner { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:start; }
+  .historia-photo-wrap { margin-bottom:0; }
+  .historia-photo { max-height:520px; }
+
+  .pilares-grid { grid-template-columns:repeat(3,1fr); }
+  .pilar { border-left:none; border-bottom:3px solid transparent; }
+  .pilar:hover { border-left-color:transparent; border-bottom-color:var(--primary); }
+
+  .perfis-grid { grid-template-columns:repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-brand">
+    <img src="Logo GaragemFit.jpg" alt="Logo GaragemFit" class="nav-logo">
+    <div class="nav-name">Vanessa <span>Eisermann</span></div>
+  </a>
+  <div class="nav-right">
+    <a href="index.html" class="nav-back">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>Início</span>
+    </a>
+    <a href="https://wa.me/5551998446396" target="_blank" class="nav-cta">FALAR COMIGO</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content" data-aos="fade-up" data-aos-duration="1100">
+    <div class="hero-tag">Assessoria Exclusiva para Mulheres</div>
+    <h1>Você está carregando um peso que <em>ninguém vê.</em></h1>
+    <p class="hero-sub">Nosso Pace · Por Vanessa Eisermann</p>
+    <div class="hero-scarcity">
+      <i class="fa-solid fa-lock"></i>
+      <span>Vagas limitadas. Cada turma tem poucas mulheres porque o acompanhamento é de verdade.</span>
+    </div>
+    <p class="hero-desc">Não tem nome. Não tem diagnóstico. Às vezes nem tem uma razão óbvia. Só tem cansaço e a sensação de que todas as outras mulheres sabem o que estão fazendo, menos você.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/5551998446396" target="_blank" class="btn btn-primary">
+        <i class="fa-brands fa-whatsapp"></i> Quero fazer parte
+      </a>
+      <a href="#espelho" class="scroll-hint">
+        <span>Continuar lendo</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA 8 FOTOS -->
+<div class="galeria">
+  <div class="galeria-grid">
+
+    <!-- 1: destaque portrait — celebrando, span 2 rows no desktop -->
+    <div class="galeria-item hero-foto" data-aos="fade-up">
+      <img src="pace_vanessa_celebrando.jpeg" alt="Vanessa celebrando com o braço levantado" style="object-position:center top;">
+      <div class="galeria-caption">Maratona Internacional de Porto Alegre</div>
+    </div>
+
+    <!-- 2: portrait -->
+    <div class="galeria-item" data-aos="fade-up" data-aos-delay="60">
+      <img src="pace_chegada.jpeg" alt="Vanessa e Marcos cruzando a linha de chegada de mãos dadas" style="object-position:center 30%;">
+      <div class="galeria-caption">Chegada · Porto Alegre 2024</div>
+    </div>
+
+    <!-- 3: portrait -->
+    <div class="galeria-item" data-aos="fade-up" data-aos-delay="80">
+      <img src="pace_casal_serio.jpeg" alt="Vanessa e Marcos correndo com determinação" style="object-position:center top;">
+      <div class="galeria-caption">Determinação</div>
+    </div>
+
+    <!-- 4: portrait -->
+    <div class="galeria-item" data-aos="fade-up" data-aos-delay="60">
+      <img src="pace_vanessa_noite_braco.jpeg" alt="Vanessa correndo à noite com o braço levantado" style="object-position:center top;">
+      <div class="galeria-caption">E as histórias que corremos</div>
+    </div>
+
+    <!-- 5: portrait -->
+    <div class="galeria-item" data-aos="fade-up" data-aos-delay="80">
+      <img src="pace_vanessa_noite_correndo.jpeg" alt="Vanessa correndo à noite sorrindo" style="object-position:center 30%;">
+      <div class="galeria-caption">No seu pace</div>
+    </div>
+
+    <!-- 6: portrait -->
+    <div class="galeria-item" data-aos="fade-up" data-aos-delay="60">
+      <img src="pace_vanessa_correndo.jpeg" alt="Vanessa correndo sorrindo com óculos" style="object-position:center 20%;">
+      <div class="galeria-caption">Alegria em movimento</div>
+    </div>
+
+    <!-- 7: landscape — ocupa 2 colunas -->
+    <div class="galeria-item land" data-aos="fade-up" data-aos-delay="80">
+      <img src="pace_casal_correndo.jpeg" alt="Vanessa e Marcos correndo juntos" style="object-position:center 40%;">
+      <div class="galeria-caption">Juntos no pace</div>
+    </div>
+
+    <!-- 8: landscape — ocupa 2 colunas -->
+    <div class="galeria-item land" data-aos="fade-up" data-aos-delay="100">
+      <img src="pace_medalhas.jpeg" alt="Vanessa e Marcos exibindo as medalhas" style="object-position:center 30%;">
+      <div class="galeria-caption">Medalhas conquistadas juntos</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ESPELHO -->
+<section class="espelho" id="espelho">
+  <div class="container">
+    <div class="espelho-inner">
+      <div class="espelho-text" data-aos="fade-up">
+        <div class="section-label">Você se reconhece aqui?</div>
+        <h2>Como se estivesse dirigindo na neblina, <em>sem conseguir enxergar nem o próprio capô.</em></h2>
+        <p>Seja qual for o seu peso, eu estou aqui. Porque antes de qualquer treino, você merece ser ouvida.</p>
+      </div>
+      <div class="espelho-cards" data-aos="fade-up" data-aos-delay="80">
+        <div class="espelho-card"><strong>Maternidade</strong>Soterrada pela rotina, esquecida de si mesma no meio de tanta coisa.</div>
+        <div class="espelho-card"><strong>Luto ou Separação</strong>Atravessando uma dor que não tem nome certo, sem saber por onde recomeçar.</div>
+        <div class="espelho-card"><strong>Mudanças Hormonais</strong>O corpo mudou e você não se reconhece mais. Menopausa, pós-parto, a vida que transforma.</div>
+        <div class="espelho-card"><strong>Desaparecida da sua própria lista</strong>Você foi ficando por último, até quase desaparecer das suas próprias prioridades.</div>
+        <div class="espelho-card"><strong>Tentou e parou</strong>Academia, nutricionista, app de treino. Não porque é fraca, mas porque nenhum deles foi feito pra sua vida real.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTÓRIA -->
+<section class="historia" id="historia">
+  <div class="container">
+    <div class="historia-inner">
+      <div class="historia-photo-wrap" data-aos="fade-up">
+        <img src="Vanessa.jpg" alt="Vanessa Eisermann" class="historia-photo">
+        <div class="historia-photo-badge"><strong>15</strong>anos<br>como<br>educadora</div>
+      </div>
+      <div class="historia-text" data-aos="fade-up" data-aos-delay="80">
+        <div class="section-label">Quem sou eu para te dizer isso</div>
+        <h2>Eu não falo de superação de um lugar <em>confortável.</em></h2>
+        <p>Sou <strong>Vanessa Eisermann</strong>. Educadora física há 15 anos, formação em Obesidade e Emagrecimento pela Terapia Cognitivo Comportamental, e dirijo meu studio há 10 anos.</p>
+        <p>Mas o que me qualifica de verdade para estar aqui não está no currículo.</p>
+        <div class="historia-quote">"Em 2022, eu e meu marido perdemos nossa filha Sara, no parto. O silêncio foi a coisa mais pesada que já senti."</div>
+        <p>A corrida veio meses depois, não como esporte, mas como terapia. Pra extrair suor ao invés de lágrimas. Pra cansar o coração até ele se fortalecer de novo.</p>
+        <p><strong>Daquele movimento nasceu o Nosso Pace.</strong> E com ele, uma certeza: o exercício não é punição. É o remédio mais poderoso que existe.</p>
+        <div class="historia-creds">
+          <span class="cred-chip">Educadora Física</span>
+          <span class="cred-chip">TCC — Obesidade e Emagrecimento</span>
+          <span class="cred-chip">Studio próprio há 10 anos</span>
+          <span class="cred-chip">BodyMetrix</span>
+          <span class="cred-chip">SisRUN</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE É -->
+<section class="oque" id="oque">
+  <div class="container" data-aos="fade-up">
+    <div class="section-label" style="justify-content:center;"><span>O que é o Nosso Pace</span></div>
+    <h2>Não é uma academia. Não é um app. <em>É uma assessoria de vida.</em></h2>
+    <p>Para mulheres que se perderam de si mesmas e querem se encontrar de volta. O treino é o veículo. O que você encontra aqui é presença, escuta, método e continuidade.</p>
+    <div class="nao-e-grid">
+      <div class="nao-e-col nao">
+        <h3>Não é</h3>
+        <div class="nao-e-item"><i class="fa-solid fa-xmark"></i><span>Academia com plano genérico</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-xmark"></i><span>App de treinos sem acompanhamento</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-xmark"></i><span>Promessa de resultado milagroso</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-xmark"></i><span>Cobrança quando você some</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-xmark"></i><span>Recomeço do zero toda vez</span></div>
+      </div>
+      <div class="nao-e-col e">
+        <h3>É</h3>
+        <div class="nao-e-item"><i class="fa-solid fa-check"></i><span>Presença real, escuta de verdade</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-check"></i><span>Método que cabe na sua vida real</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-check"></i><span>Resultado verdadeiro, não rápido</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-check"></i><span>Continuidade sem julgamento</span></div>
+        <div class="nao-e-item"><i class="fa-solid fa-check"></i><span>Alguém que não desiste de você</span></div>
+      </div>
+    </div>
+    <div class="oque-destaque">"Alguém que não vai desistir de você quando você sumir por duas semanas. Que vai estar aqui quando você voltar, sem julgamento, sem recomeçar do zero, sem aquela sensação de que <em>fracassou de novo.</em>"</div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="como" id="como">
+  <div class="container">
+    <div class="section-label" style="justify-content:center;" data-aos="fade-up"><span>Como funciona</span></div>
+    <h2 data-aos="fade-up"><em>Não começa com treino.</em><br>Começa com uma conversa.</h2>
+    <p data-aos="fade-up">Quero entender sua rotina, o que você já tentou, o que te trava, o que dói. A partir daí, a gente constrói juntas um plano que cabe na sua vida, não na vida ideal que você gostaria de ter.</p>
+    <div class="pilares-grid">
+      <div class="pilar" data-aos="fade-up">
+        <div class="pilar-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+        <div class="pilar-body"><h3>Avaliação Corporal Real</h3><p>Presencial com Bodymetrix ou online com fotos e dados. Tira o foco do peso e coloca no que importa: saúde, massa muscular, energia.</p></div>
+      </div>
+      <div class="pilar" data-aos="fade-up" data-aos-delay="60">
+        <div class="pilar-icon"><i class="fa-solid fa-dumbbell"></i></div>
+        <div class="pilar-body"><h3>Treino Adaptável</h3><p>Com versões para semanas cheias, semanas corridas e semanas de sobrevivência. Você escolhe o que consegue, sem culpa.</p></div>
+      </div>
+      <div class="pilar" data-aos="fade-up" data-aos-delay="120">
+        <div class="pilar-icon"><i class="fa-solid fa-list-check"></i></div>
+        <div class="pilar-body"><h3>Organização de Rotina</h3><p>Porque muitas vezes o problema não é falta de vontade. É não saber por onde começar ou o que colocar em primeiro lugar.</p></div>
+      </div>
+      <div class="pilar" data-aos="fade-up">
+        <div class="pilar-icon"><i class="fa-solid fa-comments"></i></div>
+        <div class="pilar-body"><h3>Acompanhamento Contínuo</h3><p>Canal direto comigo para dúvidas, ajustes e desabafos. Check-in semanal, sem cobrança, com escuta de verdade.</p></div>
+      </div>
+      <div class="pilar" data-aos="fade-up" data-aos-delay="60">
+        <div class="pilar-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="pilar-body"><h3>Reavaliação Periódica</h3><p>Para você ver, com dados reais, que está evoluindo, mesmo quando a balança não mostra nada.</p></div>
+      </div>
+      <div class="pilar" data-aos="fade-up" data-aos-delay="120">
+        <div class="pilar-icon"><i class="fa-solid fa-book-open"></i></div>
+        <div class="pilar-body"><h3>Educação ao Longo do Caminho</h3><p>Conteúdos sobre corpo feminino, menopausa, metabolismo, sono e autoimagem, para você parar de se culpar pelo que não é culpa sua.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="paraquem" id="paraquem">
+  <div class="container">
+    <div class="section-label" style="justify-content:center;" data-aos="fade-up"><span>Para quem é</span></div>
+    <h2 data-aos="fade-up">Para quem quer <em>começar, ou recomeçar,</em> com alguém do lado.</h2>
+    <p data-aos="fade-up">Para quem quer resultado verdadeiro, não rápido, mas duradouro. Não perfeito, mas seu.</p>
+    <div class="perfis-grid">
+      <div class="perfil" data-aos="fade-up">
+        <div class="perfil-num">01</div>
+        <p>Para quem está lidando com <strong>luto, separação, pós-parto ou depressão</strong> e quer um espaço que entenda que o corpo carrega tudo isso.</p>
+      </div>
+      <div class="perfil" data-aos="fade-up" data-aos-delay="60">
+        <div class="perfil-num">02</div>
+        <p>Para quem está vivendo <strong>mudanças hormonais,</strong> menopausa, perimenopausa, dores, e não se reconhece mais no próprio corpo.</p>
+      </div>
+      <div class="perfil" data-aos="fade-up" data-aos-delay="120">
+        <div class="perfil-num">03</div>
+        <p>Para quem <strong>já tentou academia, nutricionista, app de treino e parou todas as vezes.</strong> Não porque é fraca, mas porque nenhum deles foi feito pra sua vida real.</p>
+      </div>
+      <div class="perfil" data-aos="fade-up" data-aos-delay="180">
+        <div class="perfil-num">04</div>
+        <p>Para quem simplesmente <strong>foi ficando por último</strong> e quer se reencontrar, no seu ritmo, sem pressão, com alguém ao lado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESCASSEZ -->
+<section class="escassez" id="vagas">
+  <div class="escassez-inner" data-aos="fade-up">
+    <div class="escassez-badge"><i class="fa-solid fa-fire"></i> Atenção</div>
+    <h2>O acompanhamento é individual. As vagas, por isso, são poucas.</h2>
+    <p>Não consigo dar atenção real para muitas mulheres ao mesmo tempo. Cada turma é pequena por escolha, não por limitação. Quando fecha, fecha.</p>
+    <div class="escassez-aviso">
+      <i class="fa-solid fa-circle-exclamation"></i>
+      <span>Se você está lendo isso, as inscrições ainda estão abertas. Mas não por muito tempo.</span>
+    </div>
+    <div class="escassez-cta">
+      <a href="https://wa.me/5551998446396" target="_blank" class="btn btn-primary">
+        <i class="fa-brands fa-whatsapp"></i> Quero conversar antes que feche
+      </a>
+    </div>
+    <p style="margin-top:14px; font-size:12px; color:#aaa; font-style:italic;">Não tem formulário. Só uma conversa.</p>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div data-aos="fade-up">
+    <h2>Antes de qualquer treino, você merece ser <em>ouvida.</em></h2>
+    <p>Não tem formulário. Não tem inscrição fria. Me manda uma mensagem. A gente conversa. Você me conta um pouco da sua história, e aí você decide se faz sentido.</p>
+    <div class="cta-final-btns">
+      <a href="https://wa.me/5551998446396" target="_blank" class="btn btn-white">
+        <i class="fa-brands fa-whatsapp"></i> Começar a conversa
+      </a>
+      <a href="https://www.instagram.com/vanessaeisermann" target="_blank" class="btn btn-outline-white">
+        <i class="fa-brands fa-instagram"></i> Ver no Instagram
+      </a>
+    </div>
+    <p class="cta-rodape">A sua história merece continuar sendo corrida. No seu pace.</p>
+  </div>
+</section>
+
+<footer>
+  <img src="Logo GaragemFit.jpg" alt="Logo GaragemFit" class="footer-logo">
+  <p class="footer-pace">Nosso Pace</p>
+  <p>© 2026 Vanessa Eisermann. Todos os direitos reservados.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once:true, offset:40, duration:800 });</script>
+</body>
+</html>

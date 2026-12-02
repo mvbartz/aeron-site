@@ -1,0 +1,20 @@
+# Cache e compressão de arquivos estáticos (LiteSpeed/Apache da Hostinger).
+# Se já existir um .htaccess no servidor, junte estas regras às que já estão lá.
+
+# Bloqueia arquivos e pastas ocultos (ex.: a lixeira .trash do gerenciador de arquivos),
+# mantendo liberado o .well-known, usado na renovação do certificado SSL.
+<IfModule mod_alias.c>
+  RedirectMatch 404 ^/\.(?!well-known/)
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml application/xml image/svg+xml
+</IfModule>

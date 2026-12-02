@@ -7,9 +7,8 @@
 <title>Vanessa Eisermann | GaragemFit</title>
 
 <link rel="icon" type="image/jpg" href="Logo GaragemFit.jpg">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;1,400;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
@@ -20,172 +19,303 @@
   --primary-dark:  #CC3700;
   --bg-dark:       #0a0a0a;
   --bg-light:      #ffffff;
-  --radius-modern: 4px;
+  --radius:        4px;
+  --pace-accent:   #c8a97e;
 }
 
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-html { scroll-behavior:smooth; overflow-x: hidden; }
-body { font-family:'DM Sans', sans-serif; background:var(--bg-light); color:#1a1a1a; overflow-x:hidden; width: 100%; }
+html { scroll-behavior:smooth; overflow-x:hidden; }
+body { font-family:'DM Sans', sans-serif; background:var(--bg-light); color:#1a1a1a; overflow-x:hidden; }
 
 /* ── NAV ── */
 nav {
   position:fixed; top:0; left:0; right:0; z-index:100;
   display:flex; align-items:center; justify-content:space-between;
-  padding:15px 5%;
-  background:rgba(0, 0, 0, 0.95);
+  padding:12px 5%;
+  background:rgba(0,0,0,0.97);
   backdrop-filter:blur(10px);
-  border-bottom:1px solid rgba(255, 69, 0, 0.15);
+  border-bottom:1px solid rgba(255,69,0,0.15);
 }
-.nav-brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
-.nav-logo { width:40px; height:40px; object-fit:contain; }
-.nav-name { font-family:'Oswald', sans-serif; font-size:18px; color:white; text-transform:uppercase; letter-spacing:1px; }
+.nav-brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+.nav-logo { width:34px; height:34px; object-fit:contain; }
+.nav-name { font-family:'Oswald', sans-serif; font-size:16px; color:white; text-transform:uppercase; letter-spacing:1px; }
 .nav-name span { color:var(--primary); }
-.nav-cta { 
-    background: transparent; 
-    color:var(--primary); 
-    text-decoration:none; 
-    border-radius:var(--radius-modern); 
-    border: 2px solid var(--primary);
-    padding: 7px 18px; 
-    font-size:13px; 
-    font-weight:700; 
-    transition: 0.3s ease; 
+.nav-cta {
+  background:transparent; color:var(--primary); text-decoration:none;
+  border-radius:var(--radius); border:2px solid var(--primary);
+  padding:6px 14px; font-size:12px; font-weight:700; transition:0.3s ease;
+  white-space:nowrap;
 }
-.nav-cta:hover { background: var(--primary); color: white; }
+.nav-cta:hover { background:var(--primary); color:white; }
 
 /* ── HERO ── */
 .hero {
-  min-height:100vh;
-  display:flex; align-items:center;
-  padding:120px 5% 80px;
-  background-color: var(--bg-dark);
-  color: white;
-  position: relative;
+  min-height:100svh;
+  display:flex; align-items:center; justify-content:center;
+  padding:100px 5% 60px;
+  background:linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.78)), url('Vanessa.jpg') center/cover no-repeat;
+  color:white;
+  text-align:center;
 }
+.hero-content { max-width:600px; width:100%; }
+.hero-eyebrow { color:var(--primary); font-weight:700; text-transform:uppercase; font-size:11px; letter-spacing:4px; display:block; margin-bottom:14px; }
+h1 { font-family:'Oswald', sans-serif; font-size:clamp(30px, 9vw, 72px); line-height:1.05; margin-bottom:18px; text-transform:uppercase; color:white; }
+h1 span { color:var(--primary); }
+.hero-desc { font-size:15px; line-height:1.7; margin-bottom:30px; color:#ddd; }
+.hero-btns { display:flex; flex-direction:column; align-items:center; gap:16px; }
 
-@media (min-width: 1024px) {
-  .hero {
-    background-image: linear-gradient(to right, rgba(10,10,10,1) 35%, rgba(10,10,10,0.4) 60%, rgba(10,10,10,0) 100%), url('Vanessa.jpg');
-    background-repeat: no-repeat;
-    background-position: right center;
-    background-size: contain;
-  }
+/* ── BUTTONS ── */
+.btn {
+  padding:14px 28px; border-radius:var(--radius); text-decoration:none;
+  font-weight:700; display:inline-flex; align-items:center; justify-content:center;
+  gap:8px; transition:all 0.35s ease; font-size:13px;
+  text-transform:uppercase; letter-spacing:1px; width:100%; max-width:320px;
 }
+.btn-primary { background:var(--primary); color:white; border:2px solid var(--primary); }
+.btn-primary:hover { background:transparent; color:var(--primary); }
+.btn-secondary { background:transparent; color:var(--primary); border:2px solid var(--primary); }
+.btn-secondary:hover { background:rgba(255,69,0,0.1); }
+.btn-dark { background:#000; color:#fff; border:2px solid #000; }
+.btn-dark:hover { background:transparent; color:#000; }
 
-@media (max-width: 1023px) {
-  .hero {
-    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('Vanessa.jpg');
-    background-size: cover;
-    background-position: center;
-    text-align: center;
-    justify-content: center;
-  }
-}
-
-.hero-content { max-width: 650px; width: 100%; z-index: 2; }
-h1 { font-family: 'Oswald', sans-serif; font-size: clamp(32px, 8vw, 72px); line-height: 1.1; margin-bottom: 25px; text-transform: uppercase; color: white; }
-h1 span { color: var(--primary); }
-.hero-desc { font-size: 16px; line-height: 1.6; margin-bottom: 35px; color: #e0e0e0; }
-
-.hero-btns { display: flex; flex-direction: column; align-items: flex-start; gap: 25px; }
-@media (max-width: 1023px) { .hero-btns { align-items: center; } }
-
-.btn { 
-    padding: 15px 35px; 
-    border-radius: var(--radius-modern); 
-    text-decoration: none; 
-    font-weight: 700; 
-    display: inline-flex; 
-    align-items: center; 
-    justify-content: center;
-    gap: 10px; 
-    transition: all 0.4s ease; 
-    font-size: 15px; 
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.btn-primary { background: var(--primary); color: white; border: 2px solid var(--primary); }
-.btn-primary:hover { background: transparent; color: var(--primary); }
-
-.btn-secondary { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
-.btn-secondary:hover { background: rgba(255, 69, 0, 0.1); }
-
-.btn-dark { background: #000; color: #fff; border: 2px solid #000; }
-.btn-dark:hover { background: transparent; color: #000; }
-
-/* ── SAIBA MAIS CENTRALIZADO ── */
 .scroll-indicator {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  gap: 5px;
-  color: rgba(255,255,255,0.6);
-  text-decoration: none;
-  font-size: 11px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  margin-top: 15px;
+  display:flex; flex-direction:column; align-items:center; gap:5px;
+  color:rgba(255,255,255,0.5); text-decoration:none; font-size:10px;
+  letter-spacing:1px; text-transform:uppercase;
 }
-.scroll-indicator i { font-size: 14px; color: var(--primary); animation: scrollBounce 2s infinite; }
-@keyframes scrollBounce {
-  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
-  40% {transform: translateY(6px);}
+.scroll-indicator i { font-size:13px; color:var(--primary); animation:bounce 2s infinite; }
+@keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(6px)} }
+
+/* ── SECTIONS BASE ── */
+section { padding:60px 5%; overflow:hidden; }
+
+/* ── ORANGE (BODYMETRIX) ── */
+.orange-section { background:var(--primary); color:#000; }
+.features-grid { display:flex; flex-direction:column; gap:30px; max-width:1200px; margin:0 auto; }
+.video-container { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:6px; border:2px solid #000; }
+.video-container iframe { position:absolute; top:0; left:0; width:100%; height:100%; }
+.features-img { width:100%; border-radius:6px; border:1px solid rgba(255,69,0,0.2); display:block; }
+.feature-box { text-align:center; }
+.feature-box h2 { font-family:'Oswald', sans-serif; font-size:clamp(22px,6vw,32px); margin-bottom:14px; color:var(--primary); text-transform:uppercase; }
+.orange-section .feature-box h2 { color:#fff; }
+.feature-box p { font-size:15px; line-height:1.7; margin-bottom:22px; }
+.orange-section .feature-box p { color:#000; font-weight:500; }
+
+/* ── LIGHT SECTION ── */
+.light-section { background:var(--bg-light); color:#1a1a1a; }
+
+/* ── NOSSO PACE ── */
+.nosso-pace-section {
+  position:relative; overflow:hidden;
+  background:#06060a; padding:0;
 }
-
-/* ── SECTIONS ── */
-section { padding: 100px 5%; overflow: hidden; }
-
-.orange-section { background: var(--primary); color: #000; }
-.orange-section h2 { font-family: 'Oswald', sans-serif; font-size: 32px; margin-bottom: 20px; color: #fff; text-transform: uppercase; }
-.orange-section p { font-size: 16px; line-height: 1.7; margin-bottom: 30px; color: #000; font-weight: 500; }
-
-.light-section { background: var(--bg-light); color: #1a1a1a; }
-.features-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 1200px; margin: 0 auto; }
-.video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; border: 2px solid #000; }
-.features-img { width: 100%; border-radius: 8px; border: 1px solid rgba(255, 69, 0, 0.2); }
-.feature-box h2 { font-family: 'Oswald', sans-serif; font-size: 32px; margin-bottom: 20px; color: var(--primary); text-transform: uppercase; }
-.feature-box p { font-size: 16px; line-height: 1.7; margin-bottom: 30px; }
-
-@media (max-width: 1023px) {
-  section { padding: 80px 5%; }
-  .features-grid { grid-template-columns: 1fr; text-align: center; gap: 30px; }
+.np-bg {
+  position:absolute; inset:0; z-index:0;
+  background:url('pace_chegada.jpeg') center 20%/cover no-repeat;
+  filter:brightness(0.22) saturate(0.7);
 }
-
-/* ── LINKS SECTION ── */
-.links-section { background: #080808; text-align: center; padding: 80px 5%; }
-.links-title { font-family: 'Oswald', sans-serif; font-size: 32px; color: white; margin-bottom: 40px; text-transform: uppercase; }
-.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; max-width: 1100px; margin: 0 auto; }
-
-.link-card { 
-    background: #111; 
-    padding: 25px; 
-    border-radius: var(--radius-modern); 
-    border: 1px solid rgba(255,255,255,0.05);
-    text-decoration: none; color: white; 
-    display: flex; align-items: center; 
-    gap: 15px; transition: 0.3s ease; text-align: left;
+.np-overlay {
+  position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(6,6,10,0.6) 0%, rgba(6,6,10,0.97) 60%);
 }
-.link-card i { color: var(--primary); font-size: 24px; transition: 0.3s; }
-.link-card strong { display: block; font-size: 18px; margin-bottom: 4px; }
-.link-card span { font-size: 13px; color: #777; transition: 0.3s; }
-
-@media (min-width: 1024px) {
-    .link-card:hover { background: var(--primary); transform: translateY(-5px); }
-    .link-card:hover i, .link-card:hover span, .link-card:hover strong { color: white; }
+.np-content {
+  position:relative; z-index:2;
+  padding:60px 5%; display:flex; flex-direction:column; gap:40px;
+  max-width:1200px; margin:0 auto;
 }
-
-@media (max-width: 1023px) {
-    .link-card { background: var(--primary); border: none; justify-content: center; text-align: center; flex-direction: column; }
-    .link-card i, .link-card span, .link-card strong { color: white; }
+.np-eyebrow { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+.np-eyebrow-pill {
+  background:rgba(255,69,0,0.15); border:1px solid rgba(255,69,0,0.5);
+  color:var(--primary); font-family:'Oswald', sans-serif;
+  font-size:10px; letter-spacing:3px; text-transform:uppercase;
+  padding:5px 13px; border-radius:20px;
+  display:flex; align-items:center; gap:6px;
 }
+.np-eyebrow-pill i { animation:npPulse 1.8s infinite; }
+@keyframes npPulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+.np-left h2 {
+  font-family:'Playfair Display', serif;
+  font-size:clamp(26px,7vw,52px); font-style:italic;
+  color:white; line-height:1.15; margin-bottom:16px;
+}
+.np-left h2 em { color:var(--pace-accent); }
+.np-left > p {
+  font-size:15px; line-height:1.85; color:rgba(255,255,255,0.6);
+  margin-bottom:24px;
+  border-left:2px solid rgba(200,169,126,0.4); padding-left:16px;
+}
+.np-pills { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:30px; }
+.np-pill {
+  background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);
+  color:rgba(255,255,255,0.55); font-size:12px; padding:6px 12px;
+  border-radius:20px; display:flex; align-items:center; gap:5px;
+}
+.np-pill i { color:var(--pace-accent); font-size:10px; }
+.np-cta-group { display:flex; flex-direction:column; gap:14px; }
+.np-btn-main {
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  background:var(--primary); color:white; text-decoration:none;
+  font-family:'Oswald', sans-serif; font-size:13px; letter-spacing:2px;
+  text-transform:uppercase; padding:15px 28px; border-radius:var(--radius);
+  border:2px solid var(--primary); transition:all 0.35s ease; font-weight:700;
+  width:100%;
+}
+.np-btn-main:hover { background:transparent; color:var(--primary); }
+.np-btn-secondary {
+  color:rgba(255,255,255,0.35); font-size:13px; text-decoration:none;
+  letter-spacing:1px; text-transform:uppercase;
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  transition:color 0.3s;
+}
+.np-btn-secondary:hover { color:white; }
+.np-btn-secondary i { font-size:10px; }
+
+.np-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.np-stat {
+  background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);
+  border-radius:var(--radius); padding:18px 10px; text-align:center;
+  transition:all 0.3s;
+}
+.np-stat .num { font-family:'Oswald', sans-serif; font-size:30px; font-weight:700; color:var(--primary); line-height:1; }
+.np-stat .lbl { font-size:10px; color:rgba(255,255,255,0.4); letter-spacing:1px; text-transform:uppercase; margin-top:5px; }
+.np-stat.hl { background:var(--primary); border-color:var(--primary); }
+.np-stat.hl .num { color:white; }
+.np-stat.hl .lbl { color:rgba(255,255,255,0.75); }
+
+/* ── LINKS ── */
+.links-section { background:#080808; text-align:center; padding:60px 5%; }
+.links-title { font-family:'Oswald', sans-serif; font-size:clamp(22px,6vw,32px); color:white; margin-bottom:30px; text-transform:uppercase; }
+.links-grid { display:grid; grid-template-columns:1fr; gap:12px; max-width:1100px; margin:0 auto; }
+.link-card {
+  background:var(--primary); padding:20px;
+  border-radius:var(--radius); text-decoration:none; color:white;
+  display:flex; flex-direction:column; align-items:center;
+  gap:10px; transition:0.3s ease; text-align:center;
+}
+.link-card i { font-size:22px; }
+.link-card strong { display:block; font-size:16px; margin-bottom:2px; }
+.link-card span { font-size:12px; color:rgba(255,255,255,0.75); }
 
 /* ── FOOTER ── */
-footer { padding: 50px 5%; background: black; color: #444; text-align: center; border-top: 1px solid #111; }
-.footer-logo { width: 70px; margin-bottom: 15px; }
+footer { padding:40px 5%; background:black; color:#444; text-align:center; border-top:1px solid #111; }
+.footer-logo { width:60px; margin-bottom:12px; }
 
+/* ── POPUP — modal centralizado (mobile e desktop) ── */
+.popup-overlay {
+  position:fixed; inset:0; z-index:9999;
+  background:rgba(0,0,0,0.82);
+  display:flex; align-items:center; justify-content:center;
+  padding:20px;
+  opacity:0; pointer-events:none;
+  transition:opacity 0.35s ease;
+}
+.popup-overlay.active { opacity:1; pointer-events:all; }
+.popup-box {
+  background:#0d0d0d; border:1px solid rgba(255,69,0,0.2);
+  border-radius:10px;
+  width:100%; max-width:440px;
+  max-height:88vh;
+  display:flex; flex-direction:column;
+  position:relative; overflow:hidden;
+  transform:scale(0.95) translateY(12px);
+  transition:transform 0.38s cubic-bezier(0.25,1,0.5,1);
+}
+.popup-overlay.active .popup-box { transform:scale(1) translateY(0); }
+.popup-handle { display:none; }
+.popup-scroll {
+  overflow-y:auto; -webkit-overflow-scrolling:touch; flex:1; min-height:0;
+}
+.popup-photo {
+  width:100%; height:180px; object-fit:cover;
+  object-position:center 25%; display:block; filter:brightness(0.72);
+}
+.popup-photo-wrap { position:relative; flex-shrink:0; }
+.popup-photo-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to bottom, rgba(0,0,0,0.05), rgba(13,13,13,0.95));
+  pointer-events:none;
+}
+.popup-badge {
+  position:absolute; top:12px; left:14px;
+  background:var(--primary); color:white;
+  font-family:'Oswald', sans-serif; font-size:10px; letter-spacing:2px;
+  text-transform:uppercase; padding:5px 11px; border-radius:3px;
+  display:flex; align-items:center; gap:5px; z-index:2;
+}
+.popup-badge i { animation:popPulse 1.5s infinite; }
+@keyframes popPulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+.popup-close {
+  position:absolute; top:10px; right:12px; z-index:2;
+  background:rgba(0,0,0,0.6); border:none; color:white;
+  width:32px; height:32px; border-radius:50%; cursor:pointer;
+  font-size:13px; display:flex; align-items:center; justify-content:center;
+  transition:background 0.3s;
+}
+.popup-close:hover { background:var(--primary); }
+.popup-body { padding:16px 18px 28px; }
+.popup-vagas {
+  display:flex; align-items:center; gap:8px;
+  background:rgba(255,69,0,0.1); border:1px solid rgba(255,69,0,0.3);
+  border-radius:4px; padding:9px 12px; margin-bottom:14px;
+  font-size:13px; color:rgba(255,255,255,0.85);
+}
+.popup-vagas i { color:var(--primary); flex-shrink:0; }
+.popup-body h2 {
+  font-family:'Playfair Display', serif; font-size:clamp(19px,5vw,24px);
+  font-style:italic; color:white; line-height:1.2; margin-bottom:8px;
+}
+.popup-body h2 em { color:var(--pace-accent); }
+.popup-body p {
+  font-size:13px; line-height:1.75; color:rgba(255,255,255,0.55); margin-bottom:16px;
+}
+.popup-cta {
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  background:var(--primary); color:white; text-decoration:none;
+  font-family:'Oswald', sans-serif; font-size:13px; letter-spacing:2px;
+  text-transform:uppercase; padding:14px; border-radius:4px;
+  transition:background 0.3s; width:100%; font-weight:700;
+}
+.popup-cta:hover { background:var(--primary-dark); }
+.popup-no {
+  display:block; text-align:center; margin-top:10px;
+  font-size:12px; color:rgba(255,255,255,0.22);
+  cursor:pointer; text-decoration:underline; transition:color 0.3s;
+}
+.popup-no:hover { color:rgba(255,255,255,0.5); }
+  .popup-box {
+    border-radius:10px;
+    max-width:440px; width:100%;
+    max-height:88vh;
+    transform:scale(0.95) translateY(12px);
+  }
+  .popup-overlay.active .popup-box { transform:scale(1) translateY(0); }
+  .popup-handle { display:none; }
+  .popup-photo { height:190px; }
+}
+
+/* ── DESKTOP ── */
+@media (min-width:1024px) {
+  nav { padding:15px 5%; }
+  .nav-logo { width:40px; height:40px; }
+  .nav-name { font-size:18px; }
+  section { padding:100px 5%; }
+  .hero {
+    justify-content:flex-start;
+    text-align:left;
+    background:linear-gradient(to right, rgba(10,10,10,1) 35%, rgba(10,10,10,0.4) 60%, rgba(10,10,10,0) 100%), url('Vanessa.jpg') right center/contain no-repeat;
+    background-color:var(--bg-dark);
+  }
+  .hero-btns { justify-content:flex-start; }
+  .hero-content { max-width:600px; }
+  .features-grid { flex-direction:row; gap:50px; align-items:center; }
+  .light-section .features-grid { flex-direction:row; }
+  .feature-box { text-align:left; }
+  .np-content { flex-direction:row; align-items:center; gap:60px; padding:100px 5%; }
+  .np-left { flex:1; }
+  .np-stats { flex-direction:column; min-width:200px; grid-template-columns:1fr; }
+  .np-btn-main { width:auto; }
+}
 </style>
 </head>
 <body>
@@ -198,12 +328,12 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
   <a href="https://wa.me/5551998446396" target="_blank" class="nav-cta">CONVERSAR</a>
 </nav>
 
+<!-- HERO -->
 <section class="hero">
   <div class="hero-content" data-aos="fade-up" data-aos-duration="1200">
-    <span style="color:var(--primary); font-weight:700; text-transform:uppercase; font-size:12px; letter-spacing:4px; display:block; margin-bottom:15px;">Treinadora Física e Mental</span>
+    <span class="hero-eyebrow">Treinadora Física e Mental</span>
     <h1>Conquiste <span>o corpo e a mente</span> que deseja</h1>
     <p class="hero-desc">Treinos estratégicos para emagrecimento e corrida de alta performance, transformando sua rotina com resultados reais.</p>
-    
     <div class="hero-btns">
       <a href="https://wa.me/5551998446396" class="btn btn-primary">COMEÇAR AGORA</a>
       <a href="#links" class="scroll-indicator">
@@ -214,12 +344,13 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
   </div>
 </section>
 
+<!-- BODYMETRIX -->
 <section class="orange-section" id="bodymetrix">
   <div class="features-grid">
     <div class="video-container" data-aos="zoom-in">
-      <iframe width="100%" height="100%" src="https://www.youtube.com/embed/NwcExYk2DNM?si=xHYJGHUZ1ujN-2HT" frameborder="0" allowfullscreen style="position:absolute; top:0; left:0;"></iframe>
+      <iframe src="https://www.youtube.com/embed/NwcExYk2DNM?si=xHYJGHUZ1ujN-2HT" frameborder="0" allowfullscreen></iframe>
     </div>
-    <div class="feature-box" data-aos="fade-left">
+    <div class="feature-box" data-aos="fade-up">
       <h2 style="color:#fff;">Tecnologia BodyMetrix</h2>
       <p>Especialista em avaliação física com tecnologia de ultrassom para medir seu percentual de gordura e massa muscular com precisão visual avançada.</p>
       <a href="https://wa.me/5551998446396" class="btn btn-dark">AGENDAR AGORA</a>
@@ -227,9 +358,10 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
   </div>
 </section>
 
+<!-- CORRIDA & MUSCULAÇÃO -->
 <section class="light-section">
   <div class="features-grid">
-    <div class="feature-box" data-aos="fade-right">
+    <div class="feature-box" data-aos="fade-up">
       <h2>Corrida & Musculação</h2>
       <p>Planilhas personalizadas geridas via <strong>SisRUN</strong>. O melhor da tecnologia para o seu acompanhamento estratégico de performance.</p>
       <a href="https://wa.me/5551998446396" class="btn btn-secondary">QUERO MINHA PLANILHA</a>
@@ -240,6 +372,43 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
   </div>
 </section>
 
+<!-- NOSSO PACE -->
+<section class="nosso-pace-section" id="nosso-pace">
+  <div class="np-bg"></div>
+  <div class="np-overlay"></div>
+  <div class="np-content">
+
+    <div class="np-left" data-aos="fade-up">
+      <div class="np-eyebrow">
+        <div class="np-eyebrow-pill"><i class="fa-solid fa-fire"></i> Novo projeto</div>
+      </div>
+
+      <h2>Para a mulher que está carregando um peso que <em>ninguém vê.</em></h2>
+      <p>O Nosso Pace nasceu de uma história real de perda e recomeço. É uma assessoria de vida para mulheres que se perderam de si mesmas e querem se encontrar de volta, no seu ritmo, com alguém do lado.</p>
+
+      <div class="np-pills">
+        <span class="np-pill"><i class="fa-solid fa-check"></i> Acompanhamento contínuo</span>
+        <span class="np-pill"><i class="fa-solid fa-check"></i> Treino adaptável</span>
+        <span class="np-pill"><i class="fa-solid fa-check"></i> Sem julgamento</span>
+        <span class="np-pill"><i class="fa-solid fa-check"></i> Avaliação real</span>
+        <span class="np-pill"><i class="fa-solid fa-check"></i> Para quem quer recomeçar</span>
+      </div>
+
+      <div class="np-cta-group">
+        <a href="nosso-pace.html" class="np-btn-main"><i class="fa-solid fa-arrow-right"></i> Quero fazer parte</a>
+        <a href="nosso-pace.html" class="np-btn-secondary">Conhecer o projeto <i class="fa-solid fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="np-stats" data-aos="fade-up" data-aos-delay="100">
+      <div class="np-stat"><div class="num">15</div><div class="lbl">anos de experiência</div></div>
+      <div class="np-stat"><div class="num">8</div><div class="lbl">mulheres por turma</div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACESSO RÁPIDO -->
 <section class="links-section" id="links">
   <h2 class="links-title" data-aos="fade-up">Acesso Rápido</h2>
   <div class="links-grid">
@@ -247,11 +416,11 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
       <i class="fa-brands fa-whatsapp"></i>
       <div><strong>WhatsApp</strong><span>Fale direto comigo</span></div>
     </a>
-    <a href="https://www.instagram.com/vanessaeisermann" class="link-card" target="_blank" data-aos="fade-up" data-aos-delay="100">
+    <a href="https://www.instagram.com/vanessaeisermann" class="link-card" target="_blank" data-aos="fade-up" data-aos-delay="80">
       <i class="fa-brands fa-instagram"></i>
       <div><strong>Instagram</strong><span>Dicas e rotina</span></div>
     </a>
-    <a href="https://maps.app.goo.gl/jG3uSJWYM6WFnRq79" class="link-card" target="_blank" data-aos="fade-up" data-aos-delay="200">
+    <a href="https://maps.app.goo.gl/jG3uSJWYM6WFnRq79" class="link-card" target="_blank" data-aos="fade-up" data-aos-delay="160">
       <i class="fa-solid fa-location-dot"></i>
       <div><strong>Localização</strong><span>Garagem Fit</span></div>
     </a>
@@ -263,8 +432,46 @@ footer { padding: 50px 5%; background: black; color: #444; text-align: center; b
   <p>© 2026 Vanessa Eisermann. Todos os direitos reservados.</p>
 </footer>
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>AOS.init({ once: true, offset: 50 });</script>
+<!-- POPUP NOSSO PACE -->
+<div class="popup-overlay" id="popupOverlay">
+  <div class="popup-box">
+    <div class="popup-handle"></div>
+    <div class="popup-scroll">
+      <div class="popup-photo-wrap">
+        <img src="pace_chegada.jpeg" alt="Vanessa e Marcos na chegada da maratona" class="popup-photo">
+        <div class="popup-photo-overlay"></div>
+        <div class="popup-badge"><i class="fa-solid fa-fire"></i> Vagas quase esgotadas</div>
+        <button class="popup-close" id="popupClose" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="popup-body">
+        <div class="popup-vagas">
+          <i class="fa-solid fa-fire"></i>
+          <span>Turma com vagas limitadas. Inscrições abertas.</span>
+        </div>
+        <h2>Algo novo nasceu de uma história de <em>recomeço.</em></h2>
+        <p>O Nosso Pace é uma assessoria de vida para mulheres que se perderam de si mesmas e querem se encontrar de volta.</p>
+        <a href="nosso-pace.html" class="popup-cta"><i class="fa-solid fa-arrow-right"></i> Quero conhecer o Nosso Pace</a>
+        <span class="popup-no" id="popupNo">Não, já cuido de mim muito bem</span>
+      </div>
+    </div>
+  </div>
+</div>
 
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ once:true, offset:40, duration:800 });
+
+(function() {
+  var overlay = document.getElementById('popupOverlay');
+  var closeBtn = document.getElementById('popupClose');
+  var noBtn    = document.getElementById('popupNo');
+  function open()  { overlay.classList.add('active'); }
+  function close() { overlay.classList.remove('active'); }
+  setTimeout(open, 2800);
+  closeBtn.addEventListener('click', close);
+  noBtn.addEventListener('click', close);
+  overlay.addEventListener('click', function(e) { if (e.target === overlay) close(); });
+})();
+</script>
 </body>
 </html>
