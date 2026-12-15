@@ -15,20 +15,20 @@
             "order": 0
         },
         {
-            "id": "exata-engenharia-e-per-cias-bd48",
-            "title": "Exata Engenharia e Perícias",
-            "category": "landing",
-            "image": "",
-            "link": "https://exata.aeronsolutions.com.br/?v3",
-            "active": true,
-            "order": 1
-        },
-        {
             "id": "infinite-view-4571",
             "title": "Infinite View",
             "category": "landing",
             "image": "",
             "link": "https://infiniteview360.com.br/",
+            "active": true,
+            "order": 1
+        },
+        {
+            "id": "exata-engenharia-e-per-cias-bd48",
+            "title": "Exata Engenharia e Perícias",
+            "category": "landing",
+            "image": "",
+            "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
             "order": 2
         },
