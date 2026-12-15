@@ -24,20 +24,20 @@
             "order": 1
         },
         {
-            "id": "exata-engenharia-e-per-cias-bd48",
-            "title": "Exata Engenharia e Perícias",
-            "category": "landing",
-            "image": "",
-            "link": "https://exata.aeronsolutions.com.br/?v3",
-            "active": true,
-            "order": 2
-        },
-        {
             "id": "stopcar-centro-automotivo-3d94",
             "title": "StopCar Centro Automotivo",
             "category": "landing",
             "image": "",
             "link": "https://www.stopcarrs.com.br",
+            "active": true,
+            "order": 2
+        },
+        {
+            "id": "exata-engenharia-e-per-cias-bd48",
+            "title": "Exata Engenharia e Perícias",
+            "category": "landing",
+            "image": "",
+            "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
             "order": 3
         },
