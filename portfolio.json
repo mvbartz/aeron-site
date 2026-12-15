@@ -42,13 +42,22 @@
             "order": 3
         },
         {
+            "id": "ok-odonto-e-sa-de-91ee",
+            "title": "OK Odonto e Saúde",
+            "category": "tour",
+            "image": "",
+            "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
+            "active": true,
+            "order": 4
+        },
+        {
             "id": "camile-baierle-advogada-350a",
             "title": "Camile Baierle Advogada",
             "category": "landing",
             "image": "",
             "link": "https://camilebaierle.adv.br/",
             "active": true,
-            "order": 4
+            "order": 5
         },
         {
             "id": "exata-engenharia-e-per-cias-bd48",
@@ -57,7 +66,7 @@
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
-            "order": 5
+            "order": 6
         },
         {
             "id": "air-clean-5d99",
@@ -65,15 +74,6 @@
             "category": "landing",
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
-            "active": true,
-            "order": 6
-        },
-        {
-            "id": "ok-odonto-e-sa-de-91ee",
-            "title": "OK Odonto e Saúde",
-            "category": "tour",
-            "image": "",
-            "link": "https://okodontoesaude.aeronsolutions.com.br/tourvirtual/",
             "active": true,
             "order": 7
         },
