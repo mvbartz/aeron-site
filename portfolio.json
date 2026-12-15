@@ -51,13 +51,22 @@
             "order": 4
         },
         {
+            "id": "latic-nio-la-serrana-4e8e",
+            "title": "Laticínio La Serrana",
+            "category": "landing",
+            "image": "",
+            "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
+            "active": true,
+            "order": 5
+        },
+        {
             "id": "camile-baierle-advogada-350a",
             "title": "Camile Baierle Advogada",
             "category": "landing",
             "image": "",
             "link": "https://camilebaierle.adv.br/",
             "active": true,
-            "order": 5
+            "order": 6
         },
         {
             "id": "eletroclima-6ea8",
@@ -66,7 +75,7 @@
             "image": "",
             "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
-            "order": 6
+            "order": 7
         },
         {
             "id": "duas-meninas-garden-166f",
@@ -75,7 +84,7 @@
             "image": "",
             "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 8
         },
         {
             "id": "exata-engenharia-e-per-cias-bd48",
@@ -84,7 +93,7 @@
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
-            "order": 8
+            "order": 9
         },
         {
             "id": "air-clean-5d99",
@@ -93,7 +102,7 @@
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
             "active": true,
-            "order": 9
+            "order": 10
         },
         {
             "id": "hotel-manancial-e099",
@@ -102,7 +111,7 @@
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 10
+            "order": 11
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -110,15 +119,6 @@
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
-            "active": true,
-            "order": 11
-        },
-        {
-            "id": "latic-nio-la-serrana-4e8e",
-            "title": "Laticínio La Serrana",
-            "category": "landing",
-            "image": "",
-            "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
             "active": true,
             "order": 12
         },
