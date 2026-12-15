@@ -137,7 +137,7 @@
             "category": "landing",
             "image": "",
             "link": "https://marcenariamaioli.netlify.app/",
-            "active": true,
+            "active": false,
             "order": 14
         },
         {
