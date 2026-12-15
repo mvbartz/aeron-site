@@ -60,22 +60,13 @@
             "order": 5
         },
         {
-            "id": "camile-baierle-advogada-350a",
-            "title": "Camile Baierle Advogada",
-            "category": "landing",
-            "image": "",
-            "link": "https://camilebaierle.adv.br/",
-            "active": true,
-            "order": 6
-        },
-        {
             "id": "eletroclima-6ea8",
             "title": "EletroClima",
             "category": "landing",
             "image": "",
             "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 6
         },
         {
             "id": "duas-meninas-garden-166f",
@@ -83,6 +74,15 @@
             "category": "landing",
             "image": "",
             "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
+            "active": true,
+            "order": 7
+        },
+        {
+            "id": "camile-baierle-advogada-350a",
+            "title": "Camile Baierle Advogada",
+            "category": "landing",
+            "image": "",
+            "link": "https://camilebaierle.adv.br/",
             "active": true,
             "order": 8
         },
