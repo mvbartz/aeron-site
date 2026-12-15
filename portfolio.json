@@ -60,13 +60,22 @@
             "order": 5
         },
         {
+            "id": "eletroclima-6ea8",
+            "title": "EletroClima",
+            "category": "landing",
+            "image": "",
+            "link": "https://eletroclima.aeronsolutions.com.br/",
+            "active": true,
+            "order": 6
+        },
+        {
             "id": "exata-engenharia-e-per-cias-bd48",
             "title": "Exata Engenharia e Perícias",
             "category": "landing",
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
-            "order": 6
+            "order": 7
         },
         {
             "id": "air-clean-5d99",
@@ -75,7 +84,7 @@
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
             "active": true,
-            "order": 7
+            "order": 8
         },
         {
             "id": "hotel-manancial-e099",
@@ -84,7 +93,7 @@
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 8
+            "order": 9
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -92,15 +101,6 @@
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
-            "active": true,
-            "order": 9
-        },
-        {
-            "id": "eletroclima-6ea8",
-            "title": "EletroClima",
-            "category": "landing",
-            "image": "",
-            "link": "https://eletroclima.aeronsolutions.com.br/",
             "active": true,
             "order": 10
         },
