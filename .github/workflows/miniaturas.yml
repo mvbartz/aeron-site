@@ -1,0 +1,40 @@
+name: Gerar miniaturas do portfolio
+
+# Roda quando o portfolio.json muda (painel salvou um trabalho novo) ou manualmente.
+on:
+  push:
+    branches: [main]
+    paths: ["portfolio.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: miniaturas
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          pip install playwright pillow
+          playwright install --with-deps chromium
+      - name: Gerar miniaturas que faltam
+        run: python .github/scripts/gerar_miniaturas.py
+      - name: Enviar novas miniaturas
+        run: |
+          git config user.name "AERON Miniaturas"
+          git config user.email "actions@users.noreply.github.com"
+          git add images/portfolio
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "Portfolio: miniaturas geradas automaticamente"
+          git pull --rebase origin main
+          git push origin main
+          curl -s "https://aeronsolutions.com.br/webhook.php?token=aeron_deploy_2026" || true
