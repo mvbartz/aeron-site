@@ -1,0 +1,6 @@
+# Vanessa Eisermann (GaragemFit): endereco unico da home
+# /index.html vira / apenas no subdominio. A copia em aeronsolutions.com.br/vanessaeisermann/ nao e afetada.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^vanessaeisermann\.aeronsolutions\.com\.br$ [NC]
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ https://vanessaeisermann.aeronsolutions.com.br/ [R=301,L]
