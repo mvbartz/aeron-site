@@ -69,13 +69,22 @@
             "order": 6
         },
         {
+            "id": "duas-meninas-garden-166f",
+            "title": "Duas Meninas Garden",
+            "category": "landing",
+            "image": "",
+            "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
+            "active": true,
+            "order": 7
+        },
+        {
             "id": "exata-engenharia-e-per-cias-bd48",
             "title": "Exata Engenharia e Perícias",
             "category": "landing",
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
-            "order": 7
+            "order": 8
         },
         {
             "id": "air-clean-5d99",
@@ -84,7 +93,7 @@
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
             "active": true,
-            "order": 8
+            "order": 9
         },
         {
             "id": "hotel-manancial-e099",
@@ -93,7 +102,7 @@
             "image": "",
             "link": "https://exataengenhariaepericias.com.br/tour/hotelmanancial/",
             "active": true,
-            "order": 9
+            "order": 10
         },
         {
             "id": "ok-odonto-e-sa-de-128f",
@@ -101,15 +110,6 @@
             "category": "landing",
             "image": "",
             "link": "https://okodontoesaude.aeronsolutions.com.br/",
-            "active": true,
-            "order": 10
-        },
-        {
-            "id": "duas-meninas-garden-166f",
-            "title": "Duas Meninas Garden",
-            "category": "landing",
-            "image": "",
-            "link": "https://duasmeninasgarden.aeronsolutions.com.br/",
             "active": true,
             "order": 11
         },
