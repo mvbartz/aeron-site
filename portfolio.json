@@ -33,13 +33,22 @@
             "order": 2
         },
         {
+            "id": "camile-baierle-advogada-350a",
+            "title": "Camile Baierle Advogada",
+            "category": "landing",
+            "image": "",
+            "link": "https://camilebaierle.adv.br/",
+            "active": true,
+            "order": 3
+        },
+        {
             "id": "exata-engenharia-e-per-cias-bd48",
             "title": "Exata Engenharia e Perícias",
             "category": "landing",
             "image": "",
             "link": "https://exata.aeronsolutions.com.br/?v3",
             "active": true,
-            "order": 3
+            "order": 4
         },
         {
             "id": "air-clean-5d99",
@@ -47,15 +56,6 @@
             "category": "landing",
             "image": "",
             "link": "https://airclean.aeronsolutions.com.br/",
-            "active": true,
-            "order": 4
-        },
-        {
-            "id": "camile-baierle-advogada-350a",
-            "title": "Camile Baierle Advogada",
-            "category": "landing",
-            "image": "",
-            "link": "https://camilebaierle.adv.br/",
             "active": true,
             "order": 5
         },
