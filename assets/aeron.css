@@ -153,3 +153,24 @@ footer{border-top:1px solid var(--line);padding:52px 0 34px;background:#0a1428}
   .subhero{padding:150px var(--shell) 90px}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;filter:none}}
+
+/* ── Institucional: links do rodapé e páginas de texto ── */
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.foot-links a{color:var(--paper);opacity:.8;transition:opacity .25s}
+.foot-links a:hover{opacity:1;color:var(--orange)}
+@media(pointer:coarse){.foot-links a{display:inline-block;padding:10px 0}}
+.doc{max-width:760px}
+.doc h2{font-family:var(--disp);font-weight:700;font-size:clamp(1.25rem,3vw,1.65rem);line-height:1.15;letter-spacing:-.02em;margin:38px 0 12px}
+.doc h2:first-child,.doc .upd+h2{margin-top:0}
+.doc p,.doc li{color:var(--mist);line-height:1.7;font-size:1.02rem}
+.doc p+p{margin-top:12px}
+.doc ul,.doc ol{margin:10px 0 0 1.2em}
+.doc li+li{margin-top:8px}
+.doc a{color:var(--paper);text-decoration:underline;text-decoration-color:rgba(242,101,34,.6);text-underline-offset:3px}
+.doc a:hover{color:var(--orange)}
+.doc .upd{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist);margin-bottom:26px}
+.doc .contact-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.doc .contact-list li{display:flex;flex-direction:column;gap:2px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(240,234,221,.03)}
+.contact-list strong{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--mist)}
+.contact-list a,.contact-list span{font-size:1.05rem;color:var(--paper)}
+.contact-list a{text-decoration:none}

@@ -41,6 +41,12 @@ RewriteRule ^servico/imagens-aereas\.html$ / [R=301,L]
 RewriteRule ^servico/videos-360\.html$     / [R=301,L]
 RewriteRule ^servico/fotos-360\.html$      / [R=301,L]
 
+# Versao em Markdown da home para agentes de IA: quem pede Accept text/markdown em / recebe /index.md.
+# Os demais continuam com o HTML. A segunda regra marca a home para o cabecalho Link (mais abaixo).
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ /index.md [L]
+RewriteRule ^$ - [E=AERON_HOME:1]
+
 # ── Formulário antigo removido → fala direto no WhatsApp ─────
 RewriteRule ^contato\.php$ https://wa.me/5551999263252 [R=301,L]
 
@@ -91,4 +97,19 @@ ErrorDocument 404 /404.html
   Header set X-Frame-Options "SAMEORIGIN"
   Header set X-XSS-Protection "1; mode=block"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# ── Markdown e cabecalho Link da home (agentes de IA) ─────────
+AddType text/markdown .md
+<IfModule mod_headers.c>
+  <Files "index.md">
+    Header set Content-Type "text/markdown; charset=utf-8"
+  </Files>
+  <FilesMatch "^index\.(html|md)$">
+    Header append Vary Accept
+  </FilesMatch>
+  Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"" env=AERON_HOME
+  Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=AERON_HOME
+  Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"" env=REDIRECT_AERON_HOME
+  Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=REDIRECT_AERON_HOME
 </IfModule>

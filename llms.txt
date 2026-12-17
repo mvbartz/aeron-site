@@ -20,6 +20,8 @@ Captura presencial em Santa Cruz do Sul (RS) e região. Perfil no Google e Landi
 ## Contato
 
 - WhatsApp: +55 51 99926-3252 (https://wa.me/5551999263252)
+- E-mail: contato@aeronsolutions.com.br
+- Telefone: +5551999263252 (mesmo número do WhatsApp)
 - Instagram: https://www.instagram.com/aeronsolutions/
 - Site: https://aeronsolutions.com.br/
 
@@ -27,3 +29,8 @@ Captura presencial em Santa Cruz do Sul (RS) e região. Perfil no Google e Landi
 
 - [Página inicial e portfólio](https://aeronsolutions.com.br/): trabalhos entregues de tour virtual, perfil no Google e landing pages.
 - [Links rápidos](https://aeronsolutions.com.br/links.html)
+- [Sobre a AERON](https://aeronsolutions.com.br/sobre.html)
+- [Contato](https://aeronsolutions.com.br/contato.html)
+- [Termos de uso](https://aeronsolutions.com.br/termos.html)
+- [Política de Privacidade](https://aeronsolutions.com.br/privacidade.html)
+- [Versão em Markdown da página inicial](https://aeronsolutions.com.br/index.md)

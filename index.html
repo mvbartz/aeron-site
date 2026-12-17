@@ -24,10 +24,94 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"AERON Solutions",
-"description":"Tour Virtual 360° interativo e no Perfil do Google, e Landing Pages.",
-"address":{"@type":"PostalAddress","addressLocality":"Santa Cruz do Sul","addressRegion":"RS","addressCountry":"BR"},
-"areaServed":"Santa Cruz do Sul e região","knowsAbout":["Tour Virtual 360","Perfil da Empresa no Google","Landing Pages"]}
+{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://aeronsolutions.com.br/#negocio",
+ "name": "AERON Solutions",
+ "url": "https://aeronsolutions.com.br/",
+ "description": "Tour Virtual 360° interativo e no Perfil do Google, e Landing Pages.",
+ "image": "https://aeronsolutions.com.br/images/og-image.jpg",
+ "logo": "https://aeronsolutions.com.br/images/logo-aeron.png",
+ "telephone": "+5551999263252",
+ "email": "contato@aeronsolutions.com.br",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Santa Cruz do Sul",
+  "addressRegion": "RS",
+  "addressCountry": "BR"
+ },
+ "areaServed": "Santa Cruz do Sul e região",
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer service",
+  "telephone": "+5551999263252",
+  "email": "contato@aeronsolutions.com.br",
+  "availableLanguage": "pt-BR",
+  "areaServed": "BR"
+ },
+ "sameAs": [
+  "https://www.instagram.com/aeronsolutions/"
+ ],
+ "knowsAbout": [
+  "Tour Virtual 360",
+  "Perfil da Empresa no Google",
+  "Landing Pages"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://aeronsolutions.com.br/#site",
+   "name": "AERON Solutions",
+   "url": "https://aeronsolutions.com.br/",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://aeronsolutions.com.br/#negocio"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aeronsolutions.com.br/tour-virtual.html#servico",
+   "name": "Tour Virtual 360°",
+   "serviceType": "Tour Virtual 360°",
+   "description": "Ambiente navegável em 360° para o cliente conhecer o espaço antes da visita, em dois formatos: tour interativo no site e tour publicado direto no Google Maps.",
+   "url": "https://aeronsolutions.com.br/tour-virtual.html",
+   "areaServed": "Santa Cruz do Sul e região",
+   "provider": {
+    "@id": "https://aeronsolutions.com.br/#negocio"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aeronsolutions.com.br/gbp.html#servico",
+   "name": "Perfil da Empresa no Google",
+   "serviceType": "Perfil da Empresa no Google",
+   "description": "Estruturação e otimização do perfil para a empresa aparecer melhor e ser escolhida no Google Maps e na Busca.",
+   "url": "https://aeronsolutions.com.br/gbp.html",
+   "areaServed": "Brasil",
+   "provider": {
+    "@id": "https://aeronsolutions.com.br/#negocio"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aeronsolutions.com.br/landing-pages.html#servico",
+   "name": "Landing Pages",
+   "serviceType": "Landing Page",
+   "description": "Páginas rápidas e diretas, feitas para transformar acessos em contatos pelo WhatsApp.",
+   "url": "https://aeronsolutions.com.br/landing-pages.html",
+   "areaServed": "Brasil",
+   "provider": {
+    "@id": "https://aeronsolutions.com.br/#negocio"
+   }
+  }
+ ]
+}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -389,6 +473,13 @@
   .foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:10px}
   .foot-grid ul a{color:var(--paper);opacity:.8;font-size:.95rem;transition:opacity .25s}
   .foot-grid ul a:hover{opacity:1;color:var(--orange)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+  .foot-links a{color:var(--paper);opacity:.8;transition:opacity .25s}
+  .foot-links a:hover{opacity:1;color:var(--orange)}
+  @media(pointer:coarse){.foot-links a{display:inline-block;padding:10px 0}}
+  .cta-alt{margin-top:18px;font-size:.95rem;color:var(--mist)}
+  .cta-alt a{color:var(--paper);text-decoration:underline;text-decoration-color:rgba(242,101,34,.6);text-underline-offset:3px}
+  .cta-alt a:hover{color:var(--orange)}
   .foot-bottom{border-top:1px solid var(--line);margin-top:40px;padding-top:24px;display:flex;flex-direction:column;gap:8px;color:var(--mist);font-size:.82rem}
 
   @keyframes pulse{0%{transform:translate(-50%,-50%) scale(1);opacity:.7}100%{transform:translate(-50%,-50%) scale(2.4);opacity:0}}
@@ -666,6 +757,7 @@
         <a class="btn btn-glass" href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
       </div>
+      <p class="cta-alt">Prefere ligar ou escrever? <a href="tel:+5551999263252">(51) 99926-3252</a> · <a href="mailto:contato@aeronsolutions.com.br">contato@aeronsolutions.com.br</a></p>
     </div>
   </div>
 </section>
@@ -679,10 +771,11 @@
         <p>Transformamos espaços reais em experiências digitais. Tour Virtual, presença no Google e Landing Pages, em Santa Cruz do Sul, RS.</p>
       </div>
       <div><h5>Soluções</h5><ul><li><a href="tour-virtual.html">Tour Virtual</a></li><li><a href="gbp.html">Google</a></li><li><a href="landing-pages.html">Landing Pages</a></li></ul></div>
-      <div><h5>Contato</h5><ul><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></li></ul></div>
+      <div><h5>Contato</h5><ul><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></li><li><a href="mailto:contato@aeronsolutions.com.br">contato@aeronsolutions.com.br</a></li><li><a href="tel:+5551999263252">(51) 99926-3252</a></li></ul></div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 AERON Solutions · Santa Cruz do Sul, RS</span>
+      <div class="foot-links"><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></div>
       <span>Transformamos espaços reais em experiências digitais.</span>
     </div>
   </div>
@@ -1096,6 +1189,36 @@
   })();
 
   onScroll();
+</script>
+<script>
+/* WebMCP: ferramentas para agentes de IA. So registra se o navegador oferecer navigator.modelContext. */
+(function(){
+  if(!navigator.modelContext||typeof navigator.modelContext.registerTool!=='function')return;
+  var BASE='https://aeronsolutions.com.br',WA='5551999263252',MAIL='contato@aeronsolutions.com.br';
+  var SERVICOS=[
+    {nome:'Tour Virtual 360°',url:BASE+'/tour-virtual.html',descricao:'Ambiente navegável em 360° para o cliente conhecer o espaço antes da visita, em dois formatos: tour interativo no site e tour publicado direto no Google Maps.'},
+    {nome:'Perfil da Empresa no Google',url:BASE+'/gbp.html',descricao:'Estruturação e otimização do perfil para a empresa aparecer melhor e ser escolhida no Google Maps e na Busca.'},
+    {nome:'Landing Pages',url:BASE+'/landing-pages.html',descricao:'Páginas rápidas e diretas, feitas para transformar acessos em contatos pelo WhatsApp.'}
+  ];
+  var CONTATO={whatsapp:'+55 51 99926-3252',whatsapp_link:'https://wa.me/'+WA,telefone:'+5551999263252',email:MAIL,instagram:'https://www.instagram.com/aeronsolutions/',cidade:'Santa Cruz do Sul, RS',atendimento:'Captura presencial em Santa Cruz do Sul (RS) e região. Perfil no Google e Landing Pages em todo o Brasil, de forma remota.'};
+  function resp(o){return {content:[{type:'text',text:JSON.stringify(o)}]};}
+  var ferramentas=[
+    {name:'listar_servicos',description:'Lista os serviços da AERON Solutions (Tour Virtual 360°, Perfil da Empresa no Google e Landing Pages), com descrição e página de cada um.',
+     inputSchema:{type:'object',properties:{}},
+     execute:async function(){return resp({servicos:SERVICOS});}},
+    {name:'obter_contato',description:'Retorna os canais de contato da AERON Solutions: WhatsApp, telefone, e-mail, Instagram, cidade e área de atendimento.',
+     inputSchema:{type:'object',properties:{}},
+     execute:async function(){return resp(CONTATO);}},
+    {name:'abrir_whatsapp',description:'Monta o link do WhatsApp da AERON Solutions com uma mensagem inicial e abre a conversa em uma nova aba.',
+     inputSchema:{type:'object',properties:{mensagem:{type:'string',description:'Mensagem inicial opcional. Se vazia, usa uma saudação padrão.'}}},
+     execute:async function(args){
+       var texto=(args&&typeof args.mensagem==='string'&&args.mensagem.trim())||'Olá! Vim pelo site e gostaria de mais informações.';
+       var link='https://wa.me/'+WA+'?text='+encodeURIComponent(texto);
+       try{window.open(link,'_blank','noopener');}catch(e){}
+       return resp({link:link,mensagem:texto});}}
+  ];
+  ferramentas.forEach(function(t){try{navigator.modelContext.registerTool(t);}catch(e){}});
+})();
 </script>
 </body>
 </html>
