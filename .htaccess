@@ -108,8 +108,8 @@ AddType text/markdown .md
   <FilesMatch "^index\.(html|md)$">
     Header append Vary Accept
   </FilesMatch>
-  Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"" env=AERON_HOME
-  Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=AERON_HOME
-  Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"" env=REDIRECT_AERON_HOME
-  Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=REDIRECT_AERON_HOME
+  Header add Link '</llms.txt>; rel="describedby"; type="text/plain"' env=AERON_HOME
+  Header add Link '</index.md>; rel="alternate"; type="text/markdown"' env=AERON_HOME
+  Header add Link '</llms.txt>; rel="describedby"; type="text/plain"' env=REDIRECT_AERON_HOME
+  Header add Link '</index.md>; rel="alternate"; type="text/markdown"' env=REDIRECT_AERON_HOME
 </IfModule>
