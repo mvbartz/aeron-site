@@ -40,3 +40,7 @@ Captura presencial em Santa Cruz do Sul (RS) e região. Perfil no Google e Landi
 - [Termos de uso](https://aeronsolutions.com.br/termos.html)
 - [Política de Privacidade](https://aeronsolutions.com.br/privacidade.html)
 - [Versão em Markdown da página inicial](https://aeronsolutions.com.br/index.md)
+
+## Para agentes de IA
+
+- Servidor MCP (somente leitura, para agentes de IA): https://aeronsolutions.com.br/mcp (cartão: https://aeronsolutions.com.br/.well-known/mcp/server-card.json)

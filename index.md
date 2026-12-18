@@ -58,3 +58,4 @@ Trabalhos entregues de tour virtual, perfil no Google e landing pages: [aeronsol
 - [Termos de uso](https://aeronsolutions.com.br/termos.html)
 - [Política de Privacidade](https://aeronsolutions.com.br/privacidade.html)
 - [Resumo para agentes de IA (llms.txt)](https://aeronsolutions.com.br/llms.txt)
+- Servidor MCP (somente leitura, para agentes de IA): https://aeronsolutions.com.br/mcp (cartão: https://aeronsolutions.com.br/.well-known/mcp/server-card.json)

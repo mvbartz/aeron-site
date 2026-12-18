@@ -47,6 +47,9 @@ RewriteCond %{HTTP:Accept} text/markdown [NC]
 RewriteRule ^$ /index.md [L]
 RewriteRule ^$ - [E=AERON_HOME:1]
 
+# Servidor MCP (somente leitura) para agentes de IA: /mcp responde pelo arquivo mcp.php.
+RewriteRule ^mcp/?$ /mcp.php [L]
+
 # ── Formulário antigo removido → fala direto no WhatsApp ─────
 RewriteRule ^contato\.php$ https://wa.me/5551999263252 [R=301,L]
 
@@ -81,6 +84,14 @@ ErrorDocument 404 /404.html
 <Files "portfolio.json">
   <IfModule mod_headers.c>
     Header set Cache-Control "no-cache"
+  </IfModule>
+</Files>
+
+# ── Cartao do servidor MCP: publico, JSON, com CORS aberto para agentes ─
+<Files "server-card.json">
+  <IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
   </IfModule>
 </Files>
 

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "name": "br.com.aeronsolutions/mcp",
+  "title": "AERON Solutions",
+  "description": "Servidor MCP somente leitura da AERON Solutions (Santa Cruz do Sul, RS). Consulta serviços (Tour Virtual 360°, Perfil da Empresa no Google e Landing Pages), cidades atendidas, contato e perguntas frequentes, e gera links de WhatsApp para pedir orçamento.",
+  "websiteUrl": "https://aeronsolutions.com.br/",
+  "serverInfo": {
+    "name": "br.com.aeronsolutions/mcp",
+    "title": "AERON Solutions",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://aeronsolutions.com.br/mcp"
+  },
+  "endpoint": "https://aeronsolutions.com.br/mcp",
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": { "required": false },
+  "tools": [
+    { "name": "listar_servicos", "description": "Lista os serviços da AERON Solutions, com descrição, página e região de atendimento." },
+    { "name": "obter_contato", "description": "Devolve WhatsApp, telefone, e-mail, Instagram, cidade e páginas institucionais." },
+    { "name": "listar_cidades_atendidas", "description": "Lista as cidades com captura presencial e o que é atendido de forma remota." },
+    { "name": "perguntas_frequentes", "description": "Respostas às dúvidas mais comuns sobre Tour Virtual, prazo, região e orçamento." },
+    { "name": "gerar_link_whatsapp", "description": "Gera um link do WhatsApp com a mensagem preenchida. Não envia nada." }
+  ]
+}
