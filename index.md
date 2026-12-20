@@ -18,6 +18,11 @@ Atendemos imóveis de alto padrão, imobiliárias, construtoras e negócios loca
 - [Tour Virtual 360° em Venâncio Aires](https://aeronsolutions.com.br/tour-virtual-venancio-aires.html)
 - [Tour Virtual 360° em Lajeado](https://aeronsolutions.com.br/tour-virtual-lajeado.html)
 
+## Blog
+
+- [Blog da AERON](https://aeronsolutions.com.br/blog/): guias práticos sobre Tour Virtual 360°, Perfil da Empresa no Google e Landing Pages.
+- [Quanto custa um Tour Virtual 360°?](https://aeronsolutions.com.br/blog/quanto-custa-tour-virtual-360.html): o que muda o preço, o que perguntar antes de fechar e como pedir orçamento.
+
 ## Como funciona
 
 1. Contato: entendemos o espaço, o público e o objetivo.
