@@ -23,6 +23,7 @@ Atendemos imóveis de alto padrão, imobiliárias, construtoras e negócios loca
 - [Blog da AERON](https://aeronsolutions.com.br/blog/): guias práticos sobre Tour Virtual 360°, Perfil da Empresa no Google e Landing Pages.
 - [Quanto custa um Tour Virtual 360°?](https://aeronsolutions.com.br/blog/quanto-custa-tour-virtual-360.html): o que muda o preço, o que perguntar antes de fechar e como pedir orçamento.
 - [Tour Virtual no Google Maps ou interativo no site: qual escolher](https://aeronsolutions.com.br/blog/tour-virtual-google-maps-ou-site.html): quando usar cada formato e quando vale ter os dois.
+- [Perfil da Empresa no Google: o que ajustar para aparecer melhor](https://aeronsolutions.com.br/blog/perfil-da-empresa-google-o-que-ajustar.html): ordem dos ajustes, erros comuns, como medir e três casos reais.
 
 ## Como funciona
 
