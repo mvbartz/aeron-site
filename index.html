@@ -1,11 +1,27 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" class="no-js">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
 <title>AERON Solutions · Tour Virtual 360°, Google e Landing Pages</title>
-<link rel="canonical" href="https://aeronsolutions.com.br/">
 <meta name="description" content="Mais visibilidade para seu negócio, mais oportunidades. Tour Virtual 360° imersivo, presença estratégica no Google e Landing Pages que transformam acessos em clientes.">
+<meta name="theme-color" content="#060E22">
+<link rel="icon" href="assets/img/icone.png" type="image/png">
+<link rel="preload" href="assets/fonts/mona-sans-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=16">
+<script>
+(function () {
+  var d = document.documentElement, q = location.search;
+  d.classList.remove("no-js"); d.classList.add("js");
+  /* a abertura roda na primeira visita e quando a pagina e recarregada; quem volta de outra pagina cai direto no site */
+  var ja = false, nav = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  try { ja = sessionStorage.getItem("aeron-abriu") === "1" && nav.type !== "reload"; sessionStorage.setItem("aeron-abriu", "1"); } catch (e) {}
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches && !/[?&]anim=1/.test(q)) d.classList.add("rm");
+  if (!d.classList.contains("rm") && !/[?&]intro=0/.test(q) && !location.hash && !ja) { d.classList.add("abrindo"); if ("scrollRestoration" in history) history.scrollRestoration = "manual"; }
+})();
+</script>
+<link rel="canonical" href="https://aeronsolutions.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AERON Solutions">
 <meta property="og:locale" content="pt_BR">
@@ -19,10 +35,6 @@
 <meta name="twitter:title" content="Mais visibilidade. Mais oportunidades. | AERON Solutions">
 <meta name="twitter:description" content="Tour Virtual 360° imersivo, presença no Google e Landing Pages que transformam acessos em clientes.">
 <meta name="twitter:image" content="https://aeronsolutions.com.br/images/og-image.jpg">
-<link rel="icon" href="images/logo-aeron.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -121,1075 +133,194 @@
 {"@type":"Question","name":"Vocês atendem em qual região?","acceptedAnswer":{"@type":"Answer","text":"Captura presencial em Santa Cruz do Sul e região. Landing Pages e Google atendemos todo o Brasil."}}
 ]}
 </script>
-<style>
-  :root{
-    --navy:#14294E; --navy-deep:#0B1730; --navy-2:#1B396B;
-    --azure:#29A8E0; --orange:#F26522;
-    --paper:#F0EADD; --mist:#9FB0CE; --line:rgba(240,234,221,.15);
-    --shell:clamp(20px,5vw,64px);
-    --disp:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',monospace;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--sans);background:var(--navy-deep);color:var(--paper);
-    -webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
-  a{color:inherit;text-decoration:none}
-  img,svg,iframe{display:block;max-width:100%}
-  :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
-  .mono{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
-  .wrap{max-width:1180px;margin:0 auto;padding-inline:var(--shell)}
-  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist)}
-  .eyebrow .mk{width:8px;height:8px;background:var(--orange);transform:rotate(45deg);flex:none}
-  .sec-h{font-family:var(--disp);font-weight:700;font-size:clamp(1.8rem,4.8vw,3rem);line-height:1.04;letter-spacing:-.025em;margin:16px 0 0}
-  .sec-h .stop{color:var(--orange)}
-  .reveal{opacity:0;transform:translateY(32px) scale(.99);filter:blur(3px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s ease}
-  .reveal.in{opacity:1;transform:none;filter:none}
-  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:15px 24px;
-    display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:.3s;cursor:pointer;border:none;border-radius:12px}
-  .btn svg{width:15px;height:15px}
-  .btn-solid{background:var(--orange);color:#1a0e06;font-weight:500}
-  .btn-solid:hover{transform:translateY(-2px)}
-  .btn-glass{background:rgba(240,234,221,.06);color:var(--paper);border:1px solid var(--line)}
-  .btn-glass:hover{border-color:var(--paper);background:rgba(240,234,221,.1)}
-  .btn-outline{background:rgba(240,234,221,.06);color:var(--paper);border:1px solid rgba(242,101,34,.55)}
-  .btn-outline:hover{border-color:var(--orange);background:rgba(242,101,34,.12)}
-  .lnk{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);transition:gap .3s}
-  .lnk:hover{gap:13px}
-  .lnk svg{width:14px;height:14px;stroke:currentColor}
-
-  /* NAV */
-  nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;
-    padding:16px var(--shell);transition:background .4s,padding .4s;border-bottom:1px solid transparent}
-  nav.scrolled{background:rgba(11,23,48,.8);backdrop-filter:blur(12px);border-bottom-color:var(--line);padding:12px var(--shell)}
-  .brand{display:flex;align-items:center}
-  .brand .logo{height:26px;width:auto;display:block}
-  footer .brand .logo{height:30px}
-  .nav-right{display:flex;align-items:center;gap:26px}
-  .nav-right a.lk{display:none}
-  .nav-right .contact{display:none;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);padding:9px 16px;transition:.3s}
-  .nav-right .contact:hover{border-color:var(--orange)}
-  .menu-btn{background:none;border:none;color:#fff;cursor:pointer;padding:6px;display:flex}
-  #mobmenu{position:fixed;inset:54px 0 auto 0;z-index:59;display:none;flex-direction:column;
-    background:rgba(11,23,48,.97);backdrop-filter:blur(14px);padding:12px var(--shell) 22px;border-top:1px solid var(--line)}
-  #mobmenu.open{display:flex}
-  #mobmenu a{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);padding:14px 0;border-bottom:1px solid var(--line)}
-  #mobmenu a:last-child{border:none;color:var(--orange)}
-
-  /* HERO 360: ambiente navegável (WebGL leve) com pontos de serviço presos na cena */
-  .hero{position:relative;height:100svh;min-height:600px;overflow:hidden;
-    background:radial-gradient(120% 90% at 50% 42%, #16305c 0%, var(--navy) 45%, var(--navy-deep) 100%)}
-  .pano{position:absolute;inset:0;z-index:1;touch-action:pan-y;cursor:grab;will-change:transform,opacity;-webkit-user-select:none;user-select:none}
-  .pano.drag{cursor:grabbing}
-  .pano canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .hero.no-gl .pano{background:#0B1730 url(images/pano-hero.webp) 50% 44%/auto 160% no-repeat}
-  .hero.no-gl .pano canvas{display:none}
-  /* logo AERON na abertura: aparece sobre a grade e some quando o ambiente surge */
-  .glogo{position:absolute;inset:0;pointer-events:none;transition:opacity 1.2s ease}
-  .glogo i{position:absolute;top:30%;left:50%;width:min(80%,560px);aspect-ratio:2.19/1;display:block;
-    transform:translate(-50%,-50%) perspective(1100px) rotateX(13deg);
-    background:linear-gradient(178deg,#6f9fdc 0%,#345f9e 100%);
-    -webkit-mask:url(images/logo-aeron.png) no-repeat;mask:url(images/logo-aeron.png) no-repeat;
-    -webkit-mask-size:223% auto;mask-size:223% auto;-webkit-mask-position:left center;mask-position:left center;
-    opacity:.26;mix-blend-mode:screen;filter:blur(.5px)}
-  @media(max-width:600px){.glogo i{top:25%;width:90%}}
-  @media(min-width:900px){.glogo i{top:40%;left:63%;width:min(52%,560px)}}
-  .hero.lit .glogo{opacity:0}
-  /* logo maior no topo (encolhe um pouco ao rolar a página) */
-  nav .brand .logo{height:38px;transition:height .4s ease}
-  nav.scrolled .brand .logo{height:30px}
-  @media(max-width:600px){nav .brand .logo{height:32px}nav.scrolled .brand .logo{height:28px}}
-  /* menu legível sobre a foto, sem véu por cima da imagem */
-  nav:not(.scrolled) .brand .logo{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.6)) drop-shadow(0 2px 12px rgba(0,0,0,.5))}
-  nav:not(.scrolled) .menu-btn{filter:drop-shadow(0 1px 8px rgba(0,0,0,.55))}
-  nav:not(.scrolled) .nav-right a.lk{color:var(--paper);text-shadow:0 1px 10px rgba(0,0,0,.65)}
-  nav:not(.scrolled) .nav-right .contact{background:rgba(11,23,48,.5);border-color:rgba(240,234,221,.3)}
-  /* pontos: posição calculada pelo JS a cada quadro (giram junto com o ambiente) */
-  .spots,.edges{position:absolute;inset:0;z-index:3;pointer-events:none}
-  .spot{position:absolute;left:0;top:0;width:0;height:0;padding:0;border:0;background:none;color:var(--paper);font:inherit;
-    cursor:pointer;pointer-events:auto;will-change:transform;transition:opacity .35s ease;-webkit-tap-highlight-color:transparent}
-  .spot::before{content:"";position:absolute;left:-24px;top:-24px;width:48px;height:48px;border-radius:50%}
-  .spot.off{opacity:0;pointer-events:none}
-  .spot .ring{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--paper);
-    display:grid;place-items:center;background:rgba(242,101,34,.22);box-shadow:0 2px 12px rgba(0,0,0,.35);transition:background .3s,transform .3s}
-  .spot .ring::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange);transition:background .3s}
-  .spot .pulse{position:absolute;left:50%;top:50%;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--orange);
-    transform:translate(-50%,-50%);animation:pulse 2.6s ease-out infinite;pointer-events:none}
-  /* rótulo do ponto: anotação de planta (linha fina + nome), sem caixinha e sem número */
-  .spot .lbl{position:absolute;left:18px;top:0;transform:translateY(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;
-    font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:.005em;color:#fff;
-    text-shadow:0 1px 2px rgba(0,0,0,.6),0 2px 16px rgba(0,0,0,.55)}
-  .spot .lbl::before{content:"";width:26px;height:1.5px;background:rgba(255,255,255,.9);box-shadow:0 1px 3px rgba(0,0,0,.45);transition:width .35s,background .35s}
-  .spot.flip .lbl{left:auto;right:18px;flex-direction:row-reverse}
-  .spot:hover .ring,.spot.on .ring{background:var(--orange);transform:scale(1.08)}
-  .spot.on .ring::before{background:#fff}
-  .spot.on .pulse{animation:none;opacity:0}
-  .spot:hover .lbl::before,.spot.on .lbl::before{width:38px;background:var(--orange)}
-  .spot:focus-visible{outline:none}
-  .spot:focus-visible .ring{outline:2px solid var(--orange);outline-offset:4px}
-  /* atalhos na borda para pontos fora da tela */
-  .edge{position:absolute;left:0;top:0;display:flex;align-items:center;gap:8px;padding:10px 4px;border:0;background:none;color:#fff;
-    font-family:var(--sans);font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;pointer-events:auto;will-change:transform;
-    text-shadow:0 1px 2px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.55);transition:opacity .35s ease;-webkit-tap-highlight-color:transparent}
-  .edge.rgt{left:auto;right:0}
-  .edge svg{width:18px;height:18px;stroke:var(--orange);flex:none;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5));transition:transform .3s}
-  .edge.lft .ar,.edge.rgt .al{display:none}
-  .edge.lft:hover svg{transform:translateX(-3px)}
-  .edge.rgt:hover svg{transform:translateX(3px)}
-  .edge.off{opacity:0;pointer-events:none}
-  /* aviso de giro: aparece depois da abertura e some na primeira interação */
-  .rot-hint{position:absolute;left:50%;top:50%;z-index:3;display:flex;align-items:center;gap:12px;padding:18px 30px;
-    background:radial-gradient(closest-side,rgba(0,0,0,.4),rgba(0,0,0,0));color:#fff;font-family:var(--sans);font-size:.95rem;font-weight:600;
-    white-space:nowrap;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.5);
-    transform:translate(-50%,-50%) scale(.94);opacity:0;transition:opacity .5s ease,transform .5s ease}
-  .rot-hint.show{opacity:1;transform:translate(-50%,-50%)}
-  .rot-hint .ic{position:relative;width:46px;height:24px;flex:none}
-  .rot-hint .hand{position:absolute;left:50%;top:1px;width:22px;height:22px;margin-left:-11px;animation:swipe 1.8s ease-in-out infinite}
-  .rot-hint .arr{position:absolute;top:50%;width:7px;height:7px;margin-top:-4px;border:solid var(--orange);border-width:0 0 1.6px 1.6px}
-  .rot-hint .arr.l{left:1px;transform:rotate(45deg)}
-  .rot-hint .arr.r{right:1px;transform:rotate(-135deg)}
-  @keyframes swipe{0%,100%{transform:translateX(-8px) rotate(-8deg)}50%{transform:translateX(8px) rotate(6deg)}}
-  /* card: menor, com botão de fechar (hero limpa) e troca de conteúdo no lugar */
-  .hero-content{position:absolute;inset:0;z-index:4;display:flex;align-items:flex-end;padding:96px var(--shell) 30px;pointer-events:none}
-  .card{--cp:clamp(20px,3.2vw,30px);position:relative;pointer-events:auto;width:100%;max-width:440px;padding:var(--cp);border-radius:20px;
-    background:linear-gradient(155deg,rgba(17,33,64,.7),rgba(9,20,42,.6));backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);
-    border:1px solid rgba(240,234,221,.18);box-shadow:0 30px 70px -30px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.09)}
-  @media(max-width:600px){.card{background:linear-gradient(155deg,rgba(19,38,74,.9),rgba(9,20,42,.86))}}
-  .card.resizing{transition:height .45s cubic-bezier(.2,.7,.2,1)!important;overflow:hidden}
-  .card .face{transition:opacity .4s ease,transform .5s cubic-bezier(.2,.7,.2,1),visibility .4s}
-  .card .face:not(.on){position:absolute;left:var(--cp);right:var(--cp);top:var(--cp);opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none}
-  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
-  .card .kicker{display:flex;align-items:center;gap:10px;min-height:32px}
-  .card .kicker .mk,.card .top .k .mk{width:8px;height:8px;background:var(--orange);transform:rotate(45deg);flex:none}
-  .card .kicker .slogan{font-family:var(--disp);font-weight:500;font-size:.86rem;line-height:1.35;color:var(--paper);letter-spacing:.005em}
-  .card .top .k{display:flex;align-items:center;gap:10px;min-height:32px;font-family:var(--disp);font-weight:500;font-size:.94rem;color:var(--paper)}
-  .card .tools{display:flex;gap:8px;flex:none}
-  .card .ib{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:rgba(240,234,221,.05);color:var(--paper);cursor:pointer;display:grid;place-items:center;transition:border-color .25s,background .25s}
-  .card .ib:hover{border-color:var(--orange);background:rgba(242,101,34,.12)}
-  .card .ib svg{width:14px;height:14px}
-  .card .ib{position:relative}
-  .card .ib::after{content:"";position:absolute;inset:-6px}
-  .card h1,.card h2{font-family:var(--disp);font-weight:700;font-size:clamp(1.55rem,4.4vw,2.3rem);line-height:1.05;letter-spacing:-.025em;margin-bottom:12px}
-  .card h2{font-size:clamp(1.5rem,4vw,2.05rem)}
-  .card h1 .stop{color:var(--orange)}
-  .card .sub{color:var(--mist);font-size:clamp(.92rem,2.1vw,.98rem);line-height:1.55;margin-bottom:20px;max-width:42ch}
-  .card .pts{list-style:none;display:grid;gap:9px;margin:-4px 0 20px}
-  .card .pts li{display:flex;align-items:center;gap:11px;font-size:.92rem;color:var(--paper);opacity:.92}
-  .card .pts li::before{content:"";width:6px;height:6px;background:var(--orange);transform:rotate(45deg);flex:none}
-  .card .actions{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px}
-  .card .btn{width:auto;padding:13px 18px;font-size:11px;letter-spacing:.13em;border-radius:11px}
-  .card .nx{background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 6px;white-space:nowrap;
-    font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist);transition:color .25s}
-  .card .nx svg{width:14px;height:14px;stroke:var(--orange);transition:transform .3s}
-  /* hover só desloca a seta (sem mudar a largura, pra nada pular de linha) */
-  .card .nx:hover{color:var(--paper)}
-  .card .nx:hover svg{transform:translateX(4px)}
-  /* celular: card mais enxuto para sobrar mais ambiente navegável acima dele */
-  @media(max-width:600px){
-    .card .face.main .sub,.card .pts,.card .lg{display:none}
-    .card .face.main .btn{flex:1 1 0;padding:13px 10px}
-  }
-  /* hero limpa: card recolhido e botão discreto para reabrir */
-  .hero.clean .hero-content .card{opacity:0;visibility:hidden;transform:translateY(16px) scale(.98);pointer-events:none}
-  .reopen{position:absolute;z-index:4;left:var(--shell);bottom:28px;display:flex;align-items:center;gap:10px;padding:13px 18px;border-radius:12px;
-    border:1px solid rgba(240,234,221,.26);background:rgba(11,23,48,.74);color:var(--paper);font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;
-    cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);box-shadow:0 12px 30px -14px rgba(0,0,0,.6);
-    transition:opacity .45s ease,transform .45s ease,visibility .45s,border-color .25s}
-  .reopen:hover{border-color:rgba(242,101,34,.6)}
-  .hero.clean .reopen{opacity:1;visibility:visible;transform:none}
-  @media(max-width:899px){.reopen{left:50%;bottom:22px;transform:translate(-50%,10px)}.hero.clean .reopen{transform:translate(-50%,0)}}
-
-  /* SEÇÕES: mesma linguagem do hero (cenas do ambiente, vidro, marcadores de ponto) */
-  .wrap{max-width:1560px}   /* conteúdo ocupa mais a largura em telas grandes */
-  .band{position:relative;z-index:5;background:var(--navy-deep);padding:78px 0}
-  .band.alt{background:linear-gradient(180deg,var(--navy-deep),#0c1a36)}
-  .band-head{max-width:640px;margin-bottom:40px}
-  .band-head p{color:var(--mist);margin-top:14px;font-size:1.05rem;line-height:1.6}
-  /* marcador de ponto (anel com centro laranja) no lugar dos losangos */
-  .eyebrow .mk,.mk-ring{width:12px;height:12px;border-radius:50%;transform:none;flex:none;
-    background:radial-gradient(circle,var(--orange) 0 2.2px,transparent 2.8px);border:1.5px solid rgba(240,234,221,.8)}
-  .reveal.in .eyebrow .mk{animation:ringin 1s cubic-bezier(.2,.7,.2,1) both .15s}
-  @keyframes ringin{0%{transform:scale(.3);opacity:0}55%{transform:scale(1.3);opacity:1;box-shadow:0 0 0 7px rgba(242,101,34,.22)}100%{transform:none;box-shadow:0 0 0 0 rgba(242,101,34,0)}}
-
-  /* soluções: cada card mostra a cena do ponto correspondente no hero */
-  .scenes{display:grid;gap:16px}
-  .scene{--ch:460px;--bh:calc(var(--ch)*2.6);position:relative;height:var(--ch);border-radius:20px;overflow:hidden;isolation:isolate;
-    border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;color:var(--paper);text-decoration:none;
-    transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .5s}
-  .scene .bg{position:absolute;top:0;bottom:0;left:-14%;right:-14%;z-index:-1;background:#0B1730 url(images/pano-hero.webp) no-repeat;
-    background-size:auto var(--bh);background-position:calc(50% - var(--yaw)/180*var(--bh)) calc(50% + var(--pit)/180*var(--bh));
-    transform:scale(1.03);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-  .scene .pin{position:absolute;left:50%;top:30%;width:0;height:0}
-  .scene .pin .ring{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--paper);
-    display:grid;place-items:center;background:rgba(242,101,34,.22);box-shadow:0 2px 12px rgba(0,0,0,.35);transition:background .35s,transform .35s}
-  .scene .pin .ring::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange);transition:background .35s}
-  .scene .pin .pulse{position:absolute;left:50%;top:50%;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--orange);
-    transform:translate(-50%,-50%);animation:pulse 2.6s ease-out infinite}
-  /* cards com imagem própria de cada serviço */
-  /* maquete 3D: aparece inteira (sem corte nas laterais), sobre o mesmo azul do fundo da imagem */
-  .scene.s-tour{background:#00132e}
-  .scene.s-tour .bg{left:0;right:0;background:#00132e url(images/card-tour.webp) 50% -14px/contain no-repeat;transform-origin:50% 30%;transform:none}
-  .scene.s-tour:hover .bg{transform:scale(1.05)}
-  .scene.s-tour.live .bg{animation:breathe 9s ease-in-out infinite alternate}
-  @keyframes breathe{from{transform:scale(1)}to{transform:scale(1.05)}}
-  .scene.s-google .bg{background:#0B1730 url(images/card-google.webp) 50% 25%/cover no-repeat}
-  .scene.s-landing .bg{background:#0B1730 url(images/card-landing.webp) 50% 30%/cover no-repeat}
-  .scene .info{display:block;margin:12px;padding:20px 20px 18px;border-radius:16px;border:1px solid rgba(240,234,221,.16);
-    background:linear-gradient(155deg,rgba(17,33,64,.74),rgba(9,20,42,.64));backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1)}
-  .scene h3{font-family:var(--disp);font-weight:700;font-size:1.45rem;letter-spacing:-.02em;margin:10px 0 6px}
-  .scene p{color:var(--mist);font-size:.93rem;line-height:1.5;margin-bottom:14px}
-  .scene .go{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
-  .scene .go svg{width:14px;height:14px;transition:transform .3s}
-  .scene:hover{transform:translateY(-6px);border-color:rgba(242,101,34,.45);box-shadow:0 26px 60px -30px rgba(242,101,34,.5)}
-  .scene:hover .bg{transform:translateX(-6%) scale(1.06)}
-  .scene:hover .pin .ring{background:var(--orange);transform:scale(1.1)}
-  .scene:hover .pin .ring::before{background:#fff}
-  .scene:hover .go svg{transform:translateX(4px)}
-  /* no celular a cena "respira" (olha em volta devagar) quando o card está na tela */
-  .scene.live .bg{animation:look 16s ease-in-out infinite alternate}
-  @keyframes look{from{transform:translateX(5%) scale(1.04)}to{transform:translateX(-5%) scale(1.04)}}
-  .scene-dots{display:none;justify-content:center;gap:8px;margin-top:16px}
-  .scene-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(240,234,221,.25);cursor:pointer;transition:background .35s}
-  .scene-dots button.on{background:var(--orange)}
-
-  /* tour ao vivo: vitrine com capa do ambiente real; o 3D só carrega no clique */
-  .showcase{position:relative;aspect-ratio:16/9;max-height:78vh;width:100%;border-radius:22px;overflow:hidden;isolation:isolate;border:1px solid var(--line);background:var(--navy)}
-  .showcase picture,.showcase .poster{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .showcase .poster{object-fit:cover;animation:kb 24s ease-in-out infinite alternate}
-  @keyframes kb{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.13) translate(-2%,-1.5%)}}
-  .showcase .shade{position:absolute;inset:0;background:radial-gradient(90% 80% at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.42) 100%);pointer-events:none}
-  .showcase .enter{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:16px;
-    background:none;border:0;padding:0;color:var(--paper);cursor:pointer;font:inherit}
-  .showcase .big{position:relative;width:76px;height:76px;border-radius:50%;border:2px solid var(--paper);display:grid;place-items:center;
-    background:rgba(242,101,34,.9);box-shadow:0 14px 40px -10px rgba(242,101,34,.7);transition:transform .35s}
-  .showcase .big svg{width:26px;height:26px;margin-left:4px;fill:#fff}
-  .showcase .big .pulse{position:absolute;left:50%;top:50%;width:76px;height:76px;border-radius:50%;border:2px solid var(--orange);
-    transform:translate(-50%,-50%);animation:pulse 2.6s ease-out infinite}
-  .showcase .lb{font-family:var(--sans);font-size:1rem;font-weight:600;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 2px 16px rgba(0,0,0,.55)}
-  .showcase .enter:hover .big{transform:scale(1.07)}
-  .showcase .tag{position:absolute;left:22px;bottom:20px;display:flex;align-items:center;gap:10px;font-family:var(--sans);font-size:.92rem;font-weight:500;
-    color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.55)}
-  .showcase iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .showcase.live picture,.showcase.live .shade,.showcase.live .enter,.showcase.live .tag{display:none}
-  .live-cap{display:flex;justify-content:space-between;gap:12px;margin-top:12px}
-
-  /* portfólio: capas padronizadas e entrada em cascata */
-  .pf-tabs{display:flex;gap:26px;margin-bottom:26px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-  .pf-tabs::-webkit-scrollbar{display:none}
-  .pf-tab{position:relative;flex:none;font-family:var(--sans);font-size:.98rem;font-weight:500;color:var(--mist);background:none;border:0;padding:0 0 12px;cursor:pointer;transition:color .25s}
-  .pf-tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-  .pf-tab:hover,.pf-tab.on{color:var(--paper)}
-  @media(pointer:coarse){.pf-tab{padding-top:13px;padding-bottom:15px}.foot-grid ul{gap:0}.foot-grid ul a{display:inline-block;padding:12px 0}}
-  .pf-tab.on::after{transform:scaleX(1)}
-  .pf-grid{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
-  .pf-card{position:relative;display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--navy);text-decoration:none;
-    opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
-  .pf-card.on{opacity:1;transform:none}
-  .pf-card.on:hover{transform:translateY(-4px);border-color:rgba(242,101,34,.45);box-shadow:0 18px 44px -28px rgba(242,101,34,.55)}
-  .pf-card .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy-2)}
-  .pf-card .im img{position:relative;width:100%;height:100%;object-fit:cover;transition:transform .6s}
-  .pf-card .im .blur{position:absolute;inset:-12%;background-size:cover;background-position:center;filter:blur(18px) saturate(1.15);opacity:0}
-  .pf-card.fit .im img{object-fit:contain;padding:12%}
-  .pf-card.fit .im .blur{opacity:.55}
-  .pf-card:hover .im img{transform:scale(1.05)}
-  .pf-card .bd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px}
-  .pf-card .bd .t{min-width:0}
-  .pf-card .kind{display:block;font-size:.8rem;color:var(--mist);margin-top:2px}
-  .pf-card .bd h3{font-family:var(--disp);font-weight:700;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .pf-empty{color:var(--mist);border:1px dashed var(--line);border-radius:16px;padding:40px;text-align:center;grid-column:1/-1}
-  .pf-more{grid-column:1/-1;display:flex;justify-content:center;margin-top:8px}
-  .pf-more button{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--paper);background:rgba(240,234,221,.05);
-    border:1px solid var(--line);border-radius:12px;padding:13px 24px;cursor:pointer;transition:.25s}
-  .pf-more button:hover{border-color:var(--orange);color:var(--orange)}
-
-  /* diferenciais: 4 itens curtos */
-  .why4{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-  .why4 .it{position:relative;padding:22px 18px 20px;border-radius:18px;border:1px solid var(--line);
-    background:linear-gradient(160deg,rgba(27,57,107,.24),rgba(11,23,48,.1));transition:border-color .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
-  .why4 .mk-ring{display:block;transition:background .35s,border-color .35s,box-shadow .35s}
-  .why4 h3{font-family:var(--disp);font-weight:600;font-size:1.05rem;line-height:1.25;margin:16px 0 6px}
-  .why4 p{color:var(--mist);font-size:.9rem;line-height:1.5}
-  .why4 .it:hover{border-color:rgba(242,101,34,.4);transform:translateY(-4px)}
-  .why4 .it:hover .mk-ring{box-shadow:0 0 0 6px rgba(242,101,34,.15);border-color:var(--orange)}
-  .why4.reveal .it{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1),border-color .35s}
-  .why4.reveal.in .it{opacity:1;transform:none}
-  .why4.reveal.in .it:nth-child(2){transition-delay:.08s}.why4.reveal.in .it:nth-child(3){transition-delay:.16s}.why4.reveal.in .it:nth-child(4){transition-delay:.24s}
-  .why4.reveal.in .it:hover{transform:translateY(-4px);transition-delay:0s}
-
-  /* como funciona: percurso com linha que se preenche na rolagem */
-  .path{--p:0;position:relative;display:grid;gap:30px;padding-left:40px}
-  .path::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;border-left:1.5px dashed rgba(240,234,221,.22)}
-  .path .fill{position:absolute;left:10px;top:10px;width:3.5px;height:calc(100% - 20px);border-radius:3px;
-    background:linear-gradient(180deg,var(--orange),#ff9d62);transform-origin:top;transform:scaleY(var(--p))}
-  .path .st{position:relative}
-  .path .dot{position:absolute;left:-40px;top:0;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(240,234,221,.45);
-    background:var(--navy-deep);display:grid;place-items:center;transition:border-color .4s,box-shadow .4s}
-  .path .dot::before{content:"";width:6px;height:6px;border-radius:50%;background:rgba(240,234,221,.35);transition:background .4s}
-  .path .st.on .dot{border-color:var(--orange);box-shadow:0 0 0 6px rgba(242,101,34,.14)}
-  .path .st.on .dot::before{background:var(--orange)}
-  .path h3{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.5rem;margin:0 0 6px}
-  .path p{color:var(--mist);font-size:.95rem;line-height:1.55;max-width:46ch}
-
-  /* contato: o ambiente volta ao fundo, girando devagar */
-  .cta-sec{position:relative;z-index:5;overflow:hidden;isolation:isolate;padding:110px 0;background:var(--navy-deep)}
-  .cta-pano{position:absolute;inset:0;z-index:-1;overflow:hidden}
-  .cta-pano i{position:absolute;left:0;top:50%;display:block;height:150%;aspect-ratio:4/1;
-    background:url(images/pano-hero.webp) repeat-x 0 50%/auto 100%;transform:translate(0,-50%);animation:panx 150s linear infinite;will-change:transform}
-  @keyframes panx{to{transform:translate(-50%,-50%)}}
-  .cta-card{position:relative;max-width:620px;margin:0 auto;text-align:center;padding:clamp(28px,5vw,46px);border-radius:24px;
-    background:linear-gradient(155deg,rgba(17,33,64,.76),rgba(9,20,42,.68));backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);
-    border:1px solid rgba(240,234,221,.18);box-shadow:0 40px 90px -34px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.09)}
-  .cta-card .eyebrow{justify-content:center}
-  .cta-card h2{font-family:var(--disp);font-weight:700;font-size:clamp(1.7rem,5vw,2.6rem);letter-spacing:-.02em;line-height:1.06;margin:16px auto 12px;max-width:20ch}
-  .cta-card p{color:var(--mist);font-size:1.02rem;line-height:1.6;max-width:44ch;margin:0 auto 26px}
-  .cta-card .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-
-  /* WhatsApp flutuante (celular) */
-  .wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;width:54px;height:54px;border-radius:50%;
-    display:grid;place-items:center;background:var(--orange);color:#1a0e06;box-shadow:0 14px 34px -10px rgba(242,101,34,.65);
-    opacity:0;pointer-events:none;transform:translateY(24px) scale(.85);transition:opacity .4s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
-  .wa-float.show{opacity:1;pointer-events:auto;transform:none}
-  .wa-float svg{width:26px;height:26px}
-  .wa-float:hover{transform:translateY(-2px)}
-
-  /* faq */
-  .faq-list{max-width:820px}
-  .qa{border-bottom:1px solid var(--line)}
-  .qa button{width:100%;text-align:left;background:none;border:none;color:#fff;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;
-    font-family:var(--disp);font-weight:600;font-size:clamp(1rem,3.4vw,1.15rem);line-height:1.35}
-  .qa .plus{flex-shrink:0;width:22px;height:22px;position:relative;transition:transform .35s}
-  .qa .plus::before,.qa .plus::after{content:"";position:absolute;background:var(--orange);border-radius:2px}
-  .qa .plus::before{top:10px;left:2px;right:2px;height:2px}
-  .qa .plus::after{left:10px;top:2px;bottom:2px;width:2px;transition:transform .35s}
-  .qa.open .plus{transform:rotate(180deg)}
-  .qa.open .plus::after{transform:scaleY(0)}
-  .qa .ans{max-height:0;overflow:hidden;transition:max-height .4s ease}
-  .qa .ans p{color:var(--mist);line-height:1.7;padding-bottom:20px}
-
-  /* footer */
-  footer{border-top:1px solid var(--line);padding:52px 0 34px;background:#0a1428}
-  .foot-grid{display:grid;gap:30px}
-  .foot-grid p{color:var(--mist);font-size:.93rem;line-height:1.6;margin-top:14px;max-width:36ch}
-  .foot-grid h5{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist);margin-bottom:14px}
-  .foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:10px}
-  .foot-grid ul a{color:var(--paper);opacity:.8;font-size:.95rem;transition:opacity .25s}
-  .foot-grid ul a:hover{opacity:1;color:var(--orange)}
-  .foot-links{display:flex;flex-wrap:wrap;gap:6px 20px}
-  .foot-links a{color:var(--paper);opacity:.8;transition:opacity .25s}
-  .foot-links a:hover{opacity:1;color:var(--orange)}
-  @media(pointer:coarse){.foot-links a{display:inline-block;padding:10px 0}}
-  .cta-alt{margin-top:18px;font-size:.95rem;color:var(--mist)}
-  .cta-alt a{color:var(--paper);text-decoration:underline;text-decoration-color:rgba(242,101,34,.6);text-underline-offset:3px}
-  .cta-alt a:hover{color:var(--orange)}
-  .foot-bottom{border-top:1px solid var(--line);margin-top:40px;padding-top:24px;display:flex;flex-direction:column;gap:8px;color:var(--mist);font-size:.82rem}
-
-  @keyframes pulse{0%{transform:translate(-50%,-50%) scale(1);opacity:.7}100%{transform:translate(-50%,-50%) scale(2.4);opacity:0}}
-  @media(max-width:899px){
-    /* soluções vira carrossel deslizável, com o próximo card aparecendo na borda */
-    .scenes{grid-auto-flow:column;grid-auto-columns:min(80%,340px);overflow-x:auto;scroll-snap-type:x mandatory;
-      margin:0 calc(var(--shell)*-1);padding:4px var(--shell) 6px;scroll-padding:0 var(--shell);scrollbar-width:none;-webkit-overflow-scrolling:touch}
-    .scenes::-webkit-scrollbar{display:none}
-    .scene{--ch:420px;scroll-snap-align:center}
-    .scene:hover{transform:none}
-    .scene-dots{display:flex}
-  }
-  @media(max-width:600px){
-    .showcase{aspect-ratio:4/5}
-    .live-cap .mono:last-child{display:none}
-    .band{padding:64px 0}
-    .band-head{margin-bottom:28px}
-  }
-  @media(min-width:600px){
-    .pf-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-    .foot-grid{grid-template-columns:1.6fr 1fr 1fr}
-    .foot-bottom{flex-direction:row;justify-content:space-between}
-  }
-  @media(min-width:900px){
-    .menu-btn{display:none}
-    .nav-right a.lk{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist);transition:color .25s}
-    .nav-right a.lk:hover{color:var(--paper)}
-    .nav-right .contact{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
-    .hero-content{align-items:center}
-    .band{padding:104px 0}
-    .scenes{grid-template-columns:repeat(3,1fr);gap:18px}
-    .why4{grid-template-columns:repeat(4,1fr);gap:16px}
-    .path{grid-template-columns:repeat(4,1fr);gap:28px;padding:48px 0 0}
-    .path::before{left:12px;right:12px;top:11px;bottom:auto;border-left:0;border-top:1.5px dashed rgba(240,234,221,.22)}
-    .path .fill{left:12px;top:10px;width:calc(100% - 24px);height:3.5px;background:linear-gradient(90deg,var(--orange),#ff9d62);transform-origin:left;transform:scaleX(var(--p))}
-    .path .dot{left:0;top:-48px}
-    .wa-float{right:28px;bottom:28px}
-  }
-  @media(min-width:1200px){
-    .pf-grid{grid-template-columns:repeat(4,1fr);gap:16px}
-    .scene{--ch:500px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    .showcase .poster,.cta-pano i,.scene.live .bg,.scene.s-tour.live .bg,.scene .pin .pulse,.showcase .big .pulse{animation:none}
-    .reveal.in .eyebrow .mk{animation:none}
-  }
-
-  /* abertura estilo tour: grade e logo, o ambiente materializa, depois card e pontos */
-  .hero-content .card{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),visibility 1s}
-  .spots,.edges{transition:opacity .8s ease}
-  body.intro .hero-content .card{opacity:0!important;transform:translateY(42px) scale(.985)!important}
-  body.intro .spots,body.intro .edges,body.intro .rot-hint{opacity:0!important}
-  @media(prefers-reduced-motion:reduce){.spot .pulse,.rot-hint .hand{animation:none}.reveal{opacity:1;transform:none;filter:none}
-    body.intro .card{opacity:1!important;transform:none!important}
-    body.intro .spots,body.intro .edges{opacity:1!important}}
-</style>
 </head>
-<body class="intro">
+<body>
 
-<nav id="nav">
-  <a href="#" class="brand"><img src="images/logo-aeron.png" alt="AERON Solutions" class="logo" width="2047" height="420"></a>
-  <div class="nav-right">
-    <a href="#solucoes" class="lk">Soluções</a>
-    <a href="#tour" class="lk">Tour</a>
-    <a href="#portfolio" class="lk">Portfólio</a>
-    <a href="#diferenciais" class="lk">Diferenciais</a>
-    <a href="#contato" class="contact">Contato</a>
-  </div>
-  <button class="menu-btn" onclick="document.getElementById('mobmenu').classList.toggle('open')" aria-label="Menu">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-  </button>
-</nav>
-<div id="mobmenu">
-  <a href="#solucoes">Soluções</a><a href="#tour">Tour Virtual</a><a href="#portfolio">Portfólio</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a>
-</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="cOrb"><path clip-rule="evenodd" d="M-10 -10H1977V258H-10ZM573 92.665H696V124.665H573ZM607.183 136.889H643.652V152.518H607.183Z"/></clipPath>
+    <clipPath id="cEll"><path clip-rule="evenodd" d="M-10 -10H1977V258H-10ZM708.57 41.141 706.02 112.913 684.805 112.159 687.355 40.387Z"/></clipPath>
+    <symbol id="logo" viewBox="0 0 1950 248">
+      <path fill="currentColor" d="M205.891 182.665H63.5625L86.2765 150.792H139.031L104.411 100.785L46.3438 182.665H2.01495L80.598 71.8426C85.9101 64.5155 93.2372 58.1043 104.961 58.1043C116.318 58.1043 123.828 64.1492 129.14 71.8426L205.891 182.665ZM256.963 91.9921V107.745H353.864L331.883 134.856H256.963V150.792H361.191L337.012 182.665H219.046V60.1193H361.008L336.462 91.9921H256.963ZM540.28 104.814C540.28 123.865 529.472 137.786 510.788 144.93L547.79 182.665H497.783L467.009 150.059H411.506V182.665H373.772V119.469H482.396C496.317 119.469 502.362 115.439 502.362 106.28C502.362 96.3883 495.951 91.9921 482.213 91.9921H373.772L399.05 60.1193H478.549C517.016 60.1193 540.28 76.7884 540.28 104.814ZM727.464 182.665V81.1846C727.464 66.8968 735.34 58.1043 748.163 58.1043C753.841 58.1043 758.238 59.9361 763.183 64.5155L836.637 131.558V60.1193H872.907V161.783C872.907 175.887 865.03 184.863 852.208 184.863C846.529 184.863 842.133 182.848 837.004 178.085L763.916 111.409V182.665H727.464Z"/>
+      <path fill="currentColor" d="M1020.42 81.23L1014.98 85.82C1010.22 76.5267 1002.8 71.88 992.71 71.88C986.25 71.88 981.093 73.92 977.24 78C973.5 82.08 971.63 87.0667 971.63 92.96C971.63 95.9067 972.027 98.4567 972.82 100.61C973.727 102.763 975.257 104.747 977.41 106.56C979.677 108.373 981.66 109.79 983.36 110.81C985.06 111.717 987.78 113.077 991.52 114.89C1003.76 120.783 1011.3 124.75 1014.13 126.79C1022.18 132.343 1026.2 139.653 1026.2 148.72C1026.2 158.127 1022.74 166.003 1015.83 172.35C1008.92 178.697 1000.59 181.87 990.84 181.87C980.073 181.87 971.29 177.903 964.49 169.97C961.203 166.117 958.767 161.98 957.18 157.56L963.64 154.5C965 158.58 967.04 162.207 969.76 165.38C974.86 171.84 981.943 175.07 991.01 175.07C998.717 175.07 1005.18 172.577 1010.39 167.59C1015.72 162.603 1018.38 156.37 1018.38 148.89C1018.38 141.523 1014.7 135.573 1007.33 131.04C1004.04 129.113 997.64 125.827 988.12 121.18C981.887 118.12 977.297 115.627 974.35 113.7C971.517 111.773 969.193 109.28 967.38 106.22C965 102.253 963.81 97.9467 963.81 93.3C963.81 85.9333 966.303 79.4167 971.29 73.75C976.277 67.97 983.473 65.08 992.88 65.08C998.66 65.08 1003.99 66.4967 1008.86 69.33C1013.73 72.05 1017.59 76.0167 1020.42 81.23ZM1080.24 82.08C1091.58 70.7467 1105.52 65.08 1122.06 65.08C1138.61 65.08 1152.55 70.7467 1163.88 82.08C1175.22 93.4133 1180.88 107.24 1180.88 123.56C1180.88 139.88 1175.22 153.707 1163.88 165.04C1152.55 176.26 1138.61 181.87 1122.06 181.87C1105.4 181.87 1091.41 176.26 1080.07 165.04C1068.85 153.707 1063.24 139.88 1063.24 123.56C1063.24 107.24 1068.91 93.4133 1080.24 82.08ZM1085.68 160.28C1095.43 170.14 1107.56 175.07 1122.06 175.07C1136.57 175.07 1148.7 170.14 1158.44 160.28C1168.19 150.307 1173.06 138.067 1173.06 123.56C1173.06 108.94 1168.19 96.7 1158.44 86.84C1148.7 76.8667 1136.57 71.88 1122.06 71.88C1107.56 71.88 1095.43 76.8667 1085.68 86.84C1075.94 96.7 1071.06 108.94 1071.06 123.56C1071.06 138.067 1075.94 150.307 1085.68 160.28ZM1225.73 66.61H1233.21V173.2H1264.83V180H1225.73V66.61ZM1302.91 66.61H1310.39V137.5C1310.39 143.507 1310.67 148.323 1311.24 151.95C1311.92 155.463 1313.22 158.807 1315.15 161.98C1318.09 166.74 1322 170.14 1326.88 172.18C1331.86 174.107 1336.74 175.07 1341.5 175.07C1346.26 175.07 1351.07 174.107 1355.95 172.18C1360.93 170.14 1364.9 166.74 1367.85 161.98C1369.77 158.807 1371.02 155.463 1371.59 151.95C1372.27 148.323 1372.61 143.507 1372.61 137.5V66.61H1380.09V137.5C1380.09 144.527 1379.69 150.137 1378.9 154.33C1378.1 158.523 1376.35 162.603 1373.63 166.57C1366.6 176.77 1355.89 181.87 1341.5 181.87C1327.1 181.87 1316.39 176.77 1309.37 166.57C1306.65 162.603 1304.89 158.523 1304.1 154.33C1303.3 150.137 1302.91 144.527 1302.91 137.5V66.61ZM1484.43 73.41H1455.02V180H1447.54V73.41H1418.13V66.61H1484.43V73.41ZM1522.51 66.61H1529.99V180H1522.51V66.61ZM1591.8 82.08C1603.14 70.7467 1617.08 65.08 1633.62 65.08C1650.17 65.08 1664.11 70.7467 1675.44 82.08C1686.78 93.4133 1692.44 107.24 1692.44 123.56C1692.44 139.88 1686.78 153.707 1675.44 165.04C1664.11 176.26 1650.17 181.87 1633.62 181.87C1616.96 181.87 1602.97 176.26 1591.63 165.04C1580.41 153.707 1574.8 139.88 1574.8 123.56C1574.8 107.24 1580.47 93.4133 1591.8 82.08ZM1597.24 160.28C1606.99 170.14 1619.12 175.07 1633.62 175.07C1648.13 175.07 1660.26 170.14 1670 160.28C1679.75 150.307 1684.62 138.067 1684.62 123.56C1684.62 108.94 1679.75 96.7 1670 86.84C1660.26 76.8667 1648.13 71.88 1633.62 71.88C1619.12 71.88 1606.99 76.8667 1597.24 86.84C1587.5 96.7 1582.62 108.94 1582.62 123.56C1582.62 138.067 1587.5 150.307 1597.24 160.28ZM1744.77 180H1737.29V65.42L1832.49 165.04V66.61H1839.97V182.89L1744.77 83.27V180ZM1948.12 81.23L1942.68 85.82C1937.92 76.5267 1930.5 71.88 1920.41 71.88C1913.95 71.88 1908.8 73.92 1904.94 78C1901.2 82.08 1899.33 87.0667 1899.33 92.96C1899.33 95.9067 1899.73 98.4567 1900.52 100.61C1901.43 102.763 1902.96 104.747 1905.11 106.56C1907.38 108.373 1909.36 109.79 1911.06 110.81C1912.76 111.717 1915.48 113.077 1919.22 114.89C1931.46 120.783 1939 124.75 1941.83 126.79C1949.88 132.343 1953.9 139.653 1953.9 148.72C1953.9 158.127 1950.45 166.003 1943.53 172.35C1936.62 178.697 1928.29 181.87 1918.54 181.87C1907.78 181.87 1898.99 177.903 1892.19 169.97C1888.91 166.117 1886.47 161.98 1884.88 157.56L1891.34 154.5C1892.7 158.58 1894.74 162.207 1897.46 165.38C1902.56 171.84 1909.65 175.07 1918.71 175.07C1926.42 175.07 1932.88 172.577 1938.09 167.59C1943.42 162.603 1946.08 156.37 1946.08 148.89C1946.08 141.523 1942.4 135.573 1935.03 131.04C1931.75 129.113 1925.34 125.827 1915.82 121.18C1909.59 118.12 1905 115.627 1902.05 113.7C1899.22 111.773 1896.9 109.28 1895.08 106.22C1892.7 102.253 1891.51 97.9467 1891.51 93.3C1891.51 85.9333 1894.01 79.4167 1898.99 73.75C1903.98 67.97 1911.18 65.08 1920.58 65.08C1926.36 65.08 1931.69 66.4967 1936.56 69.33C1941.44 72.05 1945.29 76.0167 1948.12 81.23Z"/>
+      <g clip-path="url(#cOrb)"><path fill="none" stroke="#FF4D00" stroke-width="7.84" stroke-linejoin="round" d="M630.5 111.802C654.461 111.802 676.032 114.006 691.506 117.514C699.275 119.275 705.293 121.317 709.273 123.45C711.266 124.518 712.561 125.511 713.314 126.345C714.046 127.155 714.081 127.598 714.082 127.716C714.082 127.834 714.046 128.276 713.314 129.087C712.561 129.921 711.266 130.915 709.273 131.983C705.293 134.116 699.275 136.158 691.506 137.919C676.032 141.427 654.461 143.631 630.5 143.631C606.54 143.631 584.969 141.427 569.495 137.919C561.726 136.158 555.708 134.116 551.728 131.983C549.735 130.915 548.44 129.921 547.687 129.087C546.955 128.276 546.919 127.834 546.919 127.716C546.919 127.598 546.955 127.155 547.687 126.345C548.44 125.511 549.735 124.518 551.728 123.45C555.708 121.317 561.726 119.275 569.495 117.514C584.969 114.006 606.54 111.802 630.5 111.802Z"/></g>
+      <g clip-path="url(#cEll)"><ellipse cx="634.439" cy="113.743" rx="57.3437" ry="99.0798" transform="rotate(23.5677 634.439 113.743)" fill="none" stroke="currentColor" stroke-width="7.5"/></g>
+      <rect x="673.823" y="138.032" width="27.7399" height="7.04181" rx="3.4504" transform="rotate(-11.5258 673.823 138.032)" fill="#FF4D00"/>
+      <path fill="#FF4D00" d="M629.321 143.313L646.687 153.645L646.952 133.44L629.321 143.313ZM652.681 143.619L652.704 141.87L645.092 141.77L645.069 143.52L645.046 145.269L652.658 145.369L652.681 143.619Z"/><path fill="#FF4D00" d="M596.035 95.6151H590.701C590.847 92.7487 591.881 90.3903 593.804 88.5398C595.727 86.6893 598.375 85.7641 601.75 85.7641C605.052 85.7641 607.664 86.7619 609.587 88.7575C611.329 90.5354 612.2 92.8394 612.2 95.6696C612.2 97.4838 611.782 99.0803 610.948 100.459C610.113 101.765 609.025 102.781 607.682 103.507C609.206 104.087 610.404 105.049 611.274 106.391C612.29 107.879 612.798 109.748 612.798 111.997C612.798 115.335 611.764 118.039 609.696 120.107C607.592 122.211 604.634 123.263 600.825 123.263C597.305 123.263 594.602 122.248 592.715 120.216C590.937 118.329 589.903 115.862 589.613 112.814H594.947C595.237 114.446 595.89 115.753 596.906 116.732C598.067 117.821 599.537 118.365 601.314 118.365C603.02 118.365 604.435 117.857 605.56 116.841C606.83 115.644 607.465 113.939 607.465 111.725C607.465 109.911 606.92 108.478 605.832 107.426C604.707 106.337 603.147 105.793 601.151 105.793H600.063V101.112H600.825C602.857 101.112 604.399 100.586 605.451 99.5338C606.394 98.5904 606.866 97.3023 606.866 95.6696C606.866 94.1819 606.394 92.9664 605.451 92.023C604.507 91.1159 603.219 90.6624 601.587 90.6624C599.845 90.6624 598.502 91.1522 597.559 92.1319C597.196 92.531 596.888 93.0208 596.634 93.6014C596.38 94.1456 596.217 94.581 596.144 94.9076C596.071 95.2342 596.035 95.47 596.035 95.6151ZM632.52 85.1109L636.548 88.1044L627.894 99.044C628.62 98.8988 629.382 98.8263 630.18 98.8263C633.59 98.8263 636.384 99.9511 638.561 102.201C640.702 104.45 641.772 107.28 641.772 110.691C641.772 114.428 640.575 117.476 638.18 119.835C635.858 122.121 632.738 123.263 628.819 123.263C624.864 123.263 621.744 122.084 619.458 119.726C617.353 117.512 616.301 114.773 616.301 111.507C616.301 109.113 616.882 106.791 618.043 104.541C618.297 104.033 618.551 103.561 618.805 103.126C619.095 102.654 619.403 102.164 619.73 101.656C620.093 101.148 620.365 100.786 620.546 100.568C620.728 100.314 621.054 99.8785 621.526 99.2617C622.034 98.6086 622.342 98.2094 622.451 98.0643L632.52 85.1109ZM634.207 105.575C632.865 104.233 631.159 103.561 629.091 103.561C627.023 103.561 625.281 104.233 623.866 105.575C622.451 106.918 621.744 108.714 621.744 110.963C621.744 113.177 622.451 114.973 623.866 116.351C625.281 117.694 627.023 118.365 629.091 118.365C631.159 118.365 632.865 117.694 634.207 116.351C635.622 114.936 636.33 113.14 636.33 110.963C636.33 108.786 635.622 106.99 634.207 105.575ZM663.835 119.345C661.549 121.957 658.809 123.263 655.616 123.263C652.423 123.263 649.684 121.957 647.398 119.345C644.314 115.825 642.772 110.891 642.772 104.541C642.772 98.155 644.314 93.2023 647.398 89.6827C649.684 87.0703 652.423 85.7641 655.616 85.7641C658.809 85.7641 661.549 87.0703 663.835 89.6827C666.919 93.2023 668.461 98.155 668.461 104.541C668.461 110.891 666.919 115.825 663.835 119.345ZM660.515 93.6558C659.208 91.6602 657.576 90.6624 655.616 90.6624C653.657 90.6624 652.024 91.6602 650.718 93.6558C649.049 96.1231 648.214 99.7334 648.214 104.487C648.214 109.203 649.049 112.832 650.718 115.372C652.024 117.367 653.657 118.365 655.616 118.365C657.576 118.365 659.208 117.367 660.515 115.372C662.184 112.832 663.018 109.203 663.018 104.487C663.018 99.7334 662.184 96.1231 660.515 93.6558Z"/><path fill="#FF4D00" d="M683.96 91.6248C683.96 93.8381 683.373 95.5448 682.2 96.7448C681.053 97.9448 679.507 98.5448 677.56 98.5448C675.72 98.5448 674.2 97.9581 673 96.7848C671.827 95.5848 671.24 93.8648 671.24 91.6248C671.24 89.4115 671.813 87.7181 672.96 86.5448C674.107 85.3715 675.667 84.7848 677.64 84.7848C678.893 84.7848 679.987 85.0515 680.92 85.5848C681.88 86.1181 682.627 86.8915 683.16 87.9048C683.693 88.9181 683.96 90.1581 683.96 91.6248ZM674.16 91.6248C674.16 93.1181 674.427 94.2381 674.96 94.9848C675.52 95.7315 676.4 96.1048 677.6 96.1048C678.8 96.1048 679.667 95.7315 680.2 94.9848C680.733 94.2381 681 93.1181 681 91.6248C681 90.1315 680.733 89.0248 680.2 88.3048C679.667 87.5848 678.8 87.2248 677.6 87.2248C676.4 87.2248 675.52 87.5848 674.96 88.3048C674.427 89.0248 674.16 90.1315 674.16 91.6248Z"/><path fill="currentColor" d="M695.086 56.9005L700.315 37.3815L680.797 42.6127L695.086 56.9005ZM689.038 34.3345L687.348 34.7875L689.318 42.1405L691.009 41.6875L692.699 41.2344L690.728 33.8814L689.038 34.3345Z"/><path fill="currentColor" d="M698.27 95.8551L685.17 111.241L705.045 114.893L698.27 95.8551ZM694.048 118.833L695.77 119.149L697.145 111.662L695.424 111.346L693.703 111.03L692.327 118.517L694.048 118.833Z"/>
+    </symbol>
+  </defs>
+</svg>
 
-<!-- HERO -->
-<header class="hero" id="hero">
-  <div class="pano" id="pano">
-    <canvas id="panoCv" aria-hidden="true"></canvas>
-    <div class="glogo" id="glogo"><i></i></div>
-  </div>
-  <div class="spots" id="spots">
-    <button class="spot off" type="button" data-svc="tour" aria-label="Tour Virtual: ver detalhes"><span class="ring"><span class="pulse"></span></span><span class="lbl">Tour Virtual</span></button>
-    <button class="spot off" type="button" data-svc="google" aria-label="Perfil no Google: ver detalhes"><span class="ring"><span class="pulse"></span></span><span class="lbl">Google</span></button>
-    <button class="spot off" type="button" data-svc="landing" aria-label="Landing Pages: ver detalhes"><span class="ring"><span class="pulse"></span></span><span class="lbl">Landing Pages</span></button>
-  </div>
-  <div class="edges" id="edges"><div class="rot-hint" id="hint" aria-hidden="true"><span class="ic"><i class="arr l"></i><svg class="hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"/><path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg><i class="arr r"></i></span>Arraste para girar em 360°</div></div>
-  <div class="hero-content">
-    <div class="card" id="card">
-      <div class="face main on" data-face="main">
-          <div class="top"><div class="kicker"><span class="slogan">Transformamos espaços reais em experiências digitais</span></div><div class="tools"><button class="ib cls" type="button" aria-label="Fechar e ver só o ambiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div></div>
-          <h1>Mais <span class="stop">visibilidade</span> para seu imóvel. Mais <span class="stop">oportunidades</span> para seu negócio.</h1>
-          <p class="sub">Tour Virtual, presença estratégica no Google e Landing Pages criadas para transformar acessos em oportunidades.</p>
-          <div class="actions">
-            <a class="btn btn-solid" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20AERON." target="_blank" rel="noopener">WhatsApp
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5l-.7 1c-.2.2-.3.4-.1.7.9 1.6 2 2.2 3.4 2.8.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
-            <a class="btn btn-outline" href="#solucoes"><span><span class="lg">Explorar </span>soluções</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-      </div>
-      <div class="face svc" data-face="tour" inert>
-        <div class="top"><span class="k">Tour Virtual</span><div class="tools"><button class="ib back" type="button" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib cls" type="button" aria-label="Fechar e ver só o ambiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div></div>
-        <h2>Entre em 360°</h2>
-        <p class="sub">Igual a este ambiente: seu cliente gira, explora e conhece o espaço antes de visitar. No seu site ou direto no Google.</p>
-        <ul class="pts"><li>Interativo no seu site</li><li>Direto no Google Maps</li><li>No celular e no computador</li></ul>
-        <div class="actions">
-          <a class="btn btn-solid" href="tour-virtual.html" aria-label="Saiba mais sobre o Tour Virtual">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <button class="nx" type="button" data-go="google"><span>Próximo<span class="lg">: Google</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-      <div class="face svc" data-face="google" inert>
-        <div class="top"><span class="k">Perfil no Google</span><div class="tools"><button class="ib back" type="button" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib cls" type="button" aria-label="Fechar e ver só o ambiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div></div>
-        <h2>Apareça no mapa</h2>
-        <p class="sub">Perfil da Empresa no Google estruturado e otimizado, pra você aparecer melhor e ser escolhido no Maps e na Busca.</p>
-        <ul class="pts"><li>Perfil completo e otimizado</li><li>Fotos, horários e serviços em dia</li><li>Mais presença no Maps e na Busca</li></ul>
-        <div class="actions">
-          <a class="btn btn-solid" href="gbp.html" aria-label="Saiba mais sobre o Perfil no Google">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <button class="nx" type="button" data-go="landing"><span>Próximo<span class="lg">: Landing Pages</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-      <div class="face svc" data-face="landing" inert>
-        <div class="top"><span class="k">Landing Pages</span><div class="tools"><button class="ib back" type="button" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib cls" type="button" aria-label="Fechar e ver só o ambiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div></div>
-        <h2>Converta acessos</h2>
-        <p class="sub">Páginas rápidas e diretas, feitas com um objetivo só: transformar acessos em oportunidades reais.</p>
-        <ul class="pts"><li>Leve e rápida no celular</li><li>Contato direto pelo WhatsApp</li><li>Texto e design pensados pra converter</li></ul>
-        <div class="actions">
-          <a class="btn btn-solid" href="landing-pages.html" aria-label="Saiba mais sobre as Landing Pages">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <button class="nx" type="button" data-go="tour"><span>Próximo<span class="lg">: Tour Virtual</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <button class="reopen" id="reopen" type="button">Ver informações</button>
+<canvas id="mundo" aria-hidden="true"></canvas>
+<div id="abertura" aria-hidden="true"></div>
+<button class="pular" id="pular" type="button">Pular abertura</button>
+
+<a class="salto" href="#solucoes">Ir para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <a class="topo__logo" href="#inicio" aria-label="AERON Solutions, início"><svg viewBox="0 0 1950 248" role="img" aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav class="topo__nav" id="menu" aria-label="Principal">
+    <a href="#solucoes">Soluções</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#processo">Como funciona</a>
+    <a href="blog/">Blog</a>
+  </nav>
+  <button class="topo__menu" id="btMenu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <i class="topo__linha" id="linha" aria-hidden="true"></i>
 </header>
 
-<!-- SOLUÇÕES -->
-<section class="band" id="solucoes">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>As soluções</span>
-      <h2 class="sec-h">Três formas de fazer sua empresa ser encontrada e escolhida<span class="stop">.</span></h2>
-      <p>Foco no que traz cliente. Sem excesso, sem enrolação.</p>
-    </div>
-    <div class="scenes reveal" id="scenes">
-      <a class="scene s-tour" href="tour-virtual.html">
-        <span class="bg" aria-hidden="true"></span>
-        <div class="info">
-          <h3>Tour Virtual</h3>
-          <p>Seu espaço em 360°, navegável no seu site e direto no Google.</p>
-          <span class="go">Conhecer o Tour Virtual <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-      <a class="scene s-google" href="gbp.html">
-        <span class="bg" aria-hidden="true"></span>
-        <div class="info">
-          <h3>Perfil no Google</h3>
-          <p>Perfil estruturado e otimizado pra aparecer e ser escolhido no Maps.</p>
-          <span class="go">Conhecer o serviço <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-      <a class="scene s-landing" href="landing-pages.html">
-        <span class="bg" aria-hidden="true"></span>
-        <div class="info">
-          <h3>Landing Pages</h3>
-          <p>Páginas rápidas, feitas pra transformar acesso em contato.</p>
-          <span class="go">Conhecer as Landing Pages <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-    </div>
-    <div class="scene-dots" id="sceneDots"></div>
-  </div>
-</section>
+<main>
 
-<!-- TOUR AO VIVO -->
-<section class="band alt" id="tour">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>Tour ao vivo</span>
-      <h2 class="sec-h">Não imagine. Entre<span class="stop">.</span></h2>
-      <p>Um imóvel real, navegável em 360°. Entre e percorra cada ambiente como se estivesse lá.</p>
-    </div>
-    <div class="showcase reveal" id="showcase">
-      <picture>
-        <source media="(max-width:600px)" srcset="https://my.matterport.com/api/v1/player/models/mGmZhfLmhS3/thumb?width=880&amp;height=1100">
-        <img class="poster" src="https://my.matterport.com/api/v1/player/models/mGmZhfLmhS3/thumb?width=1280&amp;height=720" alt="Ambiente real do tour navegável" loading="lazy" decoding="async">
-      </picture>
-      <span class="shade" aria-hidden="true"></span>
-      <button class="enter" type="button"><span class="big"><span class="pulse"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4c0 .8.9 1.3 1.6.9l11-7.2c.6-.4.6-1.4 0-1.8l-11-7.2C7.9 3.5 7 4 7 4.8Z"/></svg></span><span class="lb">Entrar no tour</span></button>
-      <span class="tag"><span class="mk-ring"></span>Residência · ambiente real</span>
-    </div>
-    <div class="live-cap"><span class="mono">Ambiente navegável · 360°</span><span class="mono">Arraste para explorar</span></div>
-  </div>
-</section>
-
-<!-- PORTFÓLIO -->
-<section class="band" id="portfolio">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>Portfólio</span>
-      <h2 class="sec-h">Trabalhos que já estão no ar<span class="stop">.</span></h2>
-      <p>Projetos reais de clientes. Toque em um para ver ao vivo.</p>
-    </div>
-    <div class="pf-tabs reveal" id="pfTabs">
-      <button class="pf-tab on" data-cat="all">Todos</button>
-      <button class="pf-tab" data-cat="tour">Tour Virtual</button>
-      <button class="pf-tab" data-cat="google">Google</button>
-      <button class="pf-tab" data-cat="landing">Landing Pages</button>
-    </div>
-    <div class="pf-grid" id="pfGrid"></div>
-  </div>
-</section>
-
-<!-- DIFERENCIAIS -->
-<section class="band alt" id="diferenciais">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>Diferenciais</span>
-      <h2 class="sec-h">Por que empresas escolhem a AERON<span class="stop">.</span></h2>
-    </div>
-    <div class="why4 reveal">
-      <div class="it"><span class="mk-ring"></span><h3>Feito sob medida</h3><p>Cada projeto pensado pra identidade do seu negócio.</p></div>
-      <div class="it"><span class="mk-ring"></span><h3>Integrado ao Google</h3><p>Tour e perfil conectados ao Maps e à Busca.</p></div>
-      <div class="it"><span class="mk-ring"></span><h3>Leve e rápido</h3><p>Abre rápido no celular, sem fazer o cliente esperar.</p></div>
-      <div class="it"><span class="mk-ring"></span><h3>Atendimento direto</h3><p>Você fala com quem executa, sem intermediário.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESSO -->
-<section class="band" id="processo">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>Como funciona</span>
-      <h2 class="sec-h">Do primeiro contato à entrega<span class="stop">.</span></h2>
-    </div>
-    <div class="path" id="path">
-      <span class="fill" aria-hidden="true"></span>
-      <div class="st"><span class="dot" aria-hidden="true"></span><h3>Contato</h3><p>A gente conversa e entende o espaço, o público e o objetivo do seu negócio.</p></div>
-      <div class="st"><span class="dot" aria-hidden="true"></span><h3>Planejamento</h3><p>Definimos o roteiro e o que merece destaque.</p></div>
-      <div class="st"><span class="dot" aria-hidden="true"></span><h3>Captura</h3><p>Registramos tudo no local, com equipamento profissional.</p></div>
-      <div class="st"><span class="dot" aria-hidden="true"></span><h3>Entrega</h3><p>Tudo publicado, integrado ao Google e pronto pra divulgar.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="band alt" id="faq">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <span class="eyebrow"><span class="mk"></span>Perguntas frequentes</span>
-      <h2 class="sec-h">O que costumam perguntar<span class="stop">.</span></h2>
-    </div>
-    <div class="faq-list reveal">
-      <div class="qa"><button onclick="tog(this)" aria-expanded="false">O que é um Tour Virtual 360°?<span class="plus"></span></button><div class="ans"><p>É um ambiente navegável em que o cliente percorre o seu espaço pelo celular ou computador, como se estivesse dentro dele, de qualquer lugar e a qualquer hora.</p></div></div>
-      <div class="qa"><button onclick="tog(this)" aria-expanded="false">O Tour Virtual aparece no Google?<span class="plus"></span></button><div class="ans"><p>Sim. Integramos o tour ao seu Perfil da Empresa no Google, aparecendo direto no Google Maps e na Busca, onde o cliente já procura.</p></div></div>
-      <div class="qa"><button onclick="tog(this)" aria-expanded="false">Quanto tempo leva para ficar pronto?<span class="plus"></span></button><div class="ans"><p>A maioria dos projetos fica pronta entre 3 e 7 dias úteis, da captura à entrega, dependendo do tamanho do espaço.</p></div></div>
-      <div class="qa"><button onclick="tog(this)" aria-expanded="false">Vocês atendem em qual região?<span class="plus"></span></button><div class="ans"><p>Captura presencial em Santa Cruz do Sul e região. Para Landing Pages e Google, atendemos todo o Brasil de forma remota.</p></div></div>
-      <div class="qa"><button onclick="tog(this)" aria-expanded="false">Landing Page é diferente de um site comum?<span class="plus"></span></button><div class="ans"><p>Sim. A Landing Page tem um objetivo só, gerar contato, com carregamento rápido e foco em conversão, sem as distrações de um site institucional grande.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTATO -->
-<section class="cta-sec" id="contato">
-  <div class="cta-pano" aria-hidden="true"><i></i></div>
-  <div class="wrap">
-    <div class="cta-card reveal">
-      <span class="eyebrow"><span class="mk"></span>Vamos conversar</span>
-      <h2>Sua próxima venda pode começar com um tour.</h2>
-      <p>Conta pra gente sobre o seu espaço ou projeto. A resposta é rápida e sem compromisso.</p>
-      <div class="actions">
-        <a class="btn btn-solid" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar pelo WhatsApp
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5l-.7 1c-.2.2-.3.4-.1.7.9 1.6 2 2.2 3.4 2.8.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
-        <a class="btn btn-glass" href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+  <section class="inicio" id="inicio" data-tom="claro">
+    <div class="pega" data-pega="planeta"></div>
+    <div class="inicio__txt">
+      <h1 id="titulo">Mais visibilidade para seu imóvel. Mais oportunidades para seu negócio.</h1>
+      <p>Tour Virtual, presença estratégica no Google e Landing Pages criadas para transformar acessos em oportunidades.</p>
+      <div class="acoes">
+        <a class="bt bt--wa" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20AERON." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="bt bt--linha" href="#solucoes">Explorar soluções</a>
       </div>
-      <p class="cta-alt">Prefere ligar ou escrever? <a href="tel:+5551999263252">(51) 99926-3252</a> · <a href="mailto:contato@aeronsolutions.com.br">contato@aeronsolutions.com.br</a></p>
     </div>
-  </div>
-</section>
+    <p class="inicio__dica" aria-hidden="true">Role para entrar</p>
+  </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a href="#" class="brand"><img src="images/logo-aeron.png" alt="AERON Solutions" class="logo" width="2047" height="420"></a>
-        <p>Transformamos espaços reais em experiências digitais. Tour Virtual, presença no Google e Landing Pages, em Santa Cruz do Sul, RS.</p>
+  <div class="mergulho" id="mergulho">
+    <div class="mergulho__fixo">
+      <div class="pega" data-pega="vista" tabindex="0" role="img" aria-label="Vista em 360 graus da sacada de um apartamento no pôr do sol. Use as setas do teclado para girar."></div>
+      <div class="mergulho__txt" id="pouso">
+        <h2>Não imagine. Entre.</h2>
+        <p>Esta é a vista real de um apartamento que está em tour. Arraste para olhar em volta.</p>
+        <a class="elo" href="https://sandrajost.aeronsolutions.com.br/26/" target="_blank" rel="noopener">Percorrer este apartamento</a>
       </div>
-      <div><h5>Soluções</h5><ul><li><a href="tour-virtual.html">Tour Virtual</a></li><li><a href="gbp.html">Google</a></li><li><a href="landing-pages.html">Landing Pages</a></li></ul></div>
-      <div><h5>Contato</h5><ul><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></li><li><a href="mailto:contato@aeronsolutions.com.br">contato@aeronsolutions.com.br</a></li><li><a href="tel:+5551999263252">(51) 99926-3252</a></li></ul></div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 AERON Solutions · Santa Cruz do Sul, RS</span>
-      <div class="foot-links"><a href="blog/">Blog</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></div>
-      <span>Transformamos espaços reais em experiências digitais.</span>
     </div>
   </div>
+
+  <section class="solucoes" id="solucoes" data-tom="escuro">
+    <h2 class="t1" data-abre>Três formas de fazer sua empresa ser encontrada e escolhida.</h2>
+    <ul class="servicos">
+      <li><a href="tour-virtual.html"><b>Tour Virtual</b><span>Seu espaço em 360°, navegável no seu site e direto no Google.</span></a></li>
+      <li><a href="gbp.html"><b>Perfil no Google</b><span>Perfil estruturado e otimizado pra aparecer e ser escolhido no Maps.</span></a></li>
+      <li><a href="landing-pages.html"><b>Landing Pages</b><span>Páginas rápidas, feitas pra transformar acesso em contato.</span></a></li>
+    </ul>
+  </section>
+
+  <section class="vira" id="tour" data-tom="escuro" aria-label="Como uma foto 360 vira um ambiente navegável">
+    <div class="vira__fixo">
+      <div class="pega" data-pega="sala" tabindex="0" role="img" aria-label="Sala de estar em 360 graus. Use as setas do teclado para girar."></div>
+      <div class="vira__painel">
+        <div class="vira__falas" id="falas">
+          <p>Esta é uma foto 360° aberta. Tudo o que está em volta da câmera, esticado em um retângulo.</p>
+          <p>No Tour Virtual, ela se fecha em volta de quem olha.</p>
+          <div>
+            <h3>E vira um lugar onde o cliente entra.</h3>
+            <p>Arraste para olhar a sala. É um imóvel real, de um tour que está no ar.</p>
+            <div class="acoes">
+              <a class="bt bt--linha" href="tour-virtual.html">Conhecer o Tour Virtual</a>
+              <a class="elo" href="https://c8imoveis.aeronsolutions.com.br/100433/" target="_blank" rel="noopener">Abrir este tour</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rotas" id="google" data-tom="claro">
+    <canvas class="rotas__cv" id="pontos" aria-hidden="true"></canvas>
+    <div class="rotas__txt">
+      <h2 class="t1" data-abre>1.113 pedidos de rota.</h2>
+      <p class="g">Cada ponto é uma vez em que alguém pediu ao Google o caminho até esta oficina.</p>
+      <p>São números do perfil de uma oficina mecânica de Venâncio Aires, atendida pela AERON, em cerca de 18 meses. No mesmo período, foram 8.970 visualizações e 665 ligações.</p>
+      <dl class="casos">
+        <div><dt>Clínica odontológica em Lajeado</dt><dd>Não tinha perfil, criamos do zero. De maio a outubro de 2026, 671 pessoas viram o perfil e houve 76 pedidos de rota.</dd></div>
+        <div><dt>Barbearia no Vale do Rio Pardo</dt><dd>Eram 23 avaliações em fevereiro de 2026. Em outubro, já com a segunda unidade, as duas somavam 121.</dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="bt bt--linha" href="gbp.html">Conhecer o Perfil no Google</a>
+        <a class="elo" href="blog/perfil-da-empresa-google-o-que-ajustar.html">Ler os três casos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="paginas" id="landing" data-tom="escuro">
+    <div class="paginas__txt">
+      <h2 class="t1" data-abre>Cada negócio com a sua cara.</h2>
+      <p class="g">Landing Pages rápidas, feitas pra transformar acesso em contato. Estas são reais e estão no ar.</p>
+      <div class="acoes"><a class="bt bt--escuro" href="landing-pages.html">Conhecer as Landing Pages</a></div>
+    </div>
+    <div class="paginas__tiras" id="tiras">
+      <a href="https://laticiniolaserrana.aeronsolutions.com.br/" target="_blank" rel="noopener" data-v="-1"><img src="assets/img/paginas/serrana.webp" width="1000" height="3888" alt="Página do Laticínio La Serrana" loading="lazy" decoding="async"><span>Laticínio La Serrana</span></a>
+      <a href="https://kinderhaus.aeronsolutions.com.br/" target="_blank" rel="noopener" data-v="1"><img src="assets/img/paginas/kinder.webp" width="1000" height="3888" alt="Página da casa de festas Kinder Haus" loading="lazy" decoding="async"><span>Kinder Haus</span></a>
+      <a href="https://camilebaierle.adv.br/" target="_blank" rel="noopener" data-v="-1"><img src="assets/img/paginas/camile.webp" width="1000" height="3888" alt="Página da advogada Camile Baierle" loading="lazy" decoding="async"><span>Camile Baierle</span></a>
+    </div>
+  </section>
+
+  <section class="folio" id="portfolio" data-tom="claro">
+    <div class="folio__topo">
+      <h2 class="t1" data-abre>Trabalhos que já estão no ar.</h2>
+      <p class="g">Cada mundo destes é um espaço real, fotografado em 360°. Clique em um para entrar no tour.</p>
+    </div>
+    <ul class="mundos" id="mundos">
+      <li style="--d:1"><a href="https://sandrajost.aeronsolutions.com.br/26/" target="_blank" rel="noopener"><i><img src="assets/img/planetas/sandra.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></i><b>Sandra Jost</b><span>Apartamento, último andar</span></a></li>
+      <li style="--d:.74"><a href="https://okodontoesaude.aeronsolutions.com.br/tourvirtual/" target="_blank" rel="noopener"><i><img src="assets/img/planetas/okodonto.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></i><b>OK Odonto e Saúde</b><span>Clínica odontológica</span></a></li>
+      <li style="--d:1.12"><a href="https://exataengenhariaepericias.com.br/tour/hotelmanancial/" target="_blank" rel="noopener"><i><img src="assets/img/planetas/manancial.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></i><b>Hotel Manancial</b><span>Hotel e eventos</span></a></li>
+      <li style="--d:.8"><a href="https://kinderhaus.aeronsolutions.com.br/tourvirtual/" target="_blank" rel="noopener"><i><img src="assets/img/planetas/kinder.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></i><b>Kinder Haus</b><span>Casa de festas</span></a></li>
+      <li style="--d:.94"><a href="https://c8imoveis.aeronsolutions.com.br/100433/" target="_blank" rel="noopener"><i><img src="assets/img/planetas/c8.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></i><b>C8 Imóveis</b><span>Apartamento mobiliado</span></a></li>
+    </ul>
+    <div class="listas" id="listas">
+      <div><h3>Landing Pages</h3><ul data-cat="landing"></ul></div>
+      <div><h3>Perfis no Google</h3><ul data-cat="google"></ul></div>
+    </div>
+    <div class="espia" id="espia" aria-hidden="true"><img alt="" width="1000" height="750"></div>
+  </section>
+
+  <section class="processo" id="processo" data-tom="escuro">
+    <h2 class="t2">Do primeiro contato à entrega</h2>
+    <ol class="passos" id="passos">
+      <li class="on"><button type="button">Contato</button><p>A gente conversa e entende o espaço, o público e o objetivo do seu negócio.</p></li>
+      <li><button type="button">Planejamento</button><p>Definimos o roteiro e o que merece destaque.</p></li>
+      <li><button type="button">Captura</button><p>Registramos tudo no local, com equipamento profissional.</p></li>
+      <li><button type="button">Entrega</button><p>Tudo publicado, integrado ao Google e pronto pra divulgar. A maioria dos projetos fica pronta entre 3 e 7 dias úteis.</p></li>
+    </ol>
+    <div class="porque">
+      <p><b>Feito sob medida.</b> Cada projeto pensado pra identidade do seu negócio.</p>
+      <p><b>Integrado ao Google.</b> Tour e perfil conectados ao Maps e à Busca.</p>
+      <p><b>Leve e rápido.</b> Abre rápido no celular, sem fazer o cliente esperar.</p>
+      <p><b>Atendimento direto.</b> Você fala com quem executa, sem intermediário.</p>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" data-tom="escuro">
+    <h2 class="t1" data-abre>O que costumam perguntar</h2>
+    <div class="faq__lista">
+      <details open><summary>O que é um Tour Virtual 360°?</summary><p>É um ambiente navegável em que o cliente percorre o seu espaço pelo celular ou computador, como se estivesse dentro dele, de qualquer lugar e a qualquer hora.</p></details>
+      <details><summary>O Tour Virtual aparece no Google?</summary><p>Sim. Integramos o tour ao seu Perfil da Empresa no Google, aparecendo direto no Google Maps e na Busca, onde o cliente já procura.</p></details>
+      <details><summary>Quanto tempo leva para ficar pronto?</summary><p>A maioria dos projetos fica pronta entre 3 e 7 dias úteis, da captura à entrega, dependendo do tamanho do espaço.</p></details>
+      <details><summary>Vocês atendem em qual região?</summary><p>Captura presencial em Santa Cruz do Sul e região. Para Landing Pages e Google, atendemos todo o Brasil de forma remota.</p></details>
+      <details><summary>Landing Page é diferente de um site comum?</summary><p>Sim. A Landing Page tem um objetivo só, gerar contato, com carregamento rápido e foco em conversão, sem as distrações de um site institucional grande.</p></details>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" data-tom="claro">
+    <div class="contato__txt">
+      <h2 class="t1">Sua próxima venda pode começar com um tour.</h2>
+      <p class="g">Conta pra gente sobre o seu espaço ou projeto.<br>A resposta é rápida e sem compromisso.</p>
+      <div class="acoes">
+        <a class="bt bt--wa bt--g" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p class="rodape__fala"><a href="tel:+5551999263252">(51) 99926-3252</a><a href="mailto:contato@aeronsolutions.com.br">contato@aeronsolutions.com.br</a><a href="https://www.instagram.com/aeronsolutions/" target="_blank" rel="noopener">Instagram</a></p>
+  <p>© <span id="ano">2026</span> AERON Solutions, Santa Cruz do Sul, RS</p>
+  <nav aria-label="Rodapé"><a href="blog/">Blog</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></nav>
 </footer>
 
-<a class="wa-float" id="waFloat" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5l-.7 1c-.2.2-.3.4-.1.7.9 1.6 2 2.2 3.4 2.8.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<a class="zap" id="zap" href="https://wa.me/5551999263252?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5l-.7 1c-.2.2-.3.4-.1.7.9 1.6 2 2.2 3.4 2.8.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
 
-<script>
-  const nav=document.getElementById('nav'), mob=document.getElementById('mobmenu');
-  addEventListener('scroll',onScroll,{passive:true});
-  mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mob.classList.remove('open')));
-
-  /* HERO 360: ambiente navegável em WebGL (sem biblioteca), pontos presos na cena e card que troca de conteúdo */
-  (function(){
-    const hero=document.getElementById('hero'),panoEl=document.getElementById('pano'),cv=document.getElementById('panoCv'),
-          cardEl=document.getElementById('card'),edgesEl=document.getElementById('edges'),hint=document.getElementById('hint'),reopenBtn=document.getElementById('reopen');
-    const D=Math.PI/180,TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const isMob=()=>innerWidth<900;
-    const isClean=()=>hero.classList.contains('clean');
-    const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-    const wrapA=a=>{a=(a+Math.PI)%TAU;if(a<0)a+=TAU;return a-Math.PI;};
-    const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
-    const AUTO=2.4*D/1000,P_MIN=-24*D,P_MAX=20*D;   // giro automático (rad/ms) e limite de inclinação
-
-    /* pontos no panorama: yaw 0 = centro da imagem (positivo para a direita), pitch positivo acima do horizonte */
-    const SP=[{id:'tour',yaw:-2,pitch:12,lbl:'Tour Virtual'},{id:'google',yaw:-105,pitch:10,lbl:'Google'},{id:'landing',yaw:103,pitch:-5,lbl:'Landing Pages'}];
-
-    let gl=null,U={},tex=null,img=null,has=0,rev=0,revA=null;
-    let W=1,H=1,dpr=1,focal=600,zoom=1,basePitch=-3*D,reg={l:0,r:1,t:0,b:1};
-    let yaw=0,pitch=0,vel=0,anim=null,zA=null,drag=false,visible=true,raf=0,last=0,intro=true,autoOn=false,idleUntil=0,wakeT=0,rotGone=false;
-
-    const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
-    const FS=['#ifdef GL_FRAGMENT_PRECISION_HIGH','precision highp float;','#else','precision mediump float;','#endif',
-      'uniform sampler2D t;uniform vec2 res;uniform float yaw,pit,foc,rev,has;',
-      'const float PI=3.14159265;',
-      'void main(){',
-      ' vec2 p=gl_FragCoord.xy-.5*res;',
-      ' vec3 d=normalize(vec3(p,foc));',
-      ' float cp=cos(pit),sp=sin(pit),cy=cos(yaw),sy=sin(yaw);',
-      ' d=vec3(d.x,d.y*cp+d.z*sp,-d.y*sp+d.z*cp);',
-      ' d=vec3(d.x*cy+d.z*sy,d.y,-d.x*sy+d.z*cy);',
-      ' float lon=atan(d.x,d.z),lat=asin(clamp(d.y,-1.,1.));',
-      ' vec2 q=gl_FragCoord.xy/res;',
-      ' float r=length((q-vec2(.5,.55))*vec2(res.x/res.y,1.));',
-      ' vec3 bg=mix(vec3(.086,.188,.361),vec3(.043,.090,.188),smoothstep(0.,1.1,r));',
-      ' float st=PI/12.,px=1.4/foc;',
-      ' float g1=abs(fract(lon/st+.5)-.5)*st*cos(lat),g2=abs(fract(lat/st+.5)-.5)*st;',
-      ' float g=max(1.-smoothstep(0.,px,g1),1.-smoothstep(0.,px,g2));',
-      ' vec3 base=bg+vec3(.6,.72,.9)*g*.28;',
-      ' vec3 c=texture2D(t,vec2(lon/(2.*PI)+.5,.5-lat/PI)).rgb;',
-      ' float f=rev*1.4-.2;',
-      ' float m=has*(1.-smoothstep(f-.2,f,q.x));',
-      ' float sw=has*exp(-pow((q.x-f)*26.,2.))*(1.-smoothstep(.85,1.,rev));',
-      ' gl_FragColor=vec4(mix(base,c,m)+vec3(.16,.66,.88)*sw*.45,1.);',
-      '}'].join('\n');
-
-    function initGL(){
-      try{gl=cv.getContext('webgl',{alpha:false,antialias:false,depth:false,stencil:false,powerPreference:'low-power'});}catch(_){gl=null;}
-      if(!gl)return false;
-      try{
-        const sh=(k,src)=>{const s=gl.createShader(k);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));return s;};
-        const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
-        if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(pr));
-        gl.useProgram(pr);
-        gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
-        const a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
-        ['t','res','yaw','pit','foc','rev','has'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
-        tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
-        gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array([11,23,48]));
-        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
-        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
-        gl.uniform1i(U.t,0);
-        if(has)upload();
-        return true;
-      }catch(err){console.warn('hero360',err);gl=null;return false;}
-    }
-    function upload(){if(!gl||!img)return;gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img);}
-    function draw(){
-      gl.uniform2f(U.res,cv.width,cv.height);gl.uniform1f(U.yaw,yaw);gl.uniform1f(U.pit,pitch);gl.uniform1f(U.foc,focal*zoom*dpr);
-      gl.uniform1f(U.rev,rev);gl.uniform1f(U.has,has);gl.drawArrays(gl.TRIANGLES,0,3);
-    }
-
-    /* área livre para os pontos: à direita do card no desktop, acima do card no celular, tela toda com a hero limpa */
-    function placeHint(){if(hint){hint.style.left=((reg.l+reg.r)/2).toFixed(1)+'px';hint.style.top=(reg.t+(reg.b-reg.t)*(isMob()?.74:.7)).toFixed(1)+'px';}}
-    function measure(){
-      const nb=74;
-      if(isClean())reg=isMob()?{l:12,r:W-12,t:nb,b:H-84}:{l:24,r:W-24,t:nb+6,b:H-90};
-      else{const cl=cardEl.offsetLeft,ct=cardEl.offsetTop,cw=cardEl.offsetWidth;
-        reg=isMob()?{l:12,r:W-12,t:nb,b:Math.max(nb+110,ct-12)}:{l:cl+cw+28,r:W-20,t:nb+6,b:H-64};}
-      // no celular a câmera inclina e leva o horizonte para o meio da faixa livre
-      basePitch=isMob()?clamp(4*D-Math.atan((H/2-(reg.t+reg.b)/2)/focal),-34*D,0):-3*D;
-      placeHint();
-    }
-    function retarget(){
-      if(!isMob()||!gl)return;
-      if(anim)anim.p1=basePitch;else anim={y0:yaw,p0:pitch,y1:yaw,p1:basePitch,t0:performance.now(),dur:reduce?1:650};
-      req();
-    }
-    function resize(){
-      W=hero.clientWidth||innerWidth;H=hero.clientHeight||innerHeight;dpr=Math.min(window.devicePixelRatio||1,1.5);
-      cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);if(gl)gl.viewport(0,0,cv.width,cv.height);
-      const hf=(W>=1400?110:W>=1100?105:100)*D/2;   // telas largas abrem mais o campo de visão (menos zoom na foto)
-      focal=clamp((W/2)/Math.tan(hf),(H/2)/Math.tan(47.5*D),(H/2)/Math.tan(30*D));
-      measure();pitch=isMob()?basePitch:clamp(pitch,P_MIN,P_MAX);
-      if(!gl)fallbackSpots();
-      req();
-    }
-    function proj(yw,pt){
-      const cp=Math.cos(pt),x0=cp*Math.sin(yw),y0=Math.sin(pt),z0=cp*Math.cos(yw);
-      const cy=Math.cos(yaw),sy=Math.sin(yaw),x1=x0*cy-z0*sy,z1=x0*sy+z0*cy;
-      const c2=Math.cos(pitch),s2=Math.sin(pitch),y2=y0*c2-z1*s2,z2=y0*s2+z1*c2;
-      if(z2<.08)return null;
-      const f=focal*zoom;return{x:W/2+x1/z2*f,y:H/2-y2/z2*f};
-    }
-    function setVis(s,v){if(s.vis===v)return;s.vis=v;s.el.classList.toggle('off',!v);s.edge.classList.toggle('off',v);s.el.tabIndex=v?0:-1;s.edge.tabIndex=v?-1:0;}
-    function place(){
-      const L=[],R=[];
-      for(const s of SP){
-        const p=proj(s.yaw*D,s.pitch*D),inR=!!p&&p.x>reg.l+18&&p.x<reg.r-18&&p.y>reg.t+18&&p.y<reg.b-18;
-        setVis(s,inR);
-        if(inR){
-          s.el.style.transform='translate3d('+p.x.toFixed(1)+'px,'+p.y.toFixed(1)+'px,0)';
-          const fl=p.x>reg.r-200;if(fl!==s.fl){s.fl=fl;s.el.classList.toggle('flip',fl);}
-        }else(wrapA(s.yaw*D-yaw)<0?L:R).push(s);
-      }
-      const mid=(reg.t+reg.b)/2-20;
-      L.forEach((s,i)=>{if(s.side!=='l'){s.side='l';s.edge.classList.add('lft');s.edge.classList.remove('rgt');}
-        s.edge.style.transform='translate3d('+reg.l+'px,'+(mid+(i-(L.length-1)/2)*50).toFixed(1)+'px,0)';});
-      R.forEach((s,i)=>{if(s.side!=='r'){s.side='r';s.edge.classList.add('rgt');s.edge.classList.remove('lft');}
-        s.edge.style.transform='translate3d('+(reg.r-W)+'px,'+(mid+(i-(R.length-1)/2)*50).toFixed(1)+'px,0)';});
-    }
-    function fallbackSpots(){   // sem WebGL: foto parada e pontos em posições fixas
-      const P={tour:[[70,38],[30,24]],google:[[86,26],[72,18]],landing:[[78,58],[55,34]]},m=isMob()?1:0;
-      SP.forEach(s=>{const q=P[s.id][m];s.el.style.transform='translate3d('+(W*q[0]/100)+'px,'+(H*q[1]/100)+'px,0)';s.el.classList.remove('off');s.el.tabIndex=0;});
-    }
-
-    /* laço de desenho: só roda enquanto algo se move e o hero está visível */
-    function frame(ts){
-      raf=0;const dt=last?Math.min(48,ts-last):16;last=ts;let more=false;
-      if(revA){const k=clamp((ts-revA.t0)/revA.dur,0,1);rev=k;if(k>=1)revA=null;more=true;}
-      if(zA){const k=clamp((ts-zA.t0)/zA.dur,0,1);zoom=zA.z0+(zA.z1-zA.z0)*ease(k);if(k>=1)zA=null;more=true;}
-      if(anim){const k=clamp((ts-anim.t0)/anim.dur,0,1),e=ease(k);
-        yaw=anim.y0+(anim.y1-anim.y0)*e;pitch=anim.p0+(anim.p1-anim.p0)*e;if(k>=1)anim=null;more=true;}
-      else if(!drag){
-        if(intro&&!reduce){yaw+=AUTO*1.6*dt;more=true;}
-        else if(Math.abs(vel)>3e-6){yaw+=vel*dt;vel*=Math.pow(.945,dt/16);more=true;}
-        else if(autoOn&&!reduce){
-          if(ts>=idleUntil){yaw+=AUTO*dt;more=true;}
-          else if(idleUntil<1e12){clearTimeout(wakeT);wakeT=setTimeout(req,idleUntil-ts+30);}
-        }
-      }
-      if(gl){draw();place();}
-      if(more&&visible&&gl)req();else last=0;
-    }
-    function req(){if(!raf&&visible)raf=requestAnimationFrame(frame);}
-    const idleMs=ms=>(cur==='main'||isClean())?performance.now()+ms:1e12;
-
-    /* aviso de giro: some na primeira interação */
-    function hideHint(){if(rotGone)return;rotGone=true;if(hint)hint.classList.remove('show');}
-
-    /* arrastar: mouse gira e inclina; no toque só gira (arrastar na vertical continua rolando a página) */
-    let pid=null,lx=0,ly=0,lt=0;
-    panoEl.addEventListener('pointerdown',e=>{
-      if(e.button>0)return;drag=true;pid=e.pointerId;lx=e.clientX;ly=e.clientY;lt=e.timeStamp;vel=0;anim=null;
-      panoEl.classList.add('drag');hideHint();idleUntil=idleMs(7000);
-      if(e.pointerType==='mouse'){try{panoEl.setPointerCapture(pid);}catch(_){}}
-    });
-    panoEl.addEventListener('pointermove',e=>{
-      if(!drag||e.pointerId!==pid)return;
-      const dx=e.clientX-lx,dy=e.clientY-ly,dt=Math.max(1,e.timeStamp-lt),f=focal*zoom;
-      lx=e.clientX;ly=e.clientY;lt=e.timeStamp;
-      yaw-=dx/f;if(e.pointerType==='mouse'&&!isMob())pitch=clamp(pitch+dy/f,P_MIN,P_MAX);
-      vel=vel*.6+(-dx/f/dt)*.4;req();
-    });
-    function endDrag(e){
-      if(!drag||(e&&e.pointerId!==pid))return;drag=false;panoEl.classList.remove('drag');
-      if(e&&e.timeStamp-lt>90)vel=0;   // soltou parado: sem inércia
-      idleUntil=idleMs(6000);req();
-    }
-    panoEl.addEventListener('pointerup',endDrag);
-    panoEl.addEventListener('pointercancel',e=>{vel=0;endDrag(e);});
-    panoEl.addEventListener('lostpointercapture',endDrag);
-
-    /* card: troca de conteúdo no lugar, com a altura acompanhando cada conteúdo */
-    const faces={};cardEl.querySelectorAll('.face').forEach(f=>faces[f.dataset.face]=f);
-    let cur='main',rzCard=0,cleanT=0;
-    function swap(id){
-      faces[cur].classList.remove('on');faces[cur].inert=true;faces[id].classList.add('on');faces[id].inert=false;cur=id;
-      SP.forEach(s=>s.el.classList.toggle('on',s.id===id&&!isClean()));
-    }
-    function show(id){
-      if(id===cur)return;
-      const h0=cardEl.offsetHeight;
-      clearTimeout(rzCard);cardEl.classList.remove('resizing');cardEl.style.height='';
-      swap(id);const h1=cardEl.offsetHeight;
-      measure();retarget();
-      if(!reduce&&!isClean()&&Math.abs(h1-h0)>2){
-        cardEl.style.height=h0+'px';void cardEl.offsetHeight;
-        cardEl.classList.add('resizing');cardEl.style.height=h1+'px';
-        rzCard=setTimeout(()=>{cardEl.style.height='';cardEl.classList.remove('resizing');},480);
-      }
-    }
-    function aim(s){
-      const f=focal*zoom,fx=isMob()?W/2:(reg.l+reg.r)/2,fy=isMob()?reg.t+(reg.b-reg.t)*.45:H*.4;
-      const ty=s.yaw*D-Math.atan((fx-W/2)/f),tp=isMob()?pitch:clamp(s.pitch*D-Math.atan((H/2-fy)/f),P_MIN,P_MAX),dy=wrapA(ty-yaw);
-      anim={y0:yaw,p0:pitch,y1:yaw+dy,p1:tp,t0:performance.now(),dur:reduce?1:650+Math.abs(dy)/Math.PI*650};
-      vel=0;req();
-    }
-    /* hero limpa: fecha o card e deixa só o ambiente; o botão "Ver informações" reabre */
-    function setClean(on,kbd){
-      if(isClean()===on)return;
-      hideHint();hero.classList.toggle('clean',on);clearTimeout(cleanT);
-      if(on){
-        SP.forEach(s=>s.el.classList.remove('on'));
-        cleanT=setTimeout(()=>{if(isClean()&&cur!=='main')swap('main');},650);
-        idleUntil=performance.now()+2500;
-        if(kbd)reopenBtn.focus({preventScroll:true});
-      }else{
-        SP.forEach(s=>s.el.classList.toggle('on',s.id===cur));
-        idleUntil=idleMs(6000);
-        if(kbd){const b=faces[cur].querySelector('.ib');if(b)b.focus({preventScroll:true});}
-      }
-      measure();retarget();req();
-    }
-    function openSvc(s,kbd){
-      hideHint();if(isClean())setClean(false);
-      idleUntil=1e12;aim(s);show(s.id);
-      if(kbd){const b=faces[s.id].querySelector('.ib');if(b)b.focus({preventScroll:true});}
-    }
-    function closeSvc(kbd){
-      const prev=SP.find(s=>s.id===cur);show('main');idleUntil=performance.now()+4000;req();
-      if(kbd&&prev)(prev.vis?prev.el:prev.edge).focus({preventScroll:true});
-    }
-    SP.forEach(s=>{
-      s.el=document.querySelector('.spot[data-svc="'+s.id+'"]');s.el.tabIndex=-1;
-      const b=document.createElement('button');b.type='button';b.className='edge off';b.tabIndex=-1;b.setAttribute('aria-label','Ir para '+s.lbl);
-      b.innerHTML='<svg class="al" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg><span>'+s.lbl+'</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>';
-      edgesEl.appendChild(b);s.edge=b;
-      s.el.addEventListener('click',e=>openSvc(s,e.detail===0));
-      b.addEventListener('click',e=>openSvc(s,e.detail===0));
-    });
-    cardEl.querySelectorAll('.ib.cls').forEach(b=>b.addEventListener('click',e=>setClean(true,e.detail===0)));
-    cardEl.querySelectorAll('.ib.back').forEach(b=>b.addEventListener('click',e=>closeSvc(e.detail===0)));
-    cardEl.querySelectorAll('.face.svc .nx').forEach(n=>n.addEventListener('click',e=>{const s=SP.find(z=>z.id===n.dataset.go);if(s)openSvc(s,e.detail===0);}));
-    reopenBtn.addEventListener('click',e=>setClean(false,e.detail===0));
-    addEventListener('keydown',e=>{
-      if(e.key!=='Escape'||!visible||intro)return;
-      if(cur!=='main'&&!isClean())closeSvc(true);else if(!isClean())setClean(true,true);
-    });
-
-    /* abertura: a grade gira enquanto a foto carrega; depois o ambiente materializa e card e pontos entram */
-    const glOK=initGL();
-    if(!glOK)hero.classList.add('no-gl');
-    else{cv.addEventListener('webglcontextlost',e=>{e.preventDefault();gl=null;});cv.addEventListener('webglcontextrestored',()=>{initGL();resize();});}
-    resize();
-    const homeYaw=()=>{const fx=isMob()?W/2:(reg.l+reg.r)/2;return SP[0].yaw*D-Math.atan((fx-W/2)/focal);};
-    yaw=homeYaw()-(reduce?0:40*D);pitch=basePitch;zoom=reduce?1:1.12;
-    img=new Image();img.decoding='async';img.src='images/pano-hero.webp';
-    const ready=(img.decode?img.decode():new Promise((ok,no)=>{img.onload=ok;img.onerror=no;})).then(()=>{
-      has=1;upload();if(!intro){rev=0;revA={t0:performance.now(),dur:1500};setTimeout(loadHi,1800);}req();return true;
-    },()=>false);
-    // depois da abertura, troca em segundo plano por uma versão mais nítida: 8K em telas grandes de computador, 4K nas demais
-    function loadHi(){
-      if(!gl)return;
-      const c=navigator.connection,slow=!!c&&(c.saveData||/2g|3g/.test(c.effectiveType||''));
-      const max=gl.getParameter(gl.MAX_TEXTURE_SIZE);
-      if(slow||Math.max(W,H)*dpr<1100||max<4096)return;
-      const src=(!isMob()&&W*dpr>=1600&&max>=8192)?'images/pano-hero-8k.webp':'images/pano-hero-4k.webp';
-      const hi=new Image();hi.decoding='async';hi.src=src;
-      (hi.decode?hi.decode():new Promise((ok,no)=>{hi.onload=ok;hi.onerror=no;})).then(()=>{
-        const prev=img;gl.getError();img=hi;upload();
-        if(gl.getError()!==gl.NO_ERROR){img=prev;upload();}   // sem memória de vídeo suficiente: mantém a anterior
-        req();
-      },()=>{});
-    }
-    let done=false;
-    function finish(){
-      if(done)return;done=true;intro=false;
-      const now=performance.now(),hy=homeYaw();
-      if(reduce){rev=1;zoom=1;yaw=hy;}
-      else{if(has)revA={t0:now,dur:1700};zA={z0:zoom,z1:1,t0:now,dur:2200};anim={y0:yaw,p0:pitch,y1:yaw+wrapA(hy-yaw),p1:pitch,t0:now,dur:2200};}
-      hero.classList.add('lit');
-      setTimeout(()=>document.body.classList.remove('intro'),reduce?0:700);
-      setTimeout(()=>{if(!rotGone&&hint)hint.classList.add('show');},reduce?0:1700);
-      setTimeout(()=>{['spots','edges'].forEach(id=>document.getElementById(id).style.transition='none');cardEl.style.transitionDuration='.55s';onScroll();
-        autoOn=true;if(cur==='main'&&!isClean())idleUntil=performance.now()+2500;req();
-        if(has)setTimeout(loadHi,300);},reduce?50:2400);
-      req();
-    }
-    Promise.all([ready,new Promise(r=>setTimeout(r,reduce?0:1300))]).then(finish);
-    setTimeout(finish,4200);   // segurança: se a foto demorar, abre com a grade e a foto entra depois
-    new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting;if(visible)req();}).observe(hero);
-    let rzT=0;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(resize,100);});
-    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();req();});
-    req();
-  })();
-
-  /* scroll: hero recua suave + revelações */
-  function onScroll(){
-    nav.classList.toggle('scrolled',scrollY>24);
-    if(document.body.classList.contains('intro'))return;
-    const p=Math.min(1,scrollY/innerHeight),o=(1-p*1.3).toFixed(3),pe=document.getElementById('pano');
-    pe.style.opacity=(1-p*1.1).toFixed(3);pe.style.transform='scale('+(1+p*.08).toFixed(4)+')';
-    document.querySelector('.hero-content').style.opacity=(1-p*1.4).toFixed(3);
-    document.getElementById('spots').style.opacity=o;document.getElementById('edges').style.opacity=o;
-  }
-
-  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.16});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-  /* faq */
-  function tog(btn){const qa=btn.parentElement,ans=qa.querySelector('.ans'),open=qa.classList.contains('open');
-    document.querySelectorAll('.qa.open').forEach(o=>{o.classList.remove('open');o.querySelector('.ans').style.maxHeight=null;o.querySelector('button').setAttribute('aria-expanded','false');});
-    if(!open){qa.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';btn.setAttribute('aria-expanded','true');}}
-  window.tog=tog;
-
-  /* portfólio dinâmico a partir do portfolio.json (o painel controla isto) */
-  (function(){
-    const grid=document.getElementById('pfGrid'); if(!grid) return;
-    const CAP=8;
-    let items=[], filter='all', expanded=false;
-    const catName={tour:'Tour Virtual',google:'Google',landing:'Landing Page'};
-    const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const shot=i=>i.link ? 'https://s.wordpress.com/mshots/v1/'+encodeURIComponent(i.link)+'?w=1000' : '';
-    // miniatura própria (capturada depois das animações); a captura automática fica de reserva
-    const thumb=i=>i.image ? i.image : 'images/portfolio/'+i.id+'.webp';
-    const card=(i,k)=>{const t=esc(thumb(i));return `<a class="pf-card" style="transition-delay:${Math.min(k,8)*60}ms" href="${esc(i.link)}" target="_blank" rel="noopener"><div class="im"><span class="blur" style="background-image:url('${t}')"></span><img src="${t}" alt="${esc(i.title)}" loading="lazy" data-fb="${i.image?'':esc(shot(i))}" onload="pfFit(this)" onerror="pfFb(this)"></div><div class="bd"><div class="t"><h3>${esc(i.title)}</h3><span class="kind">${catName[i.category]||esc(i.category)}</span></div></div></a>`;};
-    // logos quase quadrados entram inteiros, sobre um fundo desfocado da própria imagem
-    window.pfFb=img=>{const fb=img.dataset.fb;if(!fb){img.style.opacity=.25;return;}img.dataset.fb='';img.src=fb;const b=img.parentNode.querySelector('.blur');if(b)b.style.backgroundImage=`url('${fb}')`;};
-    window.pfFit=img=>{const r=img.naturalWidth/(img.naturalHeight||1);if(r>.8&&r<1.25)img.closest('.pf-card').classList.add('fit');};
-    const active=()=>items.filter(i=>i.active!==false).sort((a,b)=>(a.order??0)-(b.order??0));
-    function render(){
-      const list=active().filter(i=>filter==='all'||i.category===filter);
-      if(!list.length){grid.innerHTML='<div class="pf-empty">Em breve, novos trabalhos por aqui.</div>';return;}
-      const shown=expanded?list:list.slice(0,CAP);
-      grid.innerHTML=shown.map(card).join('') + (list.length>CAP&&!expanded ? `<div class="pf-more"><button>Ver todos os trabalhos</button></div>` : '');
-      const mb=grid.querySelector('.pf-more button'); if(mb) mb.onclick=()=>{expanded=true;render();};
-      show();
-    }
-    // os cards entram em cascata quando a grade chega na tela
-    let seen=false;
-    function show(){if(!seen)return;requestAnimationFrame(()=>requestAnimationFrame(()=>grid.querySelectorAll('.pf-card:not(.on)').forEach(c=>c.classList.add('on'))));}
-    new IntersectionObserver((es,ob)=>{if(es[0].isIntersecting){seen=true;show();ob.disconnect();}},{threshold:.1}).observe(grid);
-    fetch('portfolio.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{items=d.items||[];render();}).catch(()=>{grid.innerHTML='<div class="pf-empty">Não foi possível carregar o portfólio agora.</div>';});
-    document.querySelectorAll('.pf-tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.pf-tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');filter=t.dataset.cat;expanded=false;render();});
-  })();
-
-  /* SEÇÕES: movimento sutil, sempre respeitando quem prefere menos movimento */
-  (function(){
-    const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // soluções: no celular vira carrossel com pontos de paginação e a cena "respira" quando aparece
-    const sc=document.getElementById('scenes'),dots=document.getElementById('sceneDots');
-    if(sc){
-      const cards=[...sc.querySelectorAll('.scene')];
-      if(dots){
-        dots.innerHTML=cards.map((c,i)=>'<button type="button" aria-label="Ver card '+(i+1)+'"></button>').join('');
-        const ds=[...dots.children];
-        const upd=()=>{const mid=sc.scrollLeft+sc.clientWidth/2;let k=0,best=1e9;
-          cards.forEach((el,i)=>{const d=Math.abs(el.offsetLeft+el.offsetWidth/2-mid);if(d<best){best=d;k=i;}});
-          ds.forEach((d,i)=>d.classList.toggle('on',i===k));};
-        let tk=false;sc.addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{tk=false;upd();});}},{passive:true});
-        ds.forEach((d,i)=>d.addEventListener('click',()=>sc.scrollTo({left:cards[i].offsetLeft-(sc.clientWidth-cards[i].offsetWidth)/2,behavior:reduce?'auto':'smooth'})));
-        upd();
-      }
-      if(!reduce){const io=new IntersectionObserver(es=>es.forEach(en=>en.target.classList.toggle('live',en.isIntersecting&&innerWidth<900)),{threshold:.6});cards.forEach(c=>io.observe(c));}
-    }
-
-    // tour ao vivo: a capa tem movimento e o 3D só carrega quando a pessoa pede
-    const shw=document.getElementById('showcase');
-    if(shw){
-      shw.querySelector('.enter').addEventListener('click',()=>{
-        if(shw.classList.contains('live'))return;
-        const f=document.createElement('iframe');
-        f.src='https://my.matterport.com/show/?m=mGmZhfLmhS3&play=1&qs=1&title=0&brand=0';
-        f.title='Tour virtual navegável em 360°';f.allowFullscreen=true;
-        f.setAttribute('allow','xr-spatial-tracking; gyroscope; accelerometer; fullscreen');
-        shw.appendChild(f);shw.classList.add('live');
-      });
-      const pst=shw.querySelector('.poster');
-      if(pst&&!reduce)new IntersectionObserver(es=>{pst.style.animationPlayState=es[0].isIntersecting?'running':'paused';}).observe(shw);
-    }
-
-    // como funciona: a linha do percurso se preenche com a rolagem e acende cada etapa
-    const path=document.getElementById('path');
-    if(path){
-      const steps=[...path.querySelectorAll('.st')];
-      let tk=false;
-      const upd=()=>{tk=false;
-        const r=path.getBoundingClientRect(),vh=innerHeight,horiz=innerWidth>=900;
-        let p=reduce?1:horiz?(vh*.85-r.top)/(vh*.55):(vh*.7-r.top)/r.height;
-        p=Math.max(0,Math.min(1,p));
-        path.style.setProperty('--p',p.toFixed(3));
-        const len=horiz?path.offsetWidth-24:path.offsetHeight-20;
-        steps.forEach(s=>{const at=horiz?s.offsetLeft:s.offsetTop;s.classList.toggle('on',p*len>=at-2);});
-      };
-      addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(upd);}},{passive:true});
-      addEventListener('resize',upd);upd();
-    }
-
-    // contato: o ambiente gira devagar ao fundo, só enquanto a seção está na tela
-    const cp=document.querySelector('.cta-pano i');
-    if(cp&&!reduce)new IntersectionObserver(es=>{cp.style.animationPlayState=es[0].isIntersecting?'running':'paused';}).observe(cp.parentElement);
-
-    // WhatsApp flutuante (celular): aparece depois do hero e some quando o contato chega na tela
-    const wa=document.getElementById('waFloat'),ct=document.getElementById('contato');
-    if(wa){
-      const tog=()=>{const past=ct?ct.getBoundingClientRect().top<innerHeight*.9:false;wa.classList.toggle('show',scrollY>innerHeight*.85&&!past);};
-      addEventListener('scroll',tog,{passive:true});addEventListener('resize',tog);tog();
-    }
-  })();
-
-  onScroll();
-</script>
+<script src="assets/js/pano.js?v=16" defer></script>
+<script src="assets/js/main.js?v=16" defer></script>
 <script>
 /* WebMCP: ferramentas para agentes de IA. So registra se o navegador oferecer navigator.modelContext. */
 (function(){
