@@ -7,7 +7,7 @@ Options -Indexes
 # ── Forçar download do VCF (salvar contato) ──────────────────
 <Files "ContatoAERON.vcf">
   AddType text/x-vcard .vcf
-  Header set Content-Disposition "attachment; filename=\"ContatoAERON.vcf\""
+  Header set Content-Disposition "attachment; filename=ContatoAERON.vcf"
   Header set Content-Type "text/vcard; charset=utf-8"
 </Files>
 
