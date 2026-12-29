@@ -253,6 +253,30 @@ main,.rodape{position:relative;z-index:1}
 /* ---------- movimento reduzido ---------- */
 .rm *,.rm *::before,.rm *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
 
+/* ---------- tours 3D incorporados: a capa abre o tour no lugar, com a mesma altura (a página não pula ao clicar) ---------- */
+.tours3d{position:relative;padding:0 0 clamp(60px,10vh,120px)}
+.tours3d h3{margin:0 var(--marg) 18px;font-size:clamp(1.25rem,1.55vw,2.1rem);font-stretch:110%;font-weight:600;letter-spacing:-.012em}
+.tours3d__txt{margin:0 var(--marg) clamp(30px,5vh,56px);max-width:36em;color:#D7E3F1}
+.tours3d--pagina{background:var(--gelo);color:var(--tinta);padding:clamp(90px,15vh,180px) 0 clamp(90px,14vh,170px);overflow:clip}
+.tours3d__topo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px clamp(30px,6vw,140px);align-items:end;padding:0 var(--marg) clamp(34px,6vh,70px)}
+.tours3d__topo .g{max-width:25em}
+.tours3d__grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2vw,40px);padding:0 var(--marg)}
+.tours3d__tour{margin:0;min-width:0}
+.tours3d__capa,.tours3d__quadro{position:relative;display:block;width:100%;aspect-ratio:16/10;margin:0;padding:0;border:0;background:#0d1d40;overflow:hidden}
+.tours3d__capa{cursor:pointer;color:inherit;font:inherit}
+.tours3d__capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--sai)}
+.tours3d__capa:hover img{transform:scale(1.03)}
+.tours3d__capa .bt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background-color:var(--espaco);color:var(--claro)}
+.tours3d__capa:hover .bt{font-stretch:118%;--cx:22px;--cy:27px;background-color:#ff7634}
+.tours3d__tour figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-top:clamp(14px,2.2vh,22px)}
+.tours3d__tour b{font-size:clamp(1.1rem,1.35vw,1.8rem);line-height:1.15;font-weight:620;font-stretch:104%}
+.tours3d__tour figcaption span{font-size:.95em;opacity:.78}
+.tours3d__tour figcaption a{font-size:.95em;text-decoration:underline;text-underline-offset:.22em}
+@media (max-width:900px),(orientation:portrait){
+  .tours3d__topo,.tours3d__grade{grid-template-columns:1fr}
+  .tours3d__capa,.tours3d__quadro{aspect-ratio:4/3}
+}
+
 /* ---------- telas menores ---------- */
 @media (max-width:1100px){
   .topo__nav{gap:18px}

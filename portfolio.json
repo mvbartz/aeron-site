@@ -83,7 +83,7 @@
             "category": "tour",
             "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1773442510/TOUR_VIRTUAL_IMOBILIARIO_zivyuw.png",
             "link": "https://my.matterport.com/show/?m=mGmZhfLmhS3",
-            "active": true,
+            "active": false,
             "order": 8
         },
         {
@@ -101,7 +101,7 @@
             "category": "tour",
             "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1773442510/TOUR_VIRTUAL_IMOBILIARIO_zivyuw.png",
             "link": "https://my.matterport.com/show/?m=4nmbNFHygV5",
-            "active": true,
+            "active": false,
             "order": 10
         },
         {
