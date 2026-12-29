@@ -78,15 +78,6 @@
             "order": 7
         },
         {
-            "id": "res-mgmz",
-            "title": "Residência",
-            "category": "tour",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1773442510/TOUR_VIRTUAL_IMOBILIARIO_zivyuw.png",
-            "link": "https://my.matterport.com/show/?m=mGmZhfLmhS3",
-            "active": false,
-            "order": 8
-        },
-        {
             "id": "latic-nio-la-serrana-4e8e",
             "title": "Laticínio La Serrana",
             "category": "landing",
@@ -94,15 +85,6 @@
             "link": "https://laticiniolaserrana.aeronsolutions.com.br/",
             "active": true,
             "order": 9
-        },
-        {
-            "id": "cowork-4nmb",
-            "title": "Coworking",
-            "category": "tour",
-            "image": "https://res.cloudinary.com/dpl04z5so/image/upload/v1773442510/TOUR_VIRTUAL_IMOBILIARIO_zivyuw.png",
-            "link": "https://my.matterport.com/show/?m=4nmbNFHygV5",
-            "active": false,
-            "order": 10
         },
         {
             "id": "eletroclima-6ea8",

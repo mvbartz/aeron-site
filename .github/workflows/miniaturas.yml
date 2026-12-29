@@ -37,4 +37,3 @@ jobs:
           git commit -m "Portfolio: miniaturas geradas automaticamente"
           git pull --rebase origin main
           git push origin main
-          curl -s "https://aeronsolutions.com.br/webhook.php?token=aeron_deploy_2026" || true

@@ -142,7 +142,7 @@ if ($action === 'reorder') {
 
 out(['ok'=>false,'msg'=>'Ação desconhecida.']);
 
-// ── sync GitHub (dispara redeploy via webhook do Actions) ─────
+// ── sync GitHub (grava portfolio.json no repositório; o Hostinger publica a cada push) ─────
 function syncToGitHub($cfg, $msg){
     $tokenFile = $cfg['gh_token_file'] ?? (__DIR__ . '/../.gh_config');
     if (!file_exists($tokenFile)) return false;
